@@ -1,0 +1,807 @@
+{
+  "updatedAt": "2026-09-06T07:10:56.371118+00:00",
+  "social": {
+    "tiktok": "https://www.tiktok.com/@delongeshop",
+    "instagram": "https://www.instagram.com/delonge.shop",
+    "youtube": "https://www.youtube.com/@DelongeShop",
+    "whatsapp": "https://whatsapp.com/channel/0029VbCKW4I0lwgxwOqWW534"
+  },
+  "analytics": {
+    "ga4_id": "G-Y0Z6F4CW8S",
+    "meta_pixel_id": "893197890047075",
+    "tiktok_pixel_id": "D9KGPLJC77UA1IJTKF10"
+  },
+  "products": [
+    {
+      "id": "mini-teclado-air-mouse-le-7679-sem-fio-2-4ghz-para-smart-tv-pc-e-projetor",
+      "title": "Mini Teclado Air Mouse LE-7679 Sem Fio 2.4GHz para Smart TV, PC e Projetor",
+      "image": "https://i.pinimg.com/736x/92/b3/47/92b34740d5016ec39d49c4f595e4d6dd.jpg",
+      "store": "shopee",
+      "url": "https://s.shopee.com.br/5q6wggcWGh",
+      "price": 28.07,
+      "oldPrice": null,
+      "links": [
+        {
+          "store": "shopee",
+          "url": "https://s.shopee.com.br/5q6wggcWGh",
+          "price": 28.07
+        },
+        {
+          "store": "mercadolivre",
+          "url": "https://meli.la/2QkD4ej",
+          "price": 38.88
+        },
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/mini-controle-com-teclado-air-mouse-para-smart-tv-ou-pc/up/MLBU798773734?pdp_filters=item_id%3AMLB2912655943&matt_event_ts=1786407834261&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=94545b57-092e-49e4-9b57-620b76ccc59b#polycard_client=recommendations_home_affiliate-profile&wid=MLB2912655943&sid=recos&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=f172f2ac-b604-44fc-81ad-fd256d294542&tracking_id=3efe4dc5-c73a-41b9-96ad-68c7cd13ff35&c_id=/home/card-featured/element&c_uid=a47cb8d6-c7d4-45d8-be40-71aa99b9dd5f",
+          "price": null,
+          "source": {
+            "itemId": "MLB2912655943"
+          }
+        }
+      ],
+      "category": "Computadores & Periféricos",
+      "score": 7,
+      "video": "1",
+      "lists": [
+        "recomendacoes",
+        "testes"
+      ],
+      "featured": false,
+      "testVideo": "https://www.tiktok.com/@delongeshop/video/7651987991614868752?is_from_webapp=1&sender_device=pc"
+    },
+    {
+      "id": "mesa-lateral-ajustavel-para-notebook-com-rodizios-home-office",
+      "title": "Mesa Lateral Ajustável para Notebook com Rodízios – Home Office",
+      "image": "https://i.pinimg.com/736x/96/49/ad/9649ad40431ffc8a150802fbeb58608b.jpg",
+      "store": "amazon",
+      "url": "https://link.amazon/B0hoFPfTp",
+      "price": 44.9,
+      "oldPrice": null,
+      "links": [
+        {
+          "store": "amazon",
+          "url": "https://link.amazon/B0hoFPfTp",
+          "price": 44.9
+        },
+        {
+          "store": "mercadolivre",
+          "url": "https://meli.la/2UGzdDt",
+          "price": 69.53
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.com.br/Lateral-Notebook-Material-Decorativa-Resistente/dp/B0GRHKJR6L?mcid=6901a6a19b2c3617a54faf67fd429675&hvadid=724150830217&hvpos=&hvnetw=g&hvrand=18047318242450456819&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1001773&hvtargid=pla-2473066730334&psc=1&hvocijid=18047318242450456819-B0GRHKJR6L-&hvexpln=0&linkCode=sl2&tag=brunomotamont-20&linkId=8514e37050988678340cf3bfc42ba9f8&ref_=as_li_ss_tl&ascsubtag=srctok-5037274ca086a9c9&btn_type=ss&btn_ref=srctok-5037274ca086a9c9",
+          "price": null,
+          "source": {
+            "asin": "B0GRHKJR6L"
+          }
+        }
+      ],
+      "category": "Casa & Cozinha",
+      "score": 9,
+      "video": "2",
+      "lists": [
+        "recomendacoes",
+        "testes"
+      ],
+      "featured": true,
+      "testVideo": "https://www.tiktok.com/@delongeshop/video/7651985535984094465?is_from_webapp=1&sender_device=pc"
+    },
+    {
+      "id": "bicicleta-eletrica-eb5",
+      "title": "Bicicleta Elétrica EB5 MAX",
+      "image": "https://i.pinimg.com/736x/aa/9e/66/aa9e66f8aae1fc6c5e19e7ce6148504e.jpg",
+      "store": "mercadolivre",
+      "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-adultos-xroymexroy-eb5max-50kmh-1000wapp/up/MLBU3935790634?pdp_filters=item_id%3AMLB4642147927&matt_event_ts=1788478290337&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=1b43189a-d3f4-4244-a13d-1829fc51f205#polycard_client=recommendations_home_affiliate-profile&wid=MLB4642147927&sid=recos&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=6762cdb8-6975-4f31-8626-6fc361fdcd94&tracking_id=1fece102-8ac4-43a5-bb3c-7afb5628cceb&c_id=/home/card-featured/element&c_uid=9dca19a9-69a4-451f-a325-d653fa817111",
+      "price": 6137.9,
+      "oldPrice": null,
+      "links": [
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-eb5-max-1000w-bateria-48v-20ah-pneu-grosso-off-road-cambio-freio-a-disco-mecanico-controle-app-painel-lcd-ideal-para-passeio-urbano-trilha-aventura-trajeto-diario-adulto/p/MLB69274438?product_trigger_id=MLB66169196&pdp_filters=item_id%3AMLB4884578331&applied_product_filters=MLB69274438&picker=true&matt_event_ts=1788448395066&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=c44529b4-5acf-443d-ae95-e1730751ffe1&quantity=1",
+          "price": 6332.19
+        },
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/bicicleta-eletrica-adultos-xroymexroy-eb5max-50kmh-1000wapp/up/MLBU3935790634?pdp_filters=item_id%3AMLB4642147927&matt_event_ts=1788478290337&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=1b43189a-d3f4-4244-a13d-1829fc51f205#polycard_client=recommendations_home_affiliate-profile&wid=MLB4642147927&sid=recos&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=6762cdb8-6975-4f31-8626-6fc361fdcd94&tracking_id=1fece102-8ac4-43a5-bb3c-7afb5628cceb&c_id=/home/card-featured/element&c_uid=9dca19a9-69a4-451f-a325-d653fa817111",
+          "price": 6137.9,
+          "source": {
+            "itemId": "MLB4642147927"
+          }
+        }
+      ],
+      "category": "Mobilidade",
+      "score": 7,
+      "video": "3",
+      "lists": [
+        "recomendacoes",
+        "testes"
+      ],
+      "featured": true,
+      "testVideo": "https://www.tiktok.com/@delongeshop/video/7646488720757034258?is_from_webapp=1&sender_device=pc"
+    },
+    {
+      "id": "nintendo-switchtm-2-mario-kart-world-bundle",
+      "title": "Nintendo Switch™ 2 + Mario Kart World Bundle",
+      "image": "https://i.pinimg.com/736x/ee/33/be/ee33be8347d0743b2eb29b48f3d55039.jpg",
+      "store": "shopee",
+      "url": "https://shopee.com.br/Console-Nintendo-Switch-2-256GB-LCD-Gray-Novo-Lacrado-Lan%C3%A7amento-NAO-ENVIAMOS-PRA-CIDADE-PB-E-PE-i.1622703158.58255010690?extraParams=%7B%22display_model_id%22%3A119872444425%2C%22model_selection_logic%22%3A3%7D&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMaaRlZwa4TmRr35EbRKe45opqqWzquDpxLoPl6a_nP90XlrFndAmj-Eti4LViLnnfxaArnW_92wfHWioVqmNpcGhlcnRleHTE7QAAAAxur1IXaROSyq2LX2RCRYcO2wIerDisvZ3qgZuu8yGpB00vdmYGiZhMR0jJj8_2N7jjhQN70WiSnVFsNFigvNHuLyezp9OtvPuq3ycWAir-yF3qg0mvgT42bD5d9T9M5rUey4KZwrtnuZZAnlDrS38KB1IS0ct7TGjPJuY0al6H4mYSEoC5rNouHPKL_ISaWbGlyki4cKaNIhGT_LaaO8igFRWZL9qBenWqO9emfuiJb-sB0TWpKoZ6TyvGPbnotAoqEtCksB3I2Az3sMQFtondoRcx2y8LmZ0Ew-0CbQOPo9ladk_Tu-9m6g&mmp_pid=an_18304480059&uls_trackid=56g7q6m3011k&utm_campaign=id_1GZtKGQV8ft&utm_content=----&utm_medium=affiliates&utm_source=an_18304480059&utm_term=ffsyf8iqoo5h",
+      "price": 3568.68,
+      "oldPrice": null,
+      "links": [
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.com.br/dp/B0F3HFQ5SY?linkCode=sl2&tag=brunomotamont-20&linkId=921c368cc1c5d44c8f93c11971aaa093&ref_=as_li_ss_tl&ascsubtag=srctok-18b954bf1e23cc1e&btn_type=ss&btn_ref=srctok-18b954bf1e23cc1e",
+          "price": 4142.0,
+          "source": {
+            "asin": "B0F3HFQ5SY"
+          }
+        },
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/bundle-nintendo-switch-2-mario-kart-world/p/MLB48935147?pdp_filters=item_id%3AMLB6819631122&matt_event_ts=1786415442154&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=8806e49a-6519-452a-acd3-017397940ed4#polycard_client=recommendations_home_affiliate-profile&wid=MLB6819631122&sid=recos&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=36e7ab6c-b2f9-4fd2-8d20-35a34d4fa634&tracking_id=ff0da84c-668f-418d-86fd-2713ebd039c6&c_id=/home/card-featured/element&c_uid=822550a3-85ca-42f5-ada5-9936cea522b5",
+          "price": 4648.0
+        },
+        {
+          "store": "shopee",
+          "url": "https://shopee.com.br/Console-Nintendo-Switch-2-256GB-LCD-Gray-Novo-Lacrado-Lan%C3%A7amento-NAO-ENVIAMOS-PRA-CIDADE-PB-E-PE-i.1622703158.58255010690?extraParams=%7B%22display_model_id%22%3A119872444425%2C%22model_selection_logic%22%3A3%7D&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMaaRlZwa4TmRr35EbRKe45opqqWzquDpxLoPl6a_nP90XlrFndAmj-Eti4LViLnnfxaArnW_92wfHWioVqmNpcGhlcnRleHTE7QAAAAxur1IXaROSyq2LX2RCRYcO2wIerDisvZ3qgZuu8yGpB00vdmYGiZhMR0jJj8_2N7jjhQN70WiSnVFsNFigvNHuLyezp9OtvPuq3ycWAir-yF3qg0mvgT42bD5d9T9M5rUey4KZwrtnuZZAnlDrS38KB1IS0ct7TGjPJuY0al6H4mYSEoC5rNouHPKL_ISaWbGlyki4cKaNIhGT_LaaO8igFRWZL9qBenWqO9emfuiJb-sB0TWpKoZ6TyvGPbnotAoqEtCksB3I2Az3sMQFtondoRcx2y8LmZ0Ew-0CbQOPo9ladk_Tu-9m6g&mmp_pid=an_18304480059&uls_trackid=56g7q6m3011k&utm_campaign=id_1GZtKGQV8ft&utm_content=----&utm_medium=affiliates&utm_source=an_18304480059&utm_term=ffsyf8iqoo5h",
+          "price": 3568.68,
+          "source": {
+            "shopId": "1622703158",
+            "itemId": "58255010690"
+          }
+        },
+        {
+          "store": "magalu",
+          "url": "https://magazineluiza.onelink.me/589508454/f8o3n9vz",
+          "price": 4100.32
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.com.br/Bundle-Nintendo-Switch-Digital-Mario/dp/B0F67B2D45?mcid=62464c394b683a04a6660416256cfc73&hvadid=709884703642&hvpos=&hvnetw=g&hvrand=666577772402011544&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1001773&hvtargid=pla-2429460206398&psc=1&hvocijid=666577772402011544-B0F67B2D45-&hvexpln=0&linkCode=sl2&tag=brunomotamont-20&linkId=a43d1fbd5c99a09ce5cea556d8143ebb&ref_=as_li_ss_tl&ascsubtag=srctok-66410948e649450e&btn_type=ss&btn_ref=srctok-66410948e649450e",
+          "price": 4549.9,
+          "source": {
+            "asin": "B0F67B2D45"
+          }
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.com.br/Bundle-Nintendo-Switch-Escolha-Nacional/dp/B0H2MZ1YK1?mcid=dec37b6d67f83dd1a19b01482c5c68d6&hvadid=709884703672&hvpos=&hvnetw=g&hvrand=666577772402011544&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1001773&hvtargid=pla-2488296189787&hvocijid=666577772402011544-B0H2MZ1YK1-&hvexpln=0&th=1&linkCode=sl2&tag=brunomotamont-20&linkId=09dd6ab3a5f1d537b8a81558cd960901&ref_=as_li_ss_tl&ascsubtag=srctok-1f068df0a35ec893&btn_type=ss&btn_ref=srctok-1f068df0a35ec893",
+          "price": 4463.07,
+          "source": {
+            "asin": "B0H2MZ1YK1"
+          }
+        }
+      ],
+      "category": "Games & Consoles",
+      "score": 8,
+      "video": "4",
+      "lists": [
+        "recomendacoes"
+      ],
+      "featured": true,
+      "testVideo": "https://www.tiktok.com/@delongeshop/video/7678801848836377863"
+    },
+    {
+      "id": "console-playstation-5-slim-digital-astro-bot-e-gran-turismo-7",
+      "title": "Console PlayStation 5 Slim Digital - Astro Bot e Gran Turismo 7",
+      "image": "https://i.pinimg.com/736x/de/d0/75/ded0753b459500c1c87f23602ce0c236.jpg",
+      "store": "mercadolivre",
+      "url": "https://www.mercadolivre.com.br/console-playstation5-slim-digital-pacote-astro-bot-e-gran-turismo-7-branco/p/MLB57081243?matt_event_ts=1786407063808&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=cb6abf95-1d82-4614-a40f-3eb6d544d5c5#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=3ce65f82-05ac-46d5-b6f0-104e93cec5c2&tracking_id=1f384368-111a-46ee-b6a4-834a52737762&c_id=/home/card-featured/element&c_uid=357ada23-80a0-4704-a0e3-4aa12670788e",
+      "price": 4277.91,
+      "oldPrice": null,
+      "links": [
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/console-playstation5-slim-digital-pacote-astro-bot-e-gran-turismo-7-branco/p/MLB57081243?matt_event_ts=1786407063808&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=cb6abf95-1d82-4614-a40f-3eb6d544d5c5#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=3ce65f82-05ac-46d5-b6f0-104e93cec5c2&tracking_id=1f384368-111a-46ee-b6a4-834a52737762&c_id=/home/card-featured/element&c_uid=357ada23-80a0-4704-a0e3-4aa12670788e",
+          "price": 4277.91
+        }
+      ],
+      "category": "Games & Consoles",
+      "score": 8.5,
+      "video": "5",
+      "lists": [
+        "recomendacoes"
+      ],
+      "featured": true
+    },
+    {
+      "id": "mini-compressor-de-ar-digital-portatil-recarregavel-usb-c-lumi",
+      "title": "Mini Compressor de Ar Digital Portátil Recarregável USB-C Lumi",
+      "image": "https://i.pinimg.com/736x/a4/ba/4d/a4ba4d581b6eb519cb2abac59b737306.jpg",
+      "store": "amazon",
+      "url": "https://www.amazon.com.br/Compressor-Port%C3%A1til-Calibrador-Bicicleta-Infl%C3%A1veis/dp/B0H8WJFSP3?mcid=048b3735984939d38755a3e3269900f2&hvadid=816168614593&hvpos=&hvnetw=g&hvrand=5094015400460105533&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9196119&hvtargid=pla-2492298577180&psc=1&hvocijid=5094015400460105533-B0H8WJFSP3-&hvexpln=0&linkCode=sl2&tag=brunomotamont-20&linkId=097d7658044f1b7bc0ad16f635413f78&ref_=as_li_ss_tl&ascsubtag=srctok-4fb8e5b90673b3fa&btn_type=ss&btn_ref=srctok-4fb8e5b90673b3fa",
+      "price": 59.89,
+      "oldPrice": null,
+      "links": [
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/mini-compressor-de-ar-digital-portatil-recarregavel-usb-c-lumi-para-pneus-de-carro-moto-e-bicicleta-inflador-eletrico-de-bolas-e-inflaveis-display-lcd-alta-pressao-sem-fio-preto/p/MLB66484377?matt_event_ts=1786407113546&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=67e16666-48ce-4aeb-a300-b48c550fd93e#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=84bd168d-7e3c-4f33-a0a3-631783a86392&tracking_id=3355fb74-f09d-447e-b152-340227a3c8a2&wid=MLB4992050909&sid=recos&c_id=/home/card-featured/element&c_uid=9efc33c3-6f8d-46a2-96d7-b8a9dc1f17db",
+          "price": 64.35
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.com.br/Compressor-Port%C3%A1til-Calibrador-Bicicleta-Infl%C3%A1veis/dp/B0H8WJFSP3?mcid=048b3735984939d38755a3e3269900f2&hvadid=816168614593&hvpos=&hvnetw=g&hvrand=5094015400460105533&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9196119&hvtargid=pla-2492298577180&psc=1&hvocijid=5094015400460105533-B0H8WJFSP3-&hvexpln=0&linkCode=sl2&tag=brunomotamont-20&linkId=097d7658044f1b7bc0ad16f635413f78&ref_=as_li_ss_tl&ascsubtag=srctok-4fb8e5b90673b3fa&btn_type=ss&btn_ref=srctok-4fb8e5b90673b3fa",
+          "price": 59.89,
+          "source": {
+            "asin": "B0H8WJFSP3"
+          }
+        }
+      ],
+      "category": "Ferramentas",
+      "score": 7.8,
+      "video": "6",
+      "lists": [
+        "testes"
+      ],
+      "featured": false,
+      "testVideo": "https://www.tiktok.com/@delongeshop/video/7646488720757034258?is_from_webapp=1&sender_device=pc"
+    },
+    {
+      "id": "caixa-de-som-led-bluetooth-magnetica-portatil-rgb",
+      "title": "Caixa de Som LED Bluetooth Magnética Portátil RGB",
+      "image": "https://i.pinimg.com/736x/1c/f7/43/1cf74388c18085dd0238c0eb4de697d5.jpg",
+      "store": "shopee",
+      "url": "https://shopee.com.br/opaanlp/465639879/58250888573?__mobile__=1&exp_group=rollout&gad_campaignid=23316793388&gad_source=1&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QABpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMHJtu46N4YL1ETOwWAbpdPCpoOnQDXHQJ5OvtcN0M_eDbRA41r_846ydnLzTRf_samdRHEh2GSlumtjiKqmNpcGhlcnRleHTElwAAAAyXBCoV24yz2NUlEjwLWwBx8ZrS1IJola7HxNVr_cg6B374D7TSs5yRPi2xcqnIyidTSxVZq_e_6d5kN0fkqPfcn-tePIa8ro-dC-ByV1ArctBFJth6SgEHMPx4K3WM-CY9odLxvEoz4ue4ddEiKdwz-zGpXhpQPMLg_QvroJ0QClz9p3UtbP8V4reQmit751d3u-Q&gbraid=0AAAAACoEtRlHQWjkxPLu21WDWdxfoM4cY&gclid=Cj0KCQjwkOvTBhDgARIsAKUNyRu3sz_sGYRDFMrLBun5YxuyKELSVy0_N7X11M8L3uFQ9_cMaFJTMh0aAjGrEALw_wcB&mmp_pid=an_18304480059&uls_trackid=56c1m8n800sh&utm_campaign=id_31O9bsxyEf3&utm_content=----&utm_medium=affiliates&utm_source=an_18304480059&utm_term=fcxt98ihahgt",
+      "price": 24.99,
+      "oldPrice": null,
+      "links": [
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.com.br/Bluetooth-magn%C3%A9tico-port%C3%A1til-atmosfera-colorida/dp/B0GRGFJVX7?mcid=c21c28a48c80394bb95dd361ec04432a&hvadid=709964503124&hvpos=&hvnetw=g&hvrand=13580278773665661722&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1001773&hvtargid=pla-2480312912295&psc=1&hvocijid=13580278773665661722-B0GRGFJVX7-&hvexpln=0&linkCode=sl2&tag=brunomotamont-20&linkId=c237dbe0e8c6514c12a0efdffad84f0b&ref_=as_li_ss_tl&ascsubtag=srctok-3e7bf05125f94ad0&btn_type=ss&btn_ref=srctok-3e7bf05125f94ad0",
+          "price": 57.99,
+          "source": {
+            "asin": "B0GRGFJVX7"
+          }
+        },
+        {
+          "store": "shopee",
+          "url": "https://shopee.com.br/opaanlp/465639879/58250888573?__mobile__=1&exp_group=rollout&gad_campaignid=23316793388&gad_source=1&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QABpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMHJtu46N4YL1ETOwWAbpdPCpoOnQDXHQJ5OvtcN0M_eDbRA41r_846ydnLzTRf_samdRHEh2GSlumtjiKqmNpcGhlcnRleHTElwAAAAyXBCoV24yz2NUlEjwLWwBx8ZrS1IJola7HxNVr_cg6B374D7TSs5yRPi2xcqnIyidTSxVZq_e_6d5kN0fkqPfcn-tePIa8ro-dC-ByV1ArctBFJth6SgEHMPx4K3WM-CY9odLxvEoz4ue4ddEiKdwz-zGpXhpQPMLg_QvroJ0QClz9p3UtbP8V4reQmit751d3u-Q&gbraid=0AAAAACoEtRlHQWjkxPLu21WDWdxfoM4cY&gclid=Cj0KCQjwkOvTBhDgARIsAKUNyRu3sz_sGYRDFMrLBun5YxuyKELSVy0_N7X11M8L3uFQ9_cMaFJTMh0aAjGrEALw_wcB&mmp_pid=an_18304480059&uls_trackid=56c1m8n800sh&utm_campaign=id_31O9bsxyEf3&utm_content=----&utm_medium=affiliates&utm_source=an_18304480059&utm_term=fcxt98ihahgt",
+          "price": 24.99,
+          "source": {
+            "shopId": "465639879",
+            "itemId": "58250888573"
+          }
+        }
+      ],
+      "category": "Áudio",
+      "score": 7,
+      "video": "7",
+      "lists": [
+        "testes"
+      ],
+      "featured": false,
+      "testVideo": "https://www.tiktok.com/@delongeshop/video/7631411023202749717?is_from_webapp=1&sender_device=pc"
+    },
+    {
+      "id": "rosa-a-bela-e-a-fera-galaxy-rose-em-cupula-de-vidro-zwmbyn",
+      "title": "Rosa A Bela e a Fera Galaxy Rose em Cúpula de Vidro ZWMBYN",
+      "image": "https://i.pinimg.com/736x/63/60/5d/63605d374b3cd42099bcf3ffe14284f2.jpg",
+      "store": "amazon",
+      "url": "https://www.amazon.com.br/ZWMBYN-Presentes-Namorados-artificial-anivers%C3%A1rio/dp/B0BR5GJQ6Y?mcid=66275aee1dbd3764b85f585910c37f5e&hvadid=710048990078&hvpos=&hvnetw=g&hvrand=9541597099077954343&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1001773&hvtargid=pla-2228903971604&psc=1&hvocijid=9541597099077954343-B0BR5GJQ6Y-&hvexpln=0&linkCode=sl2&tag=brunomotamont-20&linkId=83a59d65c350768a46513ec1ba61d679&ref_=as_li_ss_tl&ascsubtag=srctok-47c6d2117ffaef4b&btn_type=ss&btn_ref=srctok-47c6d2117ffaef4b",
+      "price": 26.89,
+      "oldPrice": null,
+      "links": [
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.com.br/ZWMBYN-Presentes-Namorados-artificial-anivers%C3%A1rio/dp/B0BR5GJQ6Y?mcid=66275aee1dbd3764b85f585910c37f5e&hvadid=710048990078&hvpos=&hvnetw=g&hvrand=9541597099077954343&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1001773&hvtargid=pla-2228903971604&psc=1&hvocijid=9541597099077954343-B0BR5GJQ6Y-&hvexpln=0&linkCode=sl2&tag=brunomotamont-20&linkId=83a59d65c350768a46513ec1ba61d679&ref_=as_li_ss_tl&ascsubtag=srctok-47c6d2117ffaef4b&btn_type=ss&btn_ref=srctok-47c6d2117ffaef4b",
+          "price": 26.89,
+          "source": {
+            "asin": "B0BR5GJQ6Y"
+          }
+        },
+        {
+          "store": "shopee",
+          "url": "https://shopee.com.br/opaanlp/1246350333/48658406099?__mobile__=1&exp_group=rollout&gad_campaignid=23353217471&gad_source=1&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QABpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMHJtu46N4YL1ETOwWAbpdPCpoOnQDXHQJ5OvtcN0M_eDbRA41r_846ydnLzTRf_samdRHEh2GSlumtjiKqmNpcGhlcnRleHTEmQAAAAyEIc631GCkI8aCv3gP2ZpCT0gcxH269uoLBgF-Dp21NvQXduVckrzUPeywWBEyJSLFb3JsaQeUozeK9MY9TgoACyC-Ro68s2h8Gu_RGn_Ds1d1ZouT7tZ7PR-nWcOxzjnZ8HuXIB4D-c0hDgAheFC2xavosgKRvfTCeLsGa6irq8kpcyi9twlrvfdxsanXsZr6NatX7w&gbraid=0AAAAACoEtRl9qB42QIyZdoaxAxm1GglpW&gclid=Cj0KCQjwkOvTBhDgARIsAKUNyRtKCqD1iK7HWKBeTZIXlZoBFJfvw51JN_FBayxV1nAexEVGA2_y5QgaAvylEALw_wcB&mmp_pid=an_18304480059&uls_trackid=56c1n1gl01jl&utm_campaign=id_56XYOvV1QT3&utm_content=----&utm_medium=affiliates&utm_source=an_18304480059&utm_term=fcxtuhso552m",
+          "price": 44.97,
+          "source": {
+            "shopId": "1246350333",
+            "itemId": "48658406099"
+          }
+        },
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/rosa-encantada-cupula-rosa-bela-e-a-fera-o-pequeno-principe/up/MLBU3828489019?pdp_filters=item_id%3AMLB4516591251&matt_event_ts=1786456201530&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=c5764dcf-3e32-4aea-be6d-cf1e4dc30242#polycard_client=recommendations_home_affiliate-profile&wid=MLB4516591251&sid=recos&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=97b660b7-687c-4fa8-ace9-4ef3fd532311&tracking_id=073d608d-3b3a-45d4-a60a-83851bdab26d&c_id=/home/card-featured/element&c_uid=54a418b7-da63-4bce-a5ff-eacce591c658",
+          "price": 36.0,
+          "source": {
+            "itemId": "MLB4516591251"
+          }
+        }
+      ],
+      "category": "Iluminação",
+      "score": 5,
+      "video": "8",
+      "lists": [
+        "testes"
+      ],
+      "featured": false,
+      "testVideo": "https://www.tiktok.com/@delongeshop/video/7631676732088618260?is_from_webapp=1&sender_device=pc"
+    },
+    {
+      "id": "suporte-magnetico-de-pescoco-silicone-universal-ajustavel",
+      "title": "Suporte Magnético de Pescoço Silicone Universal Ajustável",
+      "image": "https://i.pinimg.com/736x/e9/d2/fc/e9d2fc51b58a8992bd513a001e3635df.jpg",
+      "store": "shopee",
+      "url": "https://shopee.com.br/product/373745451/27692919424?exp_group=rollout&gad_campaignid=23660883339&gad_source=1&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QABpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMHJtu46N4YL1ETOwWAbpdPCpoOnQDXHQJ5OvtcN0M_eDbRA41r_846ydnLzTRf_samdRHEh2GSlumtjiKqmNpcGhlcnRleHTElwAAAAx6R5HNnIpmlCScojIhEZZ7OR4F04vGHhqpS33i39s49w3OvoWHzG8X0r8sPR5m9J7EojAzYW751ug2QBEWY4WLZhyKIhpVx2hqw7BVSBrjZ8M6MKqHgecv8g2mRDcklj9gd_IPgD9-0gbZhjR3EcO4edUH0XC_LgGXWr8fM6pvrrWJwECqEunWcEbLVWaH0uAY8OE&gbraid=0AAAAACoEtRlHTnIkmbgbPVoVrPuk9Q55P&gclid=Cj0KCQjwkOvTBhDgARIsAKUNyRvs__Bj-UaFHhZ3SOEfcVb1whJNmIOyevYHhJZJXf4NqjQebo6psh4aAqWhEALw_wcB&mmp_pid=an_18304480059&uls_trackid=56c1o41700m8&utm_campaign=id_AXALriGIRfl&utm_content=----&utm_medium=affiliates&utm_source=an_18304480059&utm_term=fcxuoqh9hiab",
+      "price": 91.41,
+      "oldPrice": null,
+      "links": [
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/suporte-magnetico-de-pescoco-silicone-universal-ajustavel/up/MLBU3509482748?pdp_filters=item_id%3AMLB4265496703&matt_event_ts=1786407318389&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=c9d731cc-de62-4ebc-b575-5a993a5f59cd#polycard_client=recommendations_home_affiliate-profile&wid=MLB4265496703&sid=recos&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=147ca1c5-9021-4700-9798-9e823a3b88c1&tracking_id=f1e73d96-c2b3-489f-82c3-f27165176ab6&c_id=/home/card-featured/element&c_uid=15482385-88e7-4f17-933e-ffb72ba795fb",
+          "price": 169.0,
+          "source": {
+            "itemId": "MLB4265496703"
+          }
+        },
+        {
+          "store": "shopee",
+          "url": "https://shopee.com.br/product/373745451/27692919424?exp_group=rollout&gad_campaignid=23660883339&gad_source=1&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QABpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMHJtu46N4YL1ETOwWAbpdPCpoOnQDXHQJ5OvtcN0M_eDbRA41r_846ydnLzTRf_samdRHEh2GSlumtjiKqmNpcGhlcnRleHTElwAAAAx6R5HNnIpmlCScojIhEZZ7OR4F04vGHhqpS33i39s49w3OvoWHzG8X0r8sPR5m9J7EojAzYW751ug2QBEWY4WLZhyKIhpVx2hqw7BVSBrjZ8M6MKqHgecv8g2mRDcklj9gd_IPgD9-0gbZhjR3EcO4edUH0XC_LgGXWr8fM6pvrrWJwECqEunWcEbLVWaH0uAY8OE&gbraid=0AAAAACoEtRlHTnIkmbgbPVoVrPuk9Q55P&gclid=Cj0KCQjwkOvTBhDgARIsAKUNyRvs__Bj-UaFHhZ3SOEfcVb1whJNmIOyevYHhJZJXf4NqjQebo6psh4aAqWhEALw_wcB&mmp_pid=an_18304480059&uls_trackid=56c1o41700m8&utm_campaign=id_AXALriGIRfl&utm_content=----&utm_medium=affiliates&utm_source=an_18304480059&utm_term=fcxuoqh9hiab",
+          "price": 91.41,
+          "source": {
+            "shopId": "373745451",
+            "itemId": "27692919424"
+          }
+        }
+      ],
+      "category": "Foto, Vídeo & Conteúdo",
+      "score": 7,
+      "video": "9",
+      "lists": [
+        "testes"
+      ],
+      "featured": false,
+      "testVideo": "https://www.tiktok.com/@delongeshop/video/7633655840330779922?is_from_webapp=1&sender_device=pc"
+    },
+    {
+      "id": "mini-luz-led-rgb-recarregavel-ulanzi-vl49",
+      "title": "Mini Luz LED RGB Recarregável Ulanzi VL49",
+      "image": "https://i.pinimg.com/736x/fa/87/06/fa8706b05ecb596c3180e4c8dfafdfbd.jpg",
+      "store": "mercadolivre",
+      "url": "https://www.mercadolivre.com.br/lampada-recarregavel-ulanzi-vl49-rgb-para-camera-ou-smartphone-com-estrutura-branca/p/MLB36127837?matt_event_ts=1786456618267&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=784df4b2-a5eb-4db3-a11e-d0f578d713b3#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=0db806d7-60f8-45c4-be79-b49406573081&tracking_id=d8369021-056e-4bd1-b043-cc392fd023b0&wid=MLB4757592105&sid=recos&c_id=/home/card-featured/element&c_uid=84d3b803-3ee1-4278-8f8a-cb3178f83bbe",
+      "price": 129.0,
+      "oldPrice": null,
+      "links": [
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.com.br/Recarreg%C3%A1vel-Temperatura-2500K-9000K-Bateria-Ilumina%C3%A7%C3%A3o/dp/B0DX2BQLMV?mcid=beb9fb78c7993354a83ace73ef6bc7b4&hvadid=709964503121&hvpos=&hvnetw=g&hvrand=4122221297959590147&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1001773&hvtargid=pla-2403671372818&psc=1&hvocijid=4122221297959590147-B0DX2BQLMV-&hvexpln=0&linkCode=sl2&tag=brunomotamont-20&linkId=93196f556437a41fb7d4ee3af00b3a04&ref_=as_li_ss_tl&ascsubtag=srctok-14cb5b560ed2b8e6&btn_type=ss&btn_ref=srctok-14cb5b560ed2b8e6",
+          "price": 137.0,
+          "source": {
+            "asin": "B0DX2BQLMV"
+          }
+        },
+        {
+          "store": "aliexpress",
+          "url": "https://pt.aliexpress.com/item/1005001616242515.html?aff_fcid=b388a557e80741d08135f718f8049eb6-1786456507685-06944-_c3e9JikL&tt=CPS_NORMAL&aff_fsk=_c3e9JikL&aff_platform=shareComponent-detail&sk=_c3e9JikL&aff_trace_key=b388a557e80741d08135f718f8049eb6-1786456507685-06944-_c3e9JikL&terminal_id=d10a8d64d3554e44a66a9d1bdfa51f39&afSmartRedirect=y",
+          "price": 130.59
+        },
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/lampada-recarregavel-ulanzi-vl49-rgb-para-camera-ou-smartphone-com-estrutura-branca/p/MLB36127837?matt_event_ts=1786456618267&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=784df4b2-a5eb-4db3-a11e-d0f578d713b3#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=0db806d7-60f8-45c4-be79-b49406573081&tracking_id=d8369021-056e-4bd1-b043-cc392fd023b0&wid=MLB4757592105&sid=recos&c_id=/home/card-featured/element&c_uid=84d3b803-3ee1-4278-8f8a-cb3178f83bbe",
+          "price": 129.0
+        }
+      ],
+      "category": "Foto, Vídeo & Conteúdo",
+      "score": 8,
+      "video": "10",
+      "lists": [
+        "testes"
+      ],
+      "featured": false,
+      "testVideo": "https://www.tiktok.com/@delongeshop/video/7635181274679758101?is_from_webapp=1&sender_device=pc"
+    },
+    {
+      "id": "smartband-xiaomi-mi-band-10-amoled-1-72-preto",
+      "title": "Smartband Xiaomi Mi Band 10 AMOLED 1.72 Preto",
+      "image": "https://i.pinimg.com/736x/03/fe/10/03fe1053a2dbe387ddde40749e862e3e.jpg",
+      "store": "shopee",
+      "url": "https://shopee.com.br/opaanlp/1732441484/58209637503?__mobile__=1&exp_group=rollout&gad_campaignid=23918854032&gad_source=1&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QABpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMHJtu46N4YL1ETOwWAbpdPCpoOnQDXHQJ5OvtcN0M_eDbRA41r_846ydnLzTRf_samdRHEh2GSlumtjiKqmNpcGhlcnRleHTEmQAAAAw8fBwbFNVWbdYO3BkxOm8Ca36by5bR7lgFBvXpgFJWLgYLPi--tOSWJO3L9AC5SVLjmLwC2zgVn6TsTc-EEacbaF_pqb90tlEstRRYaHwbmzCkhbLqoBKsikG2Yen6MT_W05Ep6ZRdNfkhHRbWHKNtC0R3kmlwbuPhiEv6tfaQ4SFs8jL392WqJtV2qoVWbpPRsYUvZQ&gbraid=0AAAAACoEtRmFXasS6QU_Xab6stwzj7X4S&gclid=Cj0KCQjwkOvTBhDgARIsAKUNyRvBCh5ZOX1Uh7SmBY2xtn7Kytj3kPbX2VOo8845RtuRWjKBkidNzpYaAhrbEALw_wcB&mmp_pid=an_18304480059&uls_trackid=56c1q8tt01k3&utm_campaign=id_7qRcvuglzyL&utm_content=----&utm_medium=affiliates&utm_source=an_18304480059&utm_term=fcxwc2zn8huy",
+      "price": 268.2,
+      "oldPrice": null,
+      "links": [
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/smartband-mi-band-10-amoled-172-preto-c-deteccao-natacao-bateria-21-dias/p/MLB62444357?pdp_filters=item_id%3AMLB6478799156&matt_event_ts=1786407382901&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=3f2e9431-a226-4b8c-bc3d-32fd2edd1848#polycard_client=recommendations_home_affiliate-profile&wid=MLB6478799156&sid=recos&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=8f4940be-a1f1-454b-ba0c-2760cf18e5fb&tracking_id=7c383044-db4f-4569-ac9f-993a0109d176&c_id=/home/card-featured/element&c_uid=44ccb95e-dca3-4495-8d71-4185a9e50d55",
+          "price": null
+        },
+        {
+          "store": "shopee",
+          "url": "https://shopee.com.br/opaanlp/1732441484/58209637503?__mobile__=1&exp_group=rollout&gad_campaignid=23918854032&gad_source=1&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QABpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMHJtu46N4YL1ETOwWAbpdPCpoOnQDXHQJ5OvtcN0M_eDbRA41r_846ydnLzTRf_samdRHEh2GSlumtjiKqmNpcGhlcnRleHTEmQAAAAw8fBwbFNVWbdYO3BkxOm8Ca36by5bR7lgFBvXpgFJWLgYLPi--tOSWJO3L9AC5SVLjmLwC2zgVn6TsTc-EEacbaF_pqb90tlEstRRYaHwbmzCkhbLqoBKsikG2Yen6MT_W05Ep6ZRdNfkhHRbWHKNtC0R3kmlwbuPhiEv6tfaQ4SFs8jL392WqJtV2qoVWbpPRsYUvZQ&gbraid=0AAAAACoEtRmFXasS6QU_Xab6stwzj7X4S&gclid=Cj0KCQjwkOvTBhDgARIsAKUNyRvBCh5ZOX1Uh7SmBY2xtn7Kytj3kPbX2VOo8845RtuRWjKBkidNzpYaAhrbEALw_wcB&mmp_pid=an_18304480059&uls_trackid=56c1q8tt01k3&utm_campaign=id_7qRcvuglzyL&utm_content=----&utm_medium=affiliates&utm_source=an_18304480059&utm_term=fcxwc2zn8huy",
+          "price": 268.2,
+          "source": {
+            "shopId": "1732441484",
+            "itemId": "58209637503"
+          }
+        }
+      ],
+      "category": "Tecnologia",
+      "score": 8.5,
+      "video": "11",
+      "lists": [
+        "testes"
+      ],
+      "featured": false,
+      "testVideo": "https://www.tiktok.com/@delongeshop/video/7638327139850390802?is_from_webapp=1&sender_device=pc"
+    },
+    {
+      "id": "suporte-de-celular-com-grip-bluetooth-magnetico-ulanzi-ma35",
+      "title": "Suporte de Celular com Grip Bluetooth Magnético Ulanzi MA35",
+      "image": "https://i.pinimg.com/736x/1c/cc/93/1ccc93042b14590bfbbafdfe2c065cff.jpg",
+      "store": "aliexpress",
+      "url": "https://pt.aliexpress.com/item/1005006467720982.html?aff_fcid=3084f5c9c5e849cc909c38a065208a9e-1786457230284-06271-_c4SMFCrv&tt=CPS_NORMAL&aff_fsk=_c4SMFCrv&aff_platform=shareComponent-detail&sk=_c4SMFCrv&aff_trace_key=3084f5c9c5e849cc909c38a065208a9e-1786457230284-06271-_c4SMFCrv&terminal_id=d10a8d64d3554e44a66a9d1bdfa51f39&afSmartRedirect=y",
+      "price": 124.75,
+      "oldPrice": null,
+      "links": [
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/suporte-de-celular-com-grip-bluetooth-magnetico-ulanzi-ma35-cor-preto/p/MLB37947811?pdp_filters=item_id%3AMLB7043571586&matt_event_ts=1786407419681&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=c9b3eb54-28be-4285-a9c7-13e2d8e63e3a#polycard_client=recommendations_home_affiliate-profile&wid=MLB7043571586&sid=recos&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=3ae2a144-9071-4e27-abd2-17d35dc2621e&tracking_id=4bc6e5e2-13e7-474a-a5d3-465819c8f2ed&c_id=/home/card-featured/element&c_uid=2fedda3b-e61f-4845-a8de-11507dcc76f2",
+          "price": null
+        },
+        {
+          "store": "aliexpress",
+          "url": "https://pt.aliexpress.com/item/1005006467720982.html?aff_fcid=3084f5c9c5e849cc909c38a065208a9e-1786457230284-06271-_c4SMFCrv&tt=CPS_NORMAL&aff_fsk=_c4SMFCrv&aff_platform=shareComponent-detail&sk=_c4SMFCrv&aff_trace_key=3084f5c9c5e849cc909c38a065208a9e-1786457230284-06271-_c4SMFCrv&terminal_id=d10a8d64d3554e44a66a9d1bdfa51f39&afSmartRedirect=y",
+          "price": 124.75
+        }
+      ],
+      "category": "Foto, Vídeo & Conteúdo",
+      "score": 7.5,
+      "video": "12",
+      "lists": [
+        "recomendacoes",
+        "testes"
+      ],
+      "featured": false,
+      "testVideo": "https://www.tiktok.com/@delongeshop/video/7635178683904609556?is_from_webapp=1&sender_device=pc"
+    },
+    {
+      "id": "capacete-couro-coquinho-pro-tork-custom-bike-moto-preto",
+      "title": "Capacete Couro Coquinho Pro Tork Custom Bike Moto Preto",
+      "image": "https://i.pinimg.com/736x/04/38/7d/04387dd8b9edf28ce300263c55307a70.jpg",
+      "store": "mercadolivre",
+      "url": "https://www.mercadolivre.com.br/capacete-couro-coquinho-pro-tork-custom-bike-moto-cor-preto/p/MLB19504236?pdp_filters=item_id%3AMLB5269909524&matt_event_ts=1786407584398&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=1f994ec9-3f2b-4154-8f1f-af43ae27bd3b#polycard_client=recommendations_home_affiliate-profile&wid=MLB5269909524&sid=recos&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=d9124104-bca8-412a-a7a7-0892119ac0f7&tracking_id=59ae5256-5627-4e79-8d99-739030f773bb&c_id=/home/card-featured/element&c_uid=1e24aaa7-19f7-41b7-ace5-e2d282912780",
+      "price": 65.56,
+      "oldPrice": null,
+      "links": [
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/capacete-couro-coquinho-pro-tork-custom-bike-moto-cor-preto/p/MLB19504236?pdp_filters=item_id%3AMLB5269909524&matt_event_ts=1786407584398&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=1f994ec9-3f2b-4154-8f1f-af43ae27bd3b#polycard_client=recommendations_home_affiliate-profile&wid=MLB5269909524&sid=recos&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=d9124104-bca8-412a-a7a7-0892119ac0f7&tracking_id=59ae5256-5627-4e79-8d99-739030f773bb&c_id=/home/card-featured/element&c_uid=1e24aaa7-19f7-41b7-ace5-e2d282912780",
+          "price": 65.56
+        },
+        {
+          "store": "shopee",
+          "url": "https://shopee.com.br/product/380607313/22599350880?exp_group=rollout&gad_campaignid=23451162209&gad_source=1&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QABpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMHJtu46N4YL1ETOwWAbpdPCpoOnQDXHQJ5OvtcN0M_eDbRA41r_846ydnLzTRf_samdRHEh2GSlumtjiKqmNpcGhlcnRleHTElwAAAAyZgEgxUSqI6fsM445sWJVwxnClURDlpV_yy6oUfKXjlreh376ZY-FtE3IN9YeCNKrVH0XWqmbbaT5YOPm_hJuIJMXnJvrhyLch6r3u07SFs3_iSl6FMPk4HmvZDgsdMt6aCLM4Knh5baLQm9TqnxfPL83YQUv50kMmtMaDs1B_we_raIY8hmV_Gd3Xf77DlTDljd4&gbraid=0AAAAACoEtRkgqitZHtuV2N6tCNwgR6cUp&gclid=Cj0KCQjwkOvTBhDgARIsAKUNyRsEWbCweCx0T5rXUs4XbF92h3UhM1tov50LDMbm35Q67jtNXZs-GSkaAjE6EALw_wcB&mmp_pid=an_18304480059&uls_trackid=56c1rhkk00sj&utm_campaign=id_9psfA8rlv1V&utm_content=----&utm_medium=affiliates&utm_source=an_18304480059&utm_term=fcxxbcw4xyr7",
+          "price": 121.89,
+          "source": {
+            "shopId": "380607313",
+            "itemId": "22599350880"
+          }
+        }
+      ],
+      "category": "Mobilidade",
+      "score": 6.5,
+      "video": "13",
+      "lists": [
+        "testes"
+      ],
+      "featured": false,
+      "testVideo": "https://www.tiktok.com/@delongeshop/video/7646620634239290645?is_from_webapp=1&sender_device=pc"
+    },
+    {
+      "id": "ulanzi-a21-2-4g-mini-microfone-de-lapela-sem-fio-usb-c",
+      "title": "Ulanzi A21 2.4G Mini Microfone de Lapela Sem Fio USB-C",
+      "image": "https://i.pinimg.com/736x/b5/cd/09/b5cd0910d7aeb4b5f9a72bee95ee5306.jpg",
+      "store": "mercadolivre",
+      "url": "https://www.mercadolivre.com.br/ulanzi-a21-24g-mini-microfone-de-lapela-sem-fio-usbc-preto/up/MLBU4054622688?pdp_filters=item_id%3AMLB4736746909&matt_event_ts=1786407613980&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=c93885a2-aed8-44d3-ab96-9a5fa011ab58#polycard_client=recommendations_home_affiliate-profile&wid=MLB4736746909&sid=recos&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=a33a36f9-bce0-4c61-908e-459f87fbee67&tracking_id=f33789fc-8ce0-44b9-9d0a-9d1e825c7b3e&c_id=/home/card-featured/element&c_uid=d3c17702-192c-46d1-a7c9-c92e00df529c",
+      "price": 199.0,
+      "oldPrice": null,
+      "links": [
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/ulanzi-a21-24g-mini-microfone-de-lapela-sem-fio-usbc-preto/up/MLBU4054622688?pdp_filters=item_id%3AMLB4736746909&matt_event_ts=1786407613980&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=c93885a2-aed8-44d3-ab96-9a5fa011ab58#polycard_client=recommendations_home_affiliate-profile&wid=MLB4736746909&sid=recos&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=a33a36f9-bce0-4c61-908e-459f87fbee67&tracking_id=f33789fc-8ce0-44b9-9d0a-9d1e825c7b3e&c_id=/home/card-featured/element&c_uid=d3c17702-192c-46d1-a7c9-c92e00df529c",
+          "price": 199.0,
+          "source": {
+            "itemId": "MLB4736746909"
+          }
+        },
+        {
+          "store": "aliexpress",
+          "url": "https://pt.aliexpress.com/item/1005010745589649.html?aff_fcid=ff2f7aa792fd4b2880217a828a61261c-1786457737225-07947-_c4EkqPkR&tt=CPS_NORMAL&aff_fsk=_c4EkqPkR&aff_platform=shareComponent-detail&sk=_c4EkqPkR&aff_trace_key=ff2f7aa792fd4b2880217a828a61261c-1786457737225-07947-_c4EkqPkR&terminal_id=d10a8d64d3554e44a66a9d1bdfa51f39&afSmartRedirect=y",
+          "price": 218.24
+        }
+      ],
+      "category": "Áudio",
+      "score": 7,
+      "video": "14",
+      "lists": [
+        "recomendacoes",
+        "testes"
+      ],
+      "featured": true,
+      "testVideo": "https://www.tiktok.com/@delongeshop/video/7646853133171232007?is_from_webapp=1&sender_device=pc"
+    },
+    {
+      "id": "intercomunicador-bluetooth-para-capacete-jzaq-y12-5-3",
+      "title": "Intercomunicador Bluetooth para Capacete JZAQ Y12 5.3",
+      "image": "https://i.pinimg.com/736x/38/f4/b6/38f4b6cef08a0f8e6ccef04ef862cb86.jpg",
+      "store": "mercadolivre",
+      "url": "https://www.mercadolivre.com.br/intercomunicador-bluetooth-capacete-comunicacao-jzaq-y12-53/p/MLB62090194?matt_event_ts=1786407687527&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=61107594-6be4-4c32-a720-0b0f8a73c75d#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=b64167ad-96d8-4a75-a13f-800fb056961d&tracking_id=7cfc9aae-f0bf-4b1c-9b64-cc0927bfe2f3&wid=MLB4469426047&sid=recos&c_id=/home/card-featured/element&c_uid=5b44d2bd-fd51-4418-8af9-40138689254d",
+      "price": 65.09,
+      "oldPrice": null,
+      "links": [
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/intercomunicador-bluetooth-capacete-comunicacao-jzaq-y12-53/p/MLB62090194?matt_event_ts=1786407687527&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=61107594-6be4-4c32-a720-0b0f8a73c75d#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=b64167ad-96d8-4a75-a13f-800fb056961d&tracking_id=7cfc9aae-f0bf-4b1c-9b64-cc0927bfe2f3&wid=MLB4469426047&sid=recos&c_id=/home/card-featured/element&c_uid=5b44d2bd-fd51-4418-8af9-40138689254d",
+          "price": 65.09
+        },
+        {
+          "store": "shopee",
+          "url": "https://shopee.com.br/opaanlp/1705718040/58204620458?__mobile__=1&exp_group=rollout&gad_campaignid=23671189825&gad_source=1&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QABpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMHJtu46N4YL1ETOwWAbpdPCpoOnQDXHQJ5OvtcN0M_eDbRA41r_846ydnLzTRf_samdRHEh2GSlumtjiKqmNpcGhlcnRleHTEmQAAAAw9ifhMFwgHxjlXHkICEafUh-b3lFlX05oWAz31zfNBKjXiEc6Gz1RuNO44nGOfQxDxCLOaQBO5iKPFSSITje8ceGponjinYaOTeGYspcVHpdGEhaCmmTitsznPq8XjFYK59HVbff4c6gRG4EfV0GdIZmatThx_QY4RGRxzv8UfOVd493f-MSJb_hIcuJl9V7Q9BQlgqQ&gbraid=0AAAAACoEtRngTshugjAoohBi1Hf-jKp_y&gclid=Cj0KCQjwkOvTBhDgARIsAKUNyRt3JBEJbGP0zRz7XrwgYwbioNdrPmJLDCgSlZYzmU_-C9QkG6mx4ikaAiRVEALw_wcB&mmp_pid=an_18304480059&model=129839955037&uls_trackid=56c1sp9m00ht&utm_campaign=id_AYi7A64d8MT&utm_content=----&utm_medium=affiliates&utm_source=an_18304480059&utm_term=fcxy9sdkjks2",
+          "price": 68.1,
+          "source": {
+            "shopId": "1705718040",
+            "itemId": "58204620458"
+          }
+        }
+      ],
+      "category": "Mobilidade",
+      "score": 7,
+      "video": "15",
+      "lists": [
+        "testes"
+      ],
+      "featured": false,
+      "testVideo": "https://www.tiktok.com/@delongeshop/video/7647184429705661703?is_from_webapp=1&sender_device=pc"
+    },
+    {
+      "id": "garrafa-termica-grande-capacidade-1700ml-branco",
+      "title": "Garrafa Térmica Grande Capacidade 1700mL Branco",
+      "image": "https://i.pinimg.com/736x/b9/5b/b4/b95bb43fd2d073de4331c1a23e38cb71.jpg",
+      "store": "shopee",
+      "url": "https://shopee.com.br/MODUS-Garrafa-T%C3%A9rmica-Isolada-a-V%C3%A1cuo-De-Inox-1700ml-Grande-Capacidade-i.534109767.23792061097?gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QABpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMHJtu46N4YL1ETOwWAbpdPCpoOnQDXHQJ5OvtcN0M_eDbRA41r_846ydnLzTRf_samdRHEh2GSlumtjiKqmNpcGhlcnRleHTE0QAAAAwhzmSYH2qfCs5RYRFiAqa1G5uTHoxPxai_a-Aty4NeqMOAzSRueh43kNi-B2xianFh6P1Nov8JUhPs8ulYrZOnf0WbEkncRG3jmffCJMSUD8bzJFrN4e5PmNYkJr479WWASp1Tf196cm4DRMMfllysZzh4mI86cS892Yjr1l6qgQmr8fzB2nd2XsR3_MGJ4758tbMMmRbmqSG5kWSqy0kCcfc2JDXbNflCd2xnNcYA3uJ3vYgRDu7KnvVG3-zF6BeJcTMwTxY2mqU3TG4p&mmp_pid=an_18304480059&uls_trackid=56c1tf1501ht&utm_campaign=id_A2YCjEXWXrl&utm_content=----&utm_medium=affiliates&utm_source=an_18304480059&utm_term=fcxysjrdxxpw",
+      "price": 79.99,
+      "oldPrice": null,
+      "links": [
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.com.br/Garrafa-T%C3%A9rmica-Grande-Capacidade-Quente/dp/B0GQFBSQH1?source=ps-sl-shoppingads-lpcontext&smid=A1D0S0U097CJG5&th=1&linkCode=sl2&tag=brunomotamont-20&linkId=4b97f0d5ced6204f5a4898dda614c0da&ref_=as_li_ss_tl&ascsubtag=srctok-75bddca67dddc66c&btn_type=ss&btn_ref=srctok-75bddca67dddc66c",
+          "price": 103.98,
+          "source": {
+            "asin": "B0GQFBSQH1"
+          }
+        },
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/modus-garrafa-termica-gigante-1700ml-isolamento-a-vacuo-azul-aco/p/MLB67778747?matt_event_ts=1786458016470&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=cac4817f-7c7a-4856-a30e-130b693a9e8d#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=4a50ddb6-41cd-431b-83ee-c1f68a9b042d&tracking_id=ddfd7626-1a75-4746-80a5-7e0c8422ead4&wid=MLB7122459426&sid=recos&c_id=/home/card-featured/element&c_uid=2667b63d-ae0b-47a9-b53a-18759c195e75",
+          "price": 99.27
+        },
+        {
+          "store": "shopee",
+          "url": "https://shopee.com.br/MODUS-Garrafa-T%C3%A9rmica-Isolada-a-V%C3%A1cuo-De-Inox-1700ml-Grande-Capacidade-i.534109767.23792061097?gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QABpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMHJtu46N4YL1ETOwWAbpdPCpoOnQDXHQJ5OvtcN0M_eDbRA41r_846ydnLzTRf_samdRHEh2GSlumtjiKqmNpcGhlcnRleHTE0QAAAAwhzmSYH2qfCs5RYRFiAqa1G5uTHoxPxai_a-Aty4NeqMOAzSRueh43kNi-B2xianFh6P1Nov8JUhPs8ulYrZOnf0WbEkncRG3jmffCJMSUD8bzJFrN4e5PmNYkJr479WWASp1Tf196cm4DRMMfllysZzh4mI86cS892Yjr1l6qgQmr8fzB2nd2XsR3_MGJ4758tbMMmRbmqSG5kWSqy0kCcfc2JDXbNflCd2xnNcYA3uJ3vYgRDu7KnvVG3-zF6BeJcTMwTxY2mqU3TG4p&mmp_pid=an_18304480059&uls_trackid=56c1tf1501ht&utm_campaign=id_A2YCjEXWXrl&utm_content=----&utm_medium=affiliates&utm_source=an_18304480059&utm_term=fcxysjrdxxpw",
+          "price": 79.99,
+          "source": {
+            "shopId": "534109767",
+            "itemId": "23792061097"
+          }
+        }
+      ],
+      "category": "Casa & Cozinha",
+      "score": 6,
+      "video": "16",
+      "lists": [
+        "recomendacoes",
+        "testes"
+      ],
+      "featured": true,
+      "testVideo": "https://www.tiktok.com/@delongeshop/video/7648075337196129554"
+    },
+    {
+      "id": "kit-2-calca-poliamida-jogger-com-elastano-active-verao-dry-fitb",
+      "title": "Kit 2 Calça Poliamida Jogger Com Elastano Active Verão Dry Fitb",
+      "image": "https://i.pinimg.com/736x/4a/26/17/4a2617e4b65986cc64cebcafa315d256.jpg",
+      "store": "tiktok",
+      "url": "https://vt.tiktok.com/ZS9kHm7gLVXB9-c6s2E/",
+      "price": 73.97,
+      "oldPrice": null,
+      "links": [
+        {
+          "store": "tiktok",
+          "url": "https://vt.tiktok.com/ZS9kHm7gLVXB9-c6s2E/",
+          "price": 73.97
+        },
+        {
+          "store": "mercadolivre",
+          "url": "https://produto.mercadolivre.com.br/MLB-4592887387-kit-2-calca-tactel-jogger-com-elastano-active-vero-dry-fit-_JM?searchVariation=192780523758&matt_event_ts=1786977797272&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=582d811b-16e4-4716-84b0-044718517aaa#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=c0923554-95b7-492b-8eef-2ea05b7f5049&tracking_id=09123fc8-0071-4e24-bbed-25bb15ca363d&sid=recos&c_id=/home/card-featured/element&c_uid=60bc075d-4522-4fbc-bd3f-0aac2fb9d8bc",
+          "price": null,
+          "source": {
+            "itemId": "MLB4592887387"
+          }
+        }
+      ],
+      "category": "Organização",
+      "score": 8.5,
+      "video": "17",
+      "lists": [
+        "recomendacoes",
+        "testes"
+      ],
+      "featured": true,
+      "testVideo": "https://www.tiktok.com/@delongeshop/video/7677984892277296391"
+    },
+    {
+      "id": "moedor-eletrico-de-sal-pimenta-e-temperos-com-moagem-ajustavel-sem-fio-de-moagem-a-pilhas",
+      "title": "Moedor Elétrico de Sal Pimenta e Temperos com Moagem Ajustável Sem Fio de Moagem a Pilhas",
+      "image": "https://i.pinimg.com/736x/03/7c/d5/037cd503d87e37bfbbf58a5afc9f0402.jpg",
+      "store": "tiktok",
+      "url": "https://shop.tiktok.com/br/pdp/1736247400028210753?_d=el59ee1cjic0ba&_svg=1&chain_key=%7B%22t%22%3A1%2C%22k%22%3A%22000000000000000007675021501615638280%22%2C%22sc%22%3A%22copy%22%7D&encode_params=MIIBUwQMOXCl8FxPhmUjPSIOBIIBL7wGrJL4jfEXWb1-9fJt-coev3z1qNPXN2LgLeD_r0lMzhrY2kBQBHpHCGP_fwYKqGR9wDNQTaHiXdjtjDH9caSfSP3p4_95FiIHFEBwi-AW7LlLypVAzSva-O3R49fCNTCcOdhKjNlp7Q0znPq4X9h1QWYSnXYgLuBdHfjGsRHMUqpz_p2glNeT4mjVTCxXY8zU6RhDNPbVXMvNYNkQKl0pRfndGHiGbYIy65-OXbb5kXQP7ScYR-vI6AFE1hOz6bXY1UWFj_APSsqMLZ5cpNhebOjnSsnXLbMIXPA6atnvNG0YVB23eGcopLrmjP2JmHUTEkv_8vfO0Uhq3ld1kvnChrXtASpO-MArjMcYBWZBzFs8j29VolWCx0u9jOmxPN7-HEEoP1dyltVo3yV09gQQPQrfL3DT8DxOaZGq_7PO8A%3D%3D&og_info=%7B%22title%22%3A%22Moedor+El%C3%A9trico+de+Sal+Pimenta+e+Temperos+com+Moagem+Ajust%C3%A1vel+Sem+Fio+de+Moagem+a+Pilhas%22%2C%22image%22%3A%22https%3A%2F%2Fp16-oec-sg.ibyteimg.com%2Ftos-alisg-i-aphluv4xwc-sg%2F77dec8f4ddf144ed98a3386c0427b126~tplv-aphluv4xwc-resize-jpeg%3A800%3A800.jpeg%3Fdr%3D15584%26t%3D555f072d%26ps%3D933b5bde%26shp%3D2408c917%26shcp%3D32ce9e9e%26idc%3Dmy%26from%3D604555543%22%7D&scene=pdp&share_app_id=1233&share_region=BR&timestamp=1786980204&trackParams=%7B%22enter_from_info%22%3A%22product_share_outside%22%2C%22source_page_type%22%3A%22product_share%22%2C%22enable_shop_tab_popup%22%3A1%7D&utm_campaign=client_share&utm_source=copy",
+      "price": 27.99,
+      "oldPrice": null,
+      "links": [
+        {
+          "store": "tiktok",
+          "url": "https://shop.tiktok.com/br/pdp/1736247400028210753?_d=el59ee1cjic0ba&_svg=1&chain_key=%7B%22t%22%3A1%2C%22k%22%3A%22000000000000000007675021501615638280%22%2C%22sc%22%3A%22copy%22%7D&encode_params=MIIBUwQMOXCl8FxPhmUjPSIOBIIBL7wGrJL4jfEXWb1-9fJt-coev3z1qNPXN2LgLeD_r0lMzhrY2kBQBHpHCGP_fwYKqGR9wDNQTaHiXdjtjDH9caSfSP3p4_95FiIHFEBwi-AW7LlLypVAzSva-O3R49fCNTCcOdhKjNlp7Q0znPq4X9h1QWYSnXYgLuBdHfjGsRHMUqpz_p2glNeT4mjVTCxXY8zU6RhDNPbVXMvNYNkQKl0pRfndGHiGbYIy65-OXbb5kXQP7ScYR-vI6AFE1hOz6bXY1UWFj_APSsqMLZ5cpNhebOjnSsnXLbMIXPA6atnvNG0YVB23eGcopLrmjP2JmHUTEkv_8vfO0Uhq3ld1kvnChrXtASpO-MArjMcYBWZBzFs8j29VolWCx0u9jOmxPN7-HEEoP1dyltVo3yV09gQQPQrfL3DT8DxOaZGq_7PO8A%3D%3D&og_info=%7B%22title%22%3A%22Moedor+El%C3%A9trico+de+Sal+Pimenta+e+Temperos+com+Moagem+Ajust%C3%A1vel+Sem+Fio+de+Moagem+a+Pilhas%22%2C%22image%22%3A%22https%3A%2F%2Fp16-oec-sg.ibyteimg.com%2Ftos-alisg-i-aphluv4xwc-sg%2F77dec8f4ddf144ed98a3386c0427b126~tplv-aphluv4xwc-resize-jpeg%3A800%3A800.jpeg%3Fdr%3D15584%26t%3D555f072d%26ps%3D933b5bde%26shp%3D2408c917%26shcp%3D32ce9e9e%26idc%3Dmy%26from%3D604555543%22%7D&scene=pdp&share_app_id=1233&share_region=BR&timestamp=1786980204&trackParams=%7B%22enter_from_info%22%3A%22product_share_outside%22%2C%22source_page_type%22%3A%22product_share%22%2C%22enable_shop_tab_popup%22%3A1%7D&utm_campaign=client_share&utm_source=copy",
+          "price": 27.99
+        }
+      ],
+      "category": "Tecnologia",
+      "score": 7,
+      "video": "18",
+      "lists": [
+        "recomendacoes",
+        "testes"
+      ],
+      "featured": false,
+      "testVideo": "https://www.tiktok.com/@delongeshop/video/7631441095204834568"
+    },
+    {
+      "id": "fechadura-digital",
+      "title": "Fechadura Digital",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_920903-MLB113000628662_072026-F-fechadura-digital-aitek-alpha-212-facial-e-biometria.webp",
+      "store": "mercadolivre",
+      "url": "https://www.mercadolivre.com.br/fechadura-digital-aitek-alpha-212-facial-e-biometria/up/MLBU4227517175?pdp_filters=item_id%3AMLB7110688842&matt_event_ts=1787186551585&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=3f5445ff-bc29-4b23-9f0f-a0f83336f006#polycard_client=recommendations_home_affiliate-profile&wid=MLB7110688842&sid=recos&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=22cf9e2a-7c97-4932-84fd-b4882531c611&tracking_id=895d3a07-5c54-4a98-97a9-b9de591ba600&c_id=/home/card-featured/element&c_uid=ee710b5c-06dd-439c-a188-5359144a9ffe",
+      "price": 571.03,
+      "oldPrice": null,
+      "links": [
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/fechadura-digital-reconhecimento-facial-e-palma-da-mao-wifi-preto/p/MLB62025635?matt_event_ts=1787081698578&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=2e92411a-b556-482b-85a2-b78b09cf655d#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=8a966a10-b714-4fa2-8a32-c72420501994&tracking_id=8a07950b-7b33-43a5-b3b1-d2508e3629db&wid=MLB6818034940&sid=recos&c_id=/home/card-featured/element&c_uid=a7bfc2c7-3658-4eba-b5c4-aa6f18b95b91",
+          "price": 667.0
+        },
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/fechadura-digital-aitek-alpha-212-facial-e-biometria/up/MLBU4227517175?pdp_filters=item_id%3AMLB7110688842&matt_event_ts=1787186551585&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=3f5445ff-bc29-4b23-9f0f-a0f83336f006#polycard_client=recommendations_home_affiliate-profile&wid=MLB7110688842&sid=recos&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=22cf9e2a-7c97-4932-84fd-b4882531c611&tracking_id=895d3a07-5c54-4a98-97a9-b9de591ba600&c_id=/home/card-featured/element&c_uid=ee710b5c-06dd-439c-a188-5359144a9ffe",
+          "price": 571.03,
+          "source": {
+            "itemId": "MLB7110688842"
+          }
+        }
+      ],
+      "category": "Tecnologia",
+      "score": 7,
+      "video": "19",
+      "lists": [],
+      "featured": false
+    },
+    {
+      "id": "robo-smart-900",
+      "title": "Robô Smart 900",
+      "image": "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mifherf9hn2a77.webp",
+      "store": "shopee",
+      "url": "https://s.shopee.com.br/4qEyg5Imm3",
+      "price": 1311.0,
+      "oldPrice": null,
+      "links": [
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/robo-aspirador-kabum-smart-900-passa-pano-com-base-alexa-wi-fi/p/MLB42443995?pdp_filters=item_id%3AMLB5325419154&matt_event_ts=1787081626752&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=d870269c-48f5-4049-a183-19a0b4b9c023#polycard_client=recommendations_home_affiliate-profile&wid=MLB5325419154&sid=recos&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=cbf3d656-2124-43b3-8008-423cc432dbd0&tracking_id=69f67724-60ba-46eb-88d9-81e0e16351c8&c_id=/home/card-featured/element&c_uid=6320d02c-745d-4340-98d4-2e47a79532d1",
+          "price": 1626.0
+        },
+        {
+          "store": "shopee",
+          "url": "https://s.shopee.com.br/4qEyg5Imm3",
+          "price": 1311.0
+        }
+      ],
+      "category": "Tecnologia",
+      "score": 7.5,
+      "video": "20",
+      "lists": [],
+      "featured": false
+    },
+    {
+      "id": "aspirador-vertical-lite",
+      "title": "Aspirador Vertical Lite",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_606648-MLA99987035337_112025-F.webp",
+      "store": "amazon",
+      "url": "https://www.amazon.com.br/Aspirador-Port%C3%A1til-Modelo-C203-Branco/dp/B0GWW5HM5V?&linkCode=ll2&tag=brunomotamont-20&linkId=9ddf55ccbcd63ec83474fb23b91adaa6&ref_=as_li_ss_tl",
+      "price": 999.9,
+      "oldPrice": null,
+      "links": [
+        {
+          "store": "mercadolivre",
+          "url": "https://www.mercadolivre.com.br/aspirador-xiaomi-vacuum-g20-lite-com-succao-branca-de-18000pa/p/MLB39209594?pdp_filters=item_id%3AMLB4613090597&matt_event_ts=1787081180532&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=977eb57d-db26-4280-860d-03c5049342e6#polycard_client=recommendations_home_affiliate-profile&wid=MLB4613090597&sid=recos&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=8d6d7135-3ce7-43cf-baf0-c9e1bf390d4a&tracking_id=3795efd2-d8a9-4786-8078-c466e36df145&c_id=/home/card-featured/element&c_uid=846365b1-c26d-46c3-a59d-ae60ba2c3dff",
+          "price": 1238.88
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.com.br/Aspirador-Port%C3%A1til-Modelo-C203-Branco/dp/B0GWW5HM5V?&linkCode=ll2&tag=brunomotamont-20&linkId=9ddf55ccbcd63ec83474fb23b91adaa6&ref_=as_li_ss_tl",
+          "price": 999.9,
+          "source": {
+            "asin": "B0GWW5HM5V"
+          }
+        }
+      ],
+      "category": "Tecnologia",
+      "score": 5,
+      "video": "21",
+      "lists": [],
+      "featured": false
+    },
+    {
+      "id": "lavadora-de-alta-pressao-portatil-recarregavel-pistola-lava-jato-para-carros-e-casa",
+      "title": "Lavadora de Alta Pressão Portátil Recarregável | Pistola Lava Jato para Carros e Casa",
+      "image": "https://i.pinimg.com/736x/ab/35/92/ab359205e022397f92494b613697db33.jpg",
+      "store": "aliexpress",
+      "url": "https://s.click.aliexpress.com/e/_c3G5U7Qx",
+      "price": 65.59,
+      "oldPrice": null,
+      "links": [
+        {
+          "store": "shopee",
+          "url": "https://s.shopee.com.br/6fgjBNcNyo",
+          "price": 79.89
+        },
+        {
+          "store": "aliexpress",
+          "url": "https://s.click.aliexpress.com/e/_c3G5U7Qx",
+          "price": 65.59
+        }
+      ],
+      "category": "Ferramentas",
+      "score": 6.5,
+      "video": "22",
+      "lists": [
+        "testes"
+      ],
+      "featured": false,
+      "testVideo": "https://www.tiktok.com/@delongeshop/video/7677470594010860808"
+    },
+    {
+      "id": "chinelos-mind-001",
+      "title": "Nike Mind 001",
+      "image": "https://i.pinimg.com/736x/86/3b/9f/863b9fa99e988781616636c4de228ffd.jpg",
+      "store": "shopee",
+      "url": "https://shopee.com.br/%28Vers%C3%A3o-Alta%29-Tamanho-38-45-Mind001-Harland-Men%27s-Slides-Ao-Ar-Livre-Sapatos-De-Caminhada-001-Chinelos-Para-Homens-Sand%C3%A1-i.1760649860.58214758280?extraParams=%7B%22display_model_id%22%3A179729718479%2C%22model_selection_logic%22%3A3%7D&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMaaRlZwa4TmRr35EbRKe45opqqWzquDpxLoPl6a_nP90XlrFndAmj-Eti4LViLnnfxaArnW_92wfHWioVqmNpcGhlcnRleHTFAQYAAAAM-N31vteo10tRbFN792zThms0n1N_aqVqMEOu34UYx_OVaaaZ55V6x4Xo1eD1Av_LLv04ObbxWmBTERyR6Xtfl6DcZJ_4HtZea0kjd5zIbi_j9bx4ynnbA3qKunp3HQrZq7TrO9CYVM_gEKq3cgrv_ypv83FDGsIxaoqSDQbNhRd3diRBbYYitRHOUBYwcN2BgYiKxZgF4divfjlRncdGP4QnvtG0vREEgJHP5ep3DtLlyXjFectmULLe2xED7TC6S5RQIot_FqgYLzYYRZ8mIWVDzDrL9zNvZizp6nT7xvQWXXaN9gXI0wav3jp0nZeWuZSS0DfQPqs4lcqihONXmMsn&mmp_pid=an_18304480059&uls_trackid=56fodu5a013m&utm_campaign=id_4qyASS34yX7&utm_content=----&utm_medium=affiliates&utm_source=an_18304480059&utm_term=ffgtjzfu12e5",
+      "price": 69.61,
+      "oldPrice": null,
+      "links": [
+        {
+          "store": "mercadolivre",
+          "url": "https://produto.mercadolivre.com.br/MLB-4760870343-chinelos-mind-001-_JM?searchVariation=196278516750&matt_event_ts=1787700606223&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=2a598a82-6e02-40f0-8d91-34c1f9d4674b#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=e0fbfee0-48b1-4d73-a4f1-ffd8ac274e2f&tracking_id=5782ee96-199e-4ba1-b8b6-a93f58d70925&sid=recos&c_id=/home/card-featured/element&c_uid=a603d3ad-a573-482c-a860-f6b3eb27ce33",
+          "price": 106.6,
+          "source": {
+            "itemId": "MLB4760870343"
+          }
+        },
+        {
+          "store": "shopee",
+          "url": "https://shopee.com.br/%28Vers%C3%A3o-Alta%29-Tamanho-38-45-Mind001-Harland-Men%27s-Slides-Ao-Ar-Livre-Sapatos-De-Caminhada-001-Chinelos-Para-Homens-Sand%C3%A1-i.1760649860.58214758280?extraParams=%7B%22display_model_id%22%3A179729718479%2C%22model_selection_logic%22%3A3%7D&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMaaRlZwa4TmRr35EbRKe45opqqWzquDpxLoPl6a_nP90XlrFndAmj-Eti4LViLnnfxaArnW_92wfHWioVqmNpcGhlcnRleHTFAQYAAAAM-N31vteo10tRbFN792zThms0n1N_aqVqMEOu34UYx_OVaaaZ55V6x4Xo1eD1Av_LLv04ObbxWmBTERyR6Xtfl6DcZJ_4HtZea0kjd5zIbi_j9bx4ynnbA3qKunp3HQrZq7TrO9CYVM_gEKq3cgrv_ypv83FDGsIxaoqSDQbNhRd3diRBbYYitRHOUBYwcN2BgYiKxZgF4divfjlRncdGP4QnvtG0vREEgJHP5ep3DtLlyXjFectmULLe2xED7TC6S5RQIot_FqgYLzYYRZ8mIWVDzDrL9zNvZizp6nT7xvQWXXaN9gXI0wav3jp0nZeWuZSS0DfQPqs4lcqihONXmMsn&mmp_pid=an_18304480059&uls_trackid=56fodu5a013m&utm_campaign=id_4qyASS34yX7&utm_content=----&utm_medium=affiliates&utm_source=an_18304480059&utm_term=ffgtjzfu12e5",
+          "price": 69.61,
+          "source": {
+            "shopId": "1760649860",
+            "itemId": "58214758280"
+          }
+        }
+      ],
+      "category": "Tecnologia",
+      "score": 8,
+      "video": "23",
+      "lists": [
+        "recomendacoes",
+        "testes"
+      ],
+      "featured": false,
+      "testVideo": "https://www.tiktok.com/@delongeshop/video/7678324229384752405"
+    }
+  ]
+}
