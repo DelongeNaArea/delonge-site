@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delonge Shop</title>
+  <meta name="description" content="Produtos testados na prática pela Delonge Shop: Shopee, Mercado Livre, Amazon, TikTok Shop e mais.">
+  <meta property="og:title" content="Delonge Shop">
+  <meta property="og:description" content="Produtos testados na prática, com link direto para comprar pelo melhor preço.">
+  <meta name="theme-color" content="#090909">
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <meta property="og:image" content="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <img class="logo-img" src="assets/logo.png" alt="Delonge Shop" width="235" height="79">
+    <h1 class="sr-only">Delonge Shop</h1>
+    <p class="tagline">Produtos testados na prática. Compre pelo melhor preço 🛍️</p>
+
+    <nav class="socials" aria-label="Redes sociais">
+      <a id="link-tiktok" href="#" target="_blank" rel="noopener">TikTok</a>
+      <a id="link-instagram" href="#" target="_blank" rel="noopener">Instagram</a>
+      <a id="link-youtube" href="#" target="_blank" rel="noopener">YouTube</a>
+      <a id="link-whatsapp" class="wa" href="#" target="_blank" rel="noopener">Canal WhatsApp</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="toolbar">
+      <nav id="tabs" class="tabs" role="tablist" aria-label="Seções">
+        <button class="tab" role="tab" data-tab="todos">Produtos</button>
+        <button class="tab" role="tab" data-tab="recomendacoes">Recomendações</button>
+        <button class="tab" role="tab" data-tab="testes">Testes</button>
+        <button class="tab" role="tab" data-tab="videos">Vídeos</button>
+      </nav>
+      <input id="search" type="search" placeholder="Buscar produto ou nº do vídeo…" aria-label="Buscar" autocomplete="off">
+      <div id="filters" class="filters"></div>
+    </div>
+    <p id="intro" class="intro"></p>
+
+    <p id="status" class="status" aria-live="polite">Carregando produtos…</p>
+    <section id="grid" class="grid" aria-label="Produtos"></section>
+  </main>
+
+  <footer>
+    <p id="updated"></p>
+    <p class="disclaimer">
+      Esta página contém links de afiliado. Comprando por eles você paga o mesmo preço e eu posso receber uma comissão.
+      Preços e disponibilidade podem mudar a qualquer momento; o valor final é o exibido na loja.
+    </p>
+    <p>© <span id="year"></span> Delonge Shop</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

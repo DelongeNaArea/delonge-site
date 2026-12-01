@@ -1,0 +1,285 @@
+const STORES = {
+  shopee: { label: "Shopee", emoji: "🧡" },
+  mercadolivre: { label: "Mercado Livre", emoji: "💛" },
+  amazon: { label: "Amazon", emoji: "📦" },
+  tiktok: { label: "TikTok Shop", emoji: "🎵" },
+  aliexpress: { label: "AliExpress", emoji: "🌐" },
+  magalu: { label: "Magalu", emoji: "💙" },
+};
+const PLATFORMS = {
+  tiktok: { label: "TikTok", icon: "♪" },
+  instagram: { label: "Instagram", icon: "◎" },
+  youtube: { label: "YouTube", icon: "▶" },
+};
+const TABS = ["todos", "recomendacoes", "testes", "videos"];
+
+const state = {
+  products: [], videos: [],
+  tab: "todos", search: "", store: "all", category: "all", platform: "all",
+};
+const $ = (id) => document.getElementById(id);
+const brl = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
+const el = (tag, cls, text) => {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+};
+const normalize = (s) => (s || "").toString().normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const codesOf = (p) => [].concat(p.video ?? []).map(String);
+const inList = (p, list) => (p.lists || []).includes(list);
+
+function timeAgo(iso) {
+  const s = (Date.now() - new Date(iso)) / 1000;
+  if (s < 3600) return `há ${Math.max(1, Math.round(s / 60))} min`;
+  if (s < 86400) return `há ${Math.round(s / 3600)} h`;
+  if (s < 86400 * 30) return `há ${Math.round(s / 86400)} dia${s < 86400 * 1.5 ? "" : "s"}`;
+  return new Date(iso).toLocaleDateString("pt-BR");
+}
+
+// ------------------------------------------------------------------ chips
+function renderChips(container, options, key) {
+  container.innerHTML = "";
+  container.hidden = options.length <= 2;
+  for (const [value, label] of options) {
+    const b = el("button", "chip", label);
+    b.type = "button";
+    b.setAttribute("aria-pressed", String(state[key] === value));
+    b.addEventListener("click", () => { state[key] = value; renderChips(container, options, key); render(); });
+    container.appendChild(b);
+  }
+}
+
+function setupFilters() {
+  const chips = $("filters");
+  chips.innerHTML = "";
+  if (state.tab === "videos") {
+    const used = [...new Set(state.videos.map((v) => v.platform))];
+    const box = el("div", "chips");
+    renderChips(box, [["all", "Todos"], ...used.map((p) => [p, PLATFORMS[p]?.label || p])], "platform");
+    chips.appendChild(box);
+    return;
+  }
+  const pool = productsForTab();
+  const stores = [...new Set(pool.map((p) => p.store))];
+  const cats = [...new Set(pool.map((p) => p.category).filter(Boolean))].sort();
+  const a = el("div", "chips"), b = el("div", "chips");
+  renderChips(a, [["all", "Todas as lojas"], ...stores.map((s) => [s, STORES[s]?.label || s])], "store");
+  renderChips(b, [["all", "Tudo"], ...cats.map((c) => [c, c])], "category");
+  chips.append(a, b);
+}
+
+// ------------------------------------------------------------------ tabs
+function setTab(tab, { keepSearch = false } = {}) {
+  if (!TABS.includes(tab)) tab = "todos";
+  state.tab = tab;
+  state.store = state.category = state.platform = "all";
+  if (!keepSearch) { state.search = ""; $("search").value = ""; }
+  document.querySelectorAll(".tab").forEach((t) => t.setAttribute("aria-selected", String(t.dataset.tab === tab)));
+  $("search").placeholder = tab === "videos" ? "Buscar vídeo…" : "Buscar produto ou nº do vídeo…";
+  const intro = {
+    todos: "",
+    recomendacoes: "Os produtos que eu uso no dia a dia e indico de olhos fechados.",
+    testes: "Produtos que eu testei em vídeo. Toque em ▶ para ver o teste.",
+    videos: "Meus vídeos mais recentes. Toque em 🛍️ para ver o produto do vídeo.",
+  }[tab];
+  $("intro").textContent = intro;
+  if (location.hash.slice(1) !== tab) history.replaceState(null, "", tab === "todos" ? location.pathname + location.search : `#${tab}`);
+  setupFilters();
+  render();
+}
+
+function productsForTab() {
+  const active = state.products.filter((p) => p.active !== false);
+  if (state.tab === "recomendacoes") return active.filter((p) => inList(p, "recomendacoes"));
+  if (state.tab === "testes") return active.filter((p) => inList(p, "testes"));
+  return active;
+}
+
+// ------------------------------------------------------------------ produtos
+function videoFor(p) {
+  if (p.testVideo) return { url: p.testVideo };
+  const codes = codesOf(p);
+  if (!codes.length) return null;
+  return state.videos.find((v) => (v.codes || []).some((c) => codes.includes(c))) || null;
+}
+
+function productCard(p) {
+  const store = STORES[p.store] || { label: p.store, emoji: "🛍️" };
+  const card = el("article", "card");
+
+  const link = el("a", "card-link");
+  link.href = p.url;
+  link.target = "_blank";
+  link.rel = "noopener sponsored";
+
+  const thumb = el("div", "thumb");
+  thumb.appendChild(img(p.image, p.title, store.emoji));
+  thumb.appendChild(el("span", `badge ${p.store}`, store.label));
+  if (p.price && p.oldPrice > p.price) {
+    thumb.appendChild(el("span", "discount", `-${Math.round((1 - p.price / p.oldPrice) * 100)}%`));
+  }
+  if (codesOf(p).length) thumb.appendChild(el("span", "video-tag", `Nº ${codesOf(p).join(", ")}`));
+  if (p.score) thumb.appendChild(el("span", "score", `★ ${String(p.score).replace(".", ",")}`));
+
+  const info = el("div", "info");
+  if (inList(p, "testes")) info.appendChild(el("span", "pill testado", "✔ Testado em vídeo"));
+  else if (inList(p, "recomendacoes")) info.appendChild(el("span", "pill recomendado", "★ Recomendo"));
+  info.appendChild(el("h2", "title", p.title));
+  if (p.note) info.appendChild(el("p", "note", `“${p.note}”`));
+
+  const prices = el("div", "prices");
+  if (typeof p.price === "number" && p.price > 0) {
+    prices.appendChild(el("span", "price", brl.format(p.price)));
+    if (p.oldPrice > p.price) prices.appendChild(el("span", "old", brl.format(p.oldPrice)));
+  } else prices.appendChild(el("span", "no-price", "Ver preço na loja"));
+  info.appendChild(prices);
+
+  link.append(thumb, info);
+  card.appendChild(link);
+
+  const actions = el("div", "actions");
+  const cta = el("a", "cta", "Ver oferta");
+  cta.href = p.url; cta.target = "_blank"; cta.rel = "noopener sponsored";
+  actions.appendChild(cta);
+  const v = videoFor(p);
+  if (v) {
+    const w = el("a", "watch", "▶");
+    w.href = v.url; w.target = "_blank"; w.rel = "noopener";
+    w.title = w.ariaLabel = "Ver vídeo do produto";
+    actions.appendChild(w);
+  }
+  card.appendChild(actions);
+
+  const others = (p.links || []).filter((l) => l.url !== p.url);
+  if (others.length) {
+    const row = el("div", "others");
+    row.appendChild(el("span", null, "Também na "));
+    const seenStores = new Set();
+    others.forEach((l) => {
+      if (seenStores.has(l.store)) return;
+      seenStores.add(l.store);
+      const o = el("a", "other", (STORES[l.store]?.label || l.store) + (l.price ? ` ${brl.format(l.price)}` : ""));
+      o.href = l.url; o.target = "_blank"; o.rel = "noopener sponsored";
+      row.appendChild(o);
+    });
+    card.appendChild(row);
+  }
+  return card;
+}
+
+function img(src, alt, emoji) {
+  if (!src) return el("div", "placeholder", emoji);
+  const i = el("img");
+  i.src = src; i.alt = alt; i.loading = "lazy"; i.referrerPolicy = "no-referrer";
+  i.onerror = () => i.replaceWith(el("div", "placeholder", emoji));
+  return i;
+}
+
+// ------------------------------------------------------------------ vídeos
+function videoCard(v) {
+  const plat = PLATFORMS[v.platform] || { label: v.platform, icon: "▶" };
+  const card = el("article", "vcard");
+
+  const link = el("a", "vthumb");
+  link.href = v.url; link.target = "_blank"; link.rel = "noopener";
+  link.appendChild(img(v.thumb, v.caption, plat.icon));
+  link.appendChild(el("span", `pbadge ${v.platform}`, `${plat.icon} ${plat.label}`));
+  link.appendChild(el("span", "play", "▶"));
+  link.appendChild(el("span", "vdate", timeAgo(v.date)));
+  card.appendChild(link);
+
+  const cap = el("p", "vcap", v.caption.replace(/#\S+/g, "").trim() || plat.label);
+  card.appendChild(cap);
+
+  const codes = (v.codes || []).filter((c) => state.products.some((p) => p.active !== false && codesOf(p).includes(c)));
+  if (codes.length) {
+    const b = el("button", "vprod", codes.length > 1 ? `🛍️ Ver produtos (${codes.length})` : "🛍️ Ver produto");
+    b.type = "button";
+    b.addEventListener("click", () => {
+      state.search = codes.join(" ");
+      $("search").value = state.search;
+      setTab("todos", { keepSearch: true });
+      window.scrollTo({ top: $("tabs").offsetTop - 8, behavior: "smooth" });
+    });
+    card.appendChild(b);
+  }
+  return card;
+}
+
+// ------------------------------------------------------------------ render
+function matchProduct(p, q) {
+  if (!q) return true;
+  const terms = q.split(/\s+/).filter(Boolean);
+  if (terms.every((t) => /^\d+$/.test(t))) return terms.some((t) => codesOf(p).includes(String(Number(t))));
+  const hay = normalize(`${p.title} ${p.category} ${(p.tags || []).join(" ")}`);
+  return hay.includes(q);
+}
+
+function render() {
+  const grid = $("grid");
+  grid.innerHTML = "";
+  const q = normalize(state.search.trim());
+
+  if (state.tab === "videos") {
+    grid.className = "grid vgrid";
+    const list = state.videos.filter((v) =>
+      (state.platform === "all" || v.platform === state.platform) &&
+      (!q || normalize(v.caption).includes(q) || (v.codes || []).includes(q)));
+    list.forEach((v) => grid.appendChild(videoCard(v)));
+    $("status").textContent = list.length ? "" : "Nenhum vídeo por aqui ainda 🎬";
+    return;
+  }
+
+  grid.className = "grid";
+  const list = productsForTab()
+    .filter((p) =>
+      (state.store === "all" || p.store === state.store) &&
+      (state.category === "all" || p.category === state.category) &&
+      matchProduct(p, q))
+    .sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
+  list.forEach((p) => grid.appendChild(productCard(p)));
+  $("status").textContent = list.length ? "" : "Nenhum produto encontrado 😕";
+}
+
+// ------------------------------------------------------------------ init
+async function getJSON(url, fallback) {
+  try {
+    const r = await fetch(`${url}?v=${Date.now()}`, { cache: "no-store" });
+    return r.ok ? await r.json() : fallback;
+  } catch { return fallback; }
+}
+
+async function init() {
+  $("year").textContent = new Date().getFullYear();
+  const [data, vids] = await Promise.all([
+    getJSON("data/products.json", null),
+    getJSON("data/videos.json", { videos: [] }),
+  ]);
+  if (!data) { $("status").textContent = "Não foi possível carregar os produtos."; return; }
+
+  const social = data.social || {};
+  for (const net of ["tiktok", "instagram", "youtube", "whatsapp"]) {
+    const a = $(`link-${net}`);
+    if (social[net]) a.href = social[net]; else a.remove();
+  }
+  state.products = data.products || [];
+  state.videos = (vids.videos || []).sort((a, b) => new Date(b.date) - new Date(a.date));
+
+  if (data.updatedAt) $("updated").textContent = `Preços atualizados em ${new Date(data.updatedAt).toLocaleString("pt-BR")}`;
+
+  document.querySelectorAll(".tab").forEach((t) => t.addEventListener("click", () => setTab(t.dataset.tab)));
+  window.addEventListener("hashchange", () => setTab(location.hash.slice(1)));
+
+  let timer;
+  $("search").addEventListener("input", (e) => {
+    clearTimeout(timer);
+    timer = setTimeout(() => { state.search = e.target.value; render(); }, 120);
+  });
+
+  const q = new URLSearchParams(location.search).get("q");
+  if (q) { state.search = q; $("search").value = q; }
+  setTab(location.hash.slice(1) || "todos", { keepSearch: !!q });
+}
+
+init();
