@@ -1,0 +1,55 @@
+name: Atualizar vídeos
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # procura vídeos novos a cada 30 min
+    - cron: "7 3 * * *"      # 1x por dia também renova o token do Instagram
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Buscar vídeos
+        env:
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          TIKTOK_NEW_REFRESH_TOKEN_FILE: ${{ runner.temp }}/tt_refresh
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_REFRESH: ${{ github.event.schedule == '7 3 * * *' || github.event_name == 'workflow_dispatch' }}
+          IG_NEW_TOKEN_FILE: ${{ runner.temp }}/ig_token
+          YOUTUBE_CHANNEL_ID: ${{ vars.YOUTUBE_CHANNEL_ID }}
+        run: node scripts/update-videos.mjs
+
+      - name: Salvar tokens renovados
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          [ -z "$GH_TOKEN" ] && exit 0
+          t="${{ runner.temp }}"
+          [ -s "$t/tt_refresh" ] && gh secret set TIKTOK_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY" < "$t/tt_refresh" && echo "Token TikTok salvo"
+          [ -s "$t/ig_token" ] && gh secret set IG_TOKEN --repo "$GITHUB_REPOSITORY" < "$t/ig_token" && echo "Token Instagram salvo"
+          exit 0
+
+      - name: Publicar alterações
+        run: |
+          if git diff --quiet data/videos.json; then echo "Sem mudanças"; exit 0; fi
+          git config user.name "delonge-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/videos.json
+          git commit -m "Atualiza vídeos"
+          git pull --rebase
+          git push
