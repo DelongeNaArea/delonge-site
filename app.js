@@ -90,7 +90,8 @@ function setTab(tab, { keepSearch = false } = {}) {
 }
 
 function productsForTab() {
-  const active = state.products.filter((p) => p.active !== false);
+  // Sem preço = fora do site; volta sozinho quando o robô encontrar preço.
+  const active = state.products.filter((p) => p.active !== false && typeof p.price === "number" && p.price > 0);
   if (state.tab === "recomendacoes") return active.filter((p) => inList(p, "recomendacoes"));
   if (state.tab === "testes") return active.filter((p) => inList(p, "testes"));
   return active;
@@ -114,7 +115,8 @@ function productCard(p) {
   link.rel = "noopener sponsored";
 
   const thumb = el("div", "thumb");
-  thumb.appendChild(img(p.image, p.title, store.emoji));
+  // Foto original da loja (p.photo, preenchida pelo robô); se falhar, usa a imagem cadastrada.
+  thumb.appendChild(img(p.photo || p.image, p.title, store.emoji, p.photo ? p.image : null));
   thumb.appendChild(el("span", `badge ${p.store}`, store.label));
   if (p.price && p.oldPrice > p.price) {
     thumb.appendChild(el("span", "discount", `-${Math.round((1 - p.price / p.oldPrice) * 100)}%`));
@@ -151,7 +153,8 @@ function productCard(p) {
   }
   card.appendChild(actions);
 
-  const others = (p.links || []).filter((l) => l.url !== p.url);
+  // "Também na": só lojas com preço e disponíveis.
+  const others = (p.links || []).filter((l) => l.url !== p.url && l.available !== false && l.price > 0);
   if (others.length) {
     const row = el("div", "others");
     row.appendChild(el("span", null, "Também na "));
@@ -168,11 +171,14 @@ function productCard(p) {
   return card;
 }
 
-function img(src, alt, emoji) {
+function img(src, alt, emoji, fallback) {
   if (!src) return el("div", "placeholder", emoji);
   const i = el("img");
-  i.src = src; i.alt = alt; i.loading = "lazy"; i.referrerPolicy = "no-referrer";
-  i.onerror = () => i.replaceWith(el("div", "placeholder", emoji));
+  i.src = src; i.alt = alt; i.loading = "lazy"; i.decoding = "async"; i.referrerPolicy = "no-referrer";
+  i.onerror = () => {
+    if (fallback && i.src !== fallback) { i.src = fallback; fallback = null; return; }
+    i.replaceWith(el("div", "placeholder", emoji));
+  };
   return i;
 }
 
@@ -192,7 +198,7 @@ function videoCard(v) {
   const cap = el("p", "vcap", v.caption.replace(/#\S+/g, "").trim() || plat.label);
   card.appendChild(cap);
 
-  const codes = (v.codes || []).filter((c) => state.products.some((p) => p.active !== false && codesOf(p).includes(c)));
+  const codes = (v.codes || []).filter((c) => state.products.some((p) => p.active !== false && p.price > 0 && codesOf(p).includes(c)));
   if (codes.length) {
     const b = el("button", "vprod", codes.length > 1 ? `🛍️ Ver produtos (${codes.length})` : "🛍️ Ver produto");
     b.type = "button";
