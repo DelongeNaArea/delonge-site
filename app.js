@@ -106,20 +106,24 @@ function videoFor(p) {
 }
 
 function productCard(p) {
-  const store = STORES[p.store] || { label: p.store, emoji: "🛍️" };
+  // Lojas com preço, da mais barata para a mais cara (uma por loja).
+  const offers = offersOf(p);
+  const best = offers[0] || { store: p.store, url: p.url, price: p.price, oldPrice: p.oldPrice };
+  const bestLabel = STORES[best.store]?.label || best.store;
+  const store = STORES[best.store] || { label: best.store, emoji: "🛍️" };
   const card = el("article", "card");
 
   const link = el("a", "card-link");
-  link.href = p.url;
+  link.href = best.url;
   link.target = "_blank";
   link.rel = "noopener sponsored";
 
   const thumb = el("div", "thumb");
   // Foto original da loja (p.photo, preenchida pelo robô); se falhar, usa a imagem cadastrada.
   thumb.appendChild(img(p.photo || p.image, p.title, store.emoji, p.photo ? p.image : null));
-  thumb.appendChild(el("span", `badge ${p.store}`, store.label));
-  if (p.price && p.oldPrice > p.price) {
-    thumb.appendChild(el("span", "discount", `-${Math.round((1 - p.price / p.oldPrice) * 100)}%`));
+  thumb.appendChild(el("span", `badge ${best.store}`, store.label));
+  if (best.price && best.oldPrice > best.price) {
+    thumb.appendChild(el("span", "discount", `-${Math.round((1 - best.price / best.oldPrice) * 100)}%`));
   }
   if (codesOf(p).length) thumb.appendChild(el("span", "video-tag", `Nº ${codesOf(p).join(", ")}`));
   if (p.score) thumb.appendChild(el("span", "score", `★ ${String(p.score).replace(".", ",")}`));
@@ -131,9 +135,9 @@ function productCard(p) {
   if (p.note) info.appendChild(el("p", "note", `“${p.note}”`));
 
   const prices = el("div", "prices");
-  if (typeof p.price === "number" && p.price > 0) {
-    prices.appendChild(el("span", "price", brl.format(p.price)));
-    if (p.oldPrice > p.price) prices.appendChild(el("span", "old", brl.format(p.oldPrice)));
+  if (typeof best.price === "number" && best.price > 0) {
+    prices.appendChild(el("span", "price", brl.format(best.price)));
+    if (best.oldPrice > best.price) prices.appendChild(el("span", "old", brl.format(best.oldPrice)));
   } else prices.appendChild(el("span", "no-price", "Ver preço na loja"));
   info.appendChild(prices);
 
@@ -141,8 +145,8 @@ function productCard(p) {
   card.appendChild(link);
 
   const actions = el("div", "actions");
-  const cta = el("a", "cta", "Ver oferta");
-  cta.href = p.url; cta.target = "_blank"; cta.rel = "noopener sponsored";
+  const cta = el("a", "cta", offers.length > 1 ? `Menor preço na ${bestLabel}` : `Ver na ${bestLabel}`);
+  cta.href = best.url; cta.target = "_blank"; cta.rel = "noopener sponsored";
   actions.appendChild(cta);
   const v = videoFor(p);
   if (v) {
@@ -153,22 +157,30 @@ function productCard(p) {
   }
   card.appendChild(actions);
 
-  // "Também na": só lojas com preço e disponíveis.
-  const others = (p.links || []).filter((l) => l.url !== p.url && l.available !== false && l.price > 0);
+  // Outras lojas, em ordem de preço (mais barata primeiro).
+  const others = offers.slice(1);
   if (others.length) {
     const row = el("div", "others");
-    row.appendChild(el("span", null, "Também na "));
-    const seenStores = new Set();
+    row.appendChild(el("span", null, "Outras lojas: "));
     others.forEach((l) => {
-      if (seenStores.has(l.store)) return;
-      seenStores.add(l.store);
-      const o = el("a", "other", (STORES[l.store]?.label || l.store) + (l.price ? ` ${brl.format(l.price)}` : ""));
+      const o = el("a", "other", `${STORES[l.store]?.label || l.store} ${brl.format(l.price)}`);
       o.href = l.url; o.target = "_blank"; o.rel = "noopener sponsored";
       row.appendChild(o);
     });
     card.appendChild(row);
   }
   return card;
+}
+
+function offersOf(p) {
+  const links = p.links?.length ? p.links : [p];
+  const byStore = new Map();
+  for (const l of links) {
+    if (l.available === false || !(l.price > 0) || !l.url) continue;
+    const cur = byStore.get(l.store);
+    if (!cur || l.price < cur.price) byStore.set(l.store, l);
+  }
+  return [...byStore.values()].sort((a, b) => a.price - b.price);
 }
 
 function img(src, alt, emoji, fallback) {
