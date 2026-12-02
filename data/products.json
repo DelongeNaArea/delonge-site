@@ -185,6 +185,15 @@
           },
           "available": false,
           "oldPrice": null
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.com.br/dp/B0HJFXG4X7?tag=brunomotamont-20&linkCode=osi&th=1&psc=1",
+          "price": 4599,
+          "source": {
+            "asin": "B0HJFXG4X7"
+          },
+          "available": true
         }
       ],
       "category": "Games & Consoles",
@@ -211,6 +220,15 @@
           "store": "mercadolivre",
           "url": "https://www.mercadolivre.com.br/console-playstation5-slim-digital-pacote-astro-bot-e-gran-turismo-7-branco/p/MLB57081243?matt_event_ts=1786407063808&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=cb6abf95-1d82-4614-a40f-3eb6d544d5c5#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=3ce65f82-05ac-46d5-b6f0-104e93cec5c2&tracking_id=1f384368-111a-46ee-b6a4-834a52737762&c_id=/home/card-featured/element&c_uid=357ada23-80a0-4704-a0e3-4aa12670788e",
           "price": 4277.91
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.com.br/dp/B0FPGF9J2J?tag=brunomotamont-20&linkCode=osi&th=1&psc=1",
+          "price": 4449,
+          "source": {
+            "asin": "B0FPGF9J2J"
+          },
+          "available": true
         }
       ],
       "category": "Games & Consoles",
@@ -412,6 +430,15 @@
           "store": "mercadolivre",
           "url": "https://www.mercadolivre.com.br/lampada-recarregavel-ulanzi-vl49-rgb-para-camera-ou-smartphone-com-estrutura-branca/p/MLB36127837?matt_event_ts=1786456618267&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=784df4b2-a5eb-4db3-a11e-d0f578d713b3#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=0db806d7-60f8-45c4-be79-b49406573081&tracking_id=d8369021-056e-4bd1-b043-cc392fd023b0&wid=MLB4757592105&sid=recos&c_id=/home/card-featured/element&c_uid=84d3b803-3ee1-4278-8f8a-cb3178f83bbe",
           "price": 129
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.com.br/dp/B0B17SR2L8?tag=brunomotamont-20&linkCode=osi&th=1&psc=1",
+          "price": 111,
+          "source": {
+            "asin": "B0B17SR2L8"
+          },
+          "available": true
         }
       ],
       "category": "Foto, Vídeo & Conteúdo",
@@ -447,6 +474,15 @@
             "itemId": "58209637503"
           },
           "available": false
+        },
+        {
+          "store": "amazon",
+          "url": "https://www.amazon.com.br/dp/B0FCSGCL62?tag=brunomotamont-20&linkCode=osi&th=1&psc=1",
+          "price": 297,
+          "source": {
+            "asin": "B0FCSGCL62"
+          },
+          "available": true
         }
       ],
       "category": "Tecnologia",
@@ -478,6 +514,16 @@
           "store": "aliexpress",
           "url": "https://pt.aliexpress.com/item/1005006467720982.html?aff_fcid=3084f5c9c5e849cc909c38a065208a9e-1786457230284-06271-_c4SMFCrv&tt=CPS_NORMAL&aff_fsk=_c4SMFCrv&aff_platform=shareComponent-detail&sk=_c4SMFCrv&aff_trace_key=3084f5c9c5e849cc909c38a065208a9e-1786457230284-06271-_c4SMFCrv&terminal_id=d10a8d64d3554e44a66a9d1bdfa51f39&afSmartRedirect=y",
           "price": 124.75
+        },
+        {
+          "store": "shopee",
+          "url": "https://s.shopee.com.br/7AfaLavhsD",
+          "price": 149.9,
+          "source": {
+            "shopId": "536727467",
+            "itemId": "18198245433"
+          },
+          "available": true
         }
       ],
       "category": "Foto, Vídeo & Conteúdo",
@@ -751,6 +797,16 @@
           "store": "shopee",
           "url": "https://s.shopee.com.br/4qEyg5Imm3",
           "price": 1311
+        },
+        {
+          "store": "shopee",
+          "url": "https://s.shopee.com.br/9V3V7uq4Xz",
+          "price": 2599,
+          "source": {
+            "shopId": "704483849",
+            "itemId": "23798903280"
+          },
+          "available": true
         }
       ],
       "category": "Tecnologia",
