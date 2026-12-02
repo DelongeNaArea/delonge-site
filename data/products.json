@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T14:58:24.058Z",
+  "updatedAt": "2026-12-02T15:30:19.940Z",
   "social": {
     "tiktok": "https://www.tiktok.com/@delongeshop",
     "instagram": "https://www.instagram.com/delonge.shop",
@@ -76,7 +76,9 @@
           "price": null,
           "source": {
             "asin": "B0GRHKJR6L"
-          }
+          },
+          "available": false,
+          "oldPrice": null
         }
       ],
       "category": "Casa & Cozinha",
@@ -88,7 +90,7 @@
       ],
       "featured": true,
       "testVideo": "https://www.tiktok.com/@delongeshop/video/7651985535984094465?is_from_webapp=1&sender_device=pc",
-      "photo": "https://http2.mlstatic.com/D_NQ_NP_978128-MLB103220319545_122025-O.webp"
+      "photo": "https://m.media-amazon.com/images/I/21IAJdA4gfL._SL500_.jpg"
     },
     {
       "id": "bicicleta-eletrica-eb5",
@@ -136,10 +138,12 @@
         {
           "store": "amazon",
           "url": "https://www.amazon.com.br/dp/B0F3HFQ5SY?linkCode=sl2&tag=brunomotamont-20&linkId=921c368cc1c5d44c8f93c11971aaa093&ref_=as_li_ss_tl&ascsubtag=srctok-18b954bf1e23cc1e&btn_type=ss&btn_ref=srctok-18b954bf1e23cc1e",
-          "price": 4142,
+          "price": 4999.9,
           "source": {
             "asin": "B0F3HFQ5SY"
-          }
+          },
+          "available": true,
+          "oldPrice": null
         },
         {
           "store": "mercadolivre",
@@ -165,18 +169,22 @@
         {
           "store": "amazon",
           "url": "https://www.amazon.com.br/Bundle-Nintendo-Switch-Digital-Mario/dp/B0F67B2D45?mcid=62464c394b683a04a6660416256cfc73&hvadid=709884703642&hvpos=&hvnetw=g&hvrand=666577772402011544&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1001773&hvtargid=pla-2429460206398&psc=1&hvocijid=666577772402011544-B0F67B2D45-&hvexpln=0&linkCode=sl2&tag=brunomotamont-20&linkId=a43d1fbd5c99a09ce5cea556d8143ebb&ref_=as_li_ss_tl&ascsubtag=srctok-66410948e649450e&btn_type=ss&btn_ref=srctok-66410948e649450e",
-          "price": 4549.9,
+          "price": 4999.9,
           "source": {
             "asin": "B0F67B2D45"
-          }
+          },
+          "available": true,
+          "oldPrice": null
         },
         {
           "store": "amazon",
           "url": "https://www.amazon.com.br/Bundle-Nintendo-Switch-Escolha-Nacional/dp/B0H2MZ1YK1?mcid=dec37b6d67f83dd1a19b01482c5c68d6&hvadid=709884703672&hvpos=&hvnetw=g&hvrand=666577772402011544&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1001773&hvtargid=pla-2488296189787&hvocijid=666577772402011544-B0H2MZ1YK1-&hvexpln=0&th=1&linkCode=sl2&tag=brunomotamont-20&linkId=09dd6ab3a5f1d537b8a81558cd960901&ref_=as_li_ss_tl&ascsubtag=srctok-1f068df0a35ec893&btn_type=ss&btn_ref=srctok-1f068df0a35ec893",
-          "price": 4463.07,
+          "price": null,
           "source": {
             "asin": "B0H2MZ1YK1"
-          }
+          },
+          "available": false,
+          "oldPrice": null
         }
       ],
       "category": "Games & Consoles",
@@ -220,7 +228,7 @@
       "image": "https://i.pinimg.com/736x/a4/ba/4d/a4ba4d581b6eb519cb2abac59b737306.jpg",
       "store": "amazon",
       "url": "https://www.amazon.com.br/Compressor-Port%C3%A1til-Calibrador-Bicicleta-Infl%C3%A1veis/dp/B0H8WJFSP3?mcid=048b3735984939d38755a3e3269900f2&hvadid=816168614593&hvpos=&hvnetw=g&hvrand=5094015400460105533&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9196119&hvtargid=pla-2492298577180&psc=1&hvocijid=5094015400460105533-B0H8WJFSP3-&hvexpln=0&linkCode=sl2&tag=brunomotamont-20&linkId=097d7658044f1b7bc0ad16f635413f78&ref_=as_li_ss_tl&ascsubtag=srctok-4fb8e5b90673b3fa&btn_type=ss&btn_ref=srctok-4fb8e5b90673b3fa",
-      "price": 59.89,
+      "price": 62.98,
       "oldPrice": null,
       "links": [
         {
@@ -231,10 +239,12 @@
         {
           "store": "amazon",
           "url": "https://www.amazon.com.br/Compressor-Port%C3%A1til-Calibrador-Bicicleta-Infl%C3%A1veis/dp/B0H8WJFSP3?mcid=048b3735984939d38755a3e3269900f2&hvadid=816168614593&hvpos=&hvnetw=g&hvrand=5094015400460105533&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9196119&hvtargid=pla-2492298577180&psc=1&hvocijid=5094015400460105533-B0H8WJFSP3-&hvexpln=0&linkCode=sl2&tag=brunomotamont-20&linkId=097d7658044f1b7bc0ad16f635413f78&ref_=as_li_ss_tl&ascsubtag=srctok-4fb8e5b90673b3fa&btn_type=ss&btn_ref=srctok-4fb8e5b90673b3fa",
-          "price": 59.89,
+          "price": 62.98,
           "source": {
             "asin": "B0H8WJFSP3"
-          }
+          },
+          "available": true,
+          "oldPrice": null
         }
       ],
       "category": "Ferramentas",
@@ -245,7 +255,7 @@
       ],
       "featured": false,
       "testVideo": "https://www.tiktok.com/@delongeshop/video/7646488720757034258?is_from_webapp=1&sender_device=pc",
-      "photo": "https://http2.mlstatic.com/D_NQ_NP_812857-MLA109586548676_042026-O.webp"
+      "photo": "https://m.media-amazon.com/images/I/310feSudJ0L._SL500_.jpg"
     },
     {
       "id": "caixa-de-som-led-bluetooth-magnetica-portatil-rgb",
@@ -292,16 +302,18 @@
       "image": "https://i.pinimg.com/736x/63/60/5d/63605d374b3cd42099bcf3ffe14284f2.jpg",
       "store": "amazon",
       "url": "https://www.amazon.com.br/ZWMBYN-Presentes-Namorados-artificial-anivers%C3%A1rio/dp/B0BR5GJQ6Y?mcid=66275aee1dbd3764b85f585910c37f5e&hvadid=710048990078&hvpos=&hvnetw=g&hvrand=9541597099077954343&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1001773&hvtargid=pla-2228903971604&psc=1&hvocijid=9541597099077954343-B0BR5GJQ6Y-&hvexpln=0&linkCode=sl2&tag=brunomotamont-20&linkId=83a59d65c350768a46513ec1ba61d679&ref_=as_li_ss_tl&ascsubtag=srctok-47c6d2117ffaef4b&btn_type=ss&btn_ref=srctok-47c6d2117ffaef4b",
-      "price": 26.89,
+      "price": 23.9,
       "oldPrice": null,
       "links": [
         {
           "store": "amazon",
           "url": "https://www.amazon.com.br/ZWMBYN-Presentes-Namorados-artificial-anivers%C3%A1rio/dp/B0BR5GJQ6Y?mcid=66275aee1dbd3764b85f585910c37f5e&hvadid=710048990078&hvpos=&hvnetw=g&hvrand=9541597099077954343&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1001773&hvtargid=pla-2228903971604&psc=1&hvocijid=9541597099077954343-B0BR5GJQ6Y-&hvexpln=0&linkCode=sl2&tag=brunomotamont-20&linkId=83a59d65c350768a46513ec1ba61d679&ref_=as_li_ss_tl&ascsubtag=srctok-47c6d2117ffaef4b&btn_type=ss&btn_ref=srctok-47c6d2117ffaef4b",
-          "price": 26.89,
+          "price": 23.9,
           "source": {
             "asin": "B0BR5GJQ6Y"
-          }
+          },
+          "available": true,
+          "oldPrice": null
         },
         {
           "store": "shopee",
@@ -331,7 +343,7 @@
       ],
       "featured": false,
       "testVideo": "https://www.tiktok.com/@delongeshop/video/7631676732088618260?is_from_webapp=1&sender_device=pc",
-      "photo": "https://cf.shopee.com.br/file/br-11134207-820m5-mte0jc3lu1hcfb"
+      "photo": "https://m.media-amazon.com/images/I/51UTTu-s-OL._SL500_.jpg"
     },
     {
       "id": "suporte-magnetico-de-pescoco-silicone-universal-ajustavel",
@@ -384,10 +396,12 @@
         {
           "store": "amazon",
           "url": "https://www.amazon.com.br/Recarreg%C3%A1vel-Temperatura-2500K-9000K-Bateria-Ilumina%C3%A7%C3%A3o/dp/B0DX2BQLMV?mcid=beb9fb78c7993354a83ace73ef6bc7b4&hvadid=709964503121&hvpos=&hvnetw=g&hvrand=4122221297959590147&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1001773&hvtargid=pla-2403671372818&psc=1&hvocijid=4122221297959590147-B0DX2BQLMV-&hvexpln=0&linkCode=sl2&tag=brunomotamont-20&linkId=93196f556437a41fb7d4ee3af00b3a04&ref_=as_li_ss_tl&ascsubtag=srctok-14cb5b560ed2b8e6&btn_type=ss&btn_ref=srctok-14cb5b560ed2b8e6",
-          "price": 137,
+          "price": 179.9,
           "source": {
             "asin": "B0DX2BQLMV"
-          }
+          },
+          "available": true,
+          "oldPrice": null
         },
         {
           "store": "aliexpress",
@@ -408,7 +422,7 @@
       ],
       "featured": false,
       "testVideo": "https://www.tiktok.com/@delongeshop/video/7635181274679758101?is_from_webapp=1&sender_device=pc",
-      "photo": "https://ae-pic-a1.aliexpress-media.com/kf/S0d599f28a2ce44fda6a2e455b3ad567bP.jpg"
+      "photo": "https://m.media-amazon.com/images/I/41li5uy2-mL._SL500_.jpg"
     },
     {
       "id": "smartband-xiaomi-mi-band-10-amoled-1-72-preto",
@@ -595,10 +609,12 @@
         {
           "store": "amazon",
           "url": "https://www.amazon.com.br/Garrafa-T%C3%A9rmica-Grande-Capacidade-Quente/dp/B0GQFBSQH1?source=ps-sl-shoppingads-lpcontext&smid=A1D0S0U097CJG5&th=1&linkCode=sl2&tag=brunomotamont-20&linkId=4b97f0d5ced6204f5a4898dda614c0da&ref_=as_li_ss_tl&ascsubtag=srctok-75bddca67dddc66c&btn_type=ss&btn_ref=srctok-75bddca67dddc66c",
-          "price": 103.98,
+          "price": 95.93,
           "source": {
             "asin": "B0GQFBSQH1"
-          }
+          },
+          "available": true,
+          "oldPrice": 109
         },
         {
           "store": "mercadolivre",
@@ -747,9 +763,9 @@
       "id": "aspirador-vertical-lite",
       "title": "Aspirador Vertical Lite",
       "image": "https://http2.mlstatic.com/D_NQ_NP_2X_606648-MLA99987035337_112025-F.webp",
-      "store": "amazon",
-      "url": "https://www.amazon.com.br/Aspirador-Port%C3%A1til-Modelo-C203-Branco/dp/B0GWW5HM5V?&linkCode=ll2&tag=brunomotamont-20&linkId=9ddf55ccbcd63ec83474fb23b91adaa6&ref_=as_li_ss_tl",
-      "price": 999.9,
+      "store": "mercadolivre",
+      "url": "https://www.mercadolivre.com.br/aspirador-xiaomi-vacuum-g20-lite-com-succao-branca-de-18000pa/p/MLB39209594?pdp_filters=item_id%3AMLB4613090597&matt_event_ts=1787081180532&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=977eb57d-db26-4280-860d-03c5049342e6#polycard_client=recommendations_home_affiliate-profile&wid=MLB4613090597&sid=recos&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=8d6d7135-3ce7-43cf-baf0-c9e1bf390d4a&tracking_id=3795efd2-d8a9-4786-8078-c466e36df145&c_id=/home/card-featured/element&c_uid=846365b1-c26d-46c3-a59d-ae60ba2c3dff",
+      "price": 1238.88,
       "oldPrice": null,
       "links": [
         {
@@ -760,17 +776,20 @@
         {
           "store": "amazon",
           "url": "https://www.amazon.com.br/Aspirador-Port%C3%A1til-Modelo-C203-Branco/dp/B0GWW5HM5V?&linkCode=ll2&tag=brunomotamont-20&linkId=9ddf55ccbcd63ec83474fb23b91adaa6&ref_=as_li_ss_tl",
-          "price": 999.9,
+          "price": null,
           "source": {
             "asin": "B0GWW5HM5V"
-          }
+          },
+          "available": false,
+          "oldPrice": null
         }
       ],
       "category": "Tecnologia",
       "score": 5,
       "video": "21",
       "lists": [],
-      "featured": false
+      "featured": false,
+      "photo": "https://m.media-amazon.com/images/I/31EhFAnPEhL._SL500_.jpg"
     },
     {
       "id": "lavadora-de-alta-pressao-portatil-recarregavel-pistola-lava-jato-para-carros-e-casa",
