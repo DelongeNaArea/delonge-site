@@ -1,10 +1,10 @@
 const STORES = {
-  shopee: { label: "Shopee", emoji: "🧡" },
-  mercadolivre: { label: "Mercado Livre", emoji: "💛" },
-  amazon: { label: "Amazon", emoji: "📦" },
-  tiktok: { label: "TikTok Shop", emoji: "🎵" },
-  aliexpress: { label: "AliExpress", emoji: "🌐" },
-  magalu: { label: "Magalu", emoji: "💙" },
+  shopee: { label: "Shopee", emoji: "🧡", prep: "na" },
+  mercadolivre: { label: "Mercado Livre", emoji: "💛", prep: "no" },
+  amazon: { label: "Amazon", emoji: "📦", prep: "na" },
+  tiktok: { label: "TikTok Shop", emoji: "🎵", prep: "no" },
+  aliexpress: { label: "AliExpress", emoji: "🌐", prep: "no" },
+  magalu: { label: "Magalu", emoji: "💙", prep: "na" },
 };
 const PLATFORMS = {
   tiktok: { label: "TikTok", icon: "♪" },
@@ -137,6 +137,7 @@ function productCard(p) {
   const prices = el("div", "prices");
   if (typeof best.price === "number" && best.price > 0) {
     prices.appendChild(el("span", "price", brl.format(best.price)));
+    if (offers.length > 1) prices.appendChild(el("span", "best-tag", "menor preço"));
     if (best.oldPrice > best.price) prices.appendChild(el("span", "old", brl.format(best.oldPrice)));
   } else prices.appendChild(el("span", "no-price", "Ver preço na loja"));
   info.appendChild(prices);
@@ -145,7 +146,7 @@ function productCard(p) {
   card.appendChild(link);
 
   const actions = el("div", "actions");
-  const cta = el("a", "cta", offers.length > 1 ? `Menor preço na ${bestLabel}` : `Ver na ${bestLabel}`);
+  const cta = el("a", "cta", `Comprar ${STORES[best.store]?.prep || "na"} ${bestLabel}`);
   cta.href = best.url; cta.target = "_blank"; cta.rel = "noopener sponsored";
   actions.appendChild(cta);
   const v = videoFor(p);
