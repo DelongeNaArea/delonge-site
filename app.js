@@ -101,8 +101,9 @@ function productsForTab() {
 function videoFor(p) {
   if (p.testVideo) return { url: p.testVideo };
   const codes = codesOf(p);
-  if (!codes.length) return null;
-  return state.videos.find((v) => (v.codes || []).some((c) => codes.includes(c))) || null;
+  const keys = (p.videoMatch || []).map(normalize);
+  return state.videos.find((v) =>
+    (v.codes || []).some((c) => codes.includes(c)) || keys.some((k) => normalize(v.caption).includes(k))) || null;
 }
 
 function productCard(p) {
@@ -210,10 +211,13 @@ function videoCard(v, list, index) {
   return card;
 }
 
+// Liga vídeo -> produto pelo número na legenda ("produto 12") ou por palavras-chave do produto (videoMatch).
 function productsForVideo(v) {
   const codes = (v.codes || []).map(String);
-  if (!codes.length) return [];
-  return state.products.filter((p) => p.active !== false && p.price > 0 && codesOf(p).some((c) => codes.includes(c)));
+  const cap = normalize(v.caption);
+  return state.products.filter((p) => p.active !== false && p.price > 0 && (
+    codesOf(p).some((c) => codes.includes(c)) ||
+    (p.videoMatch || []).some((k) => cap.includes(normalize(k)))));
 }
 
 function embedUrl(v) {
