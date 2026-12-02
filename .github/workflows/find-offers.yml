@@ -1,0 +1,45 @@
+name: Buscar ofertas em outras lojas
+
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "IDs de produtos separados por vírgula (vazio = todos)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Procurar na Shopee e na Amazon
+        env:
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+          AMAZON_ACCESS_KEY: ${{ secrets.AMAZON_ACCESS_KEY }}
+          AMAZON_SECRET_KEY: ${{ secrets.AMAZON_SECRET_KEY }}
+          AMAZON_PARTNER_TAG: ${{ secrets.AMAZON_PARTNER_TAG }}
+          ONLY: ${{ inputs.only }}
+        run: node scripts/find-offers.mjs
+
+      - name: Salvar candidatos
+        run: |
+          git config user.name "delonge-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/offers-candidates.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Candidatos de ofertas"
+          git pull --rebase
+          git push
