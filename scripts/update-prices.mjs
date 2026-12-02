@@ -18,7 +18,8 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = path.join(ROOT, "data", "products.json");
-const env = process.env;
+// Remove espaços/quebras de linha coladas por engano junto com as chaves.
+const env = Object.fromEntries(Object.entries(process.env).map(([k, v]) => [k, typeof v === "string" ? v.trim() : v]));
 
 const sha256 = (s) => createHash("sha256").update(s, "utf8").digest("hex");
 const hmac = (key, s) => createHmac("sha256", key).update(s, "utf8").digest();
@@ -57,7 +58,7 @@ async function updateShopee(products) {
       const rate = Number(node.priceDiscountRate) || 0;
       p.price = round2(price);
       p.oldPrice = rate > 0 && rate < 100 ? round2(price / (1 - rate / 100)) : null;
-      if (!p.image && node.imageUrl) p.image = node.imageUrl;
+      if (node.imageUrl) p.photo = node.imageUrl; // foto original do produto na loja
       if (!p.url && node.offerLink) p.url = node.offerLink; // nunca sobrescreve seu link
       p.available = true;
       log(`Shopee ${p.id}: R$ ${p.price}`);
@@ -110,7 +111,8 @@ async function updateMercadoLivre(products) {
         p.price = b.price;
         p.oldPrice = b.original_price && b.original_price > b.price ? b.original_price : null;
         p.available = b.status === "active";
-        if (!p.image) p.image = b.pictures?.[0]?.secure_url || b.thumbnail?.replace("http://", "https://") || "";
+        const pic = b.pictures?.[0]?.secure_url || b.thumbnail?.replace("http://", "https://");
+        if (pic) p.photo = pic;
         log(`ML ${p.id}: R$ ${p.price}${p.available ? "" : " (inativo)"}`);
       }
     } catch (e) {
@@ -182,13 +184,51 @@ async function updateAmazon(products) {
         p.price = price ?? null;
         const savings = listing?.Price?.Savings?.Amount;
         p.oldPrice = price && savings ? round2(price + savings) : null;
-        if (!p.image) p.image = item.Images?.Primary?.Large?.URL || "";
+        if (item.Images?.Primary?.Large?.URL) p.photo = item.Images.Primary.Large.URL;
         log(`Amazon ${p.id}: ${price ? "R$ " + price : "sem oferta"}`);
       }
     } catch (e) {
       log("Amazon: erro ->", e.message);
     }
     await new Promise((r) => setTimeout(r, 1100)); // limite de 1 req/s
+  }
+}
+
+// ---------------------------------------------------------------- Fotos originais
+// Para produtos sem foto vinda das APIs, lê a imagem principal (og:image) da página do anúncio.
+async function ogImage(url) {
+  try {
+    const res = await fetch(url, {
+      redirect: "follow",
+      signal: AbortSignal.timeout(15000),
+      headers: {
+        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+        "Accept-Language": "pt-BR,pt;q=0.9",
+      },
+    });
+    if (!res.ok) return null;
+    const html = (await res.text()).slice(0, 400000);
+    const m =
+      html.match(/<meta[^>]+(?:property|name)=["'](?:og:image|twitter:image)["'][^>]*content=["']([^"']+)["']/i) ||
+      html.match(/<meta[^>]+content=["']([^"']+)["'][^>]*(?:property|name)=["'](?:og:image|twitter:image)["']/i);
+    const src = m?.[1]?.replace(/&amp;/g, "&");
+    return src && /^https:\/\//.test(src) ? src : null;
+  } catch {
+    return null;
+  }
+}
+
+async function fillPhotos(products) {
+  for (const p of products) {
+    const links = p.links?.length ? p.links : [p];
+    if (p.photo || links.some((l) => l.photo)) continue;
+    for (const l of links) {
+      // Mercado Livre, Amazon e TikTok bloqueiam leitura automática da página: a foto deles vem só pela API.
+      if (!l.url || /mercadoli|meli\.la|amazon\.|amzn\.|tiktok\./i.test(l.url)) continue;
+      const src = await ogImage(l.url);
+      if (src) { p.photo = src; log(`Foto ${p.id}: ok (${l.store || p.store})`); break; }
+    }
+    if (!p.photo) log(`Foto ${p.id}: não encontrada, mantendo a imagem atual`);
   }
 }
 
@@ -204,20 +244,30 @@ const targets = data.products.flatMap((p) =>
 await updateShopee(targets);
 await updateMercadoLivre(targets);
 await updateAmazon(targets);
+await fillPhotos(data.products);
+
+// Produto sem preço em nenhuma loja some do site (autoHidden) e volta sozinho quando tiver preço.
+// manualHide: true continua escondendo para sempre, mesmo com preço.
+const hasPrice = (x) => x.available !== false && typeof x.price === "number" && x.price > 0;
+function setVisible(p, visible) {
+  if (visible) {
+    if (p.autoHidden) { delete p.autoHidden; if (!p.manualHide) delete p.active; }
+  } else if (p.active !== false) {
+    p.active = false; p.autoHidden = true;
+  }
+}
 
 for (const p of data.products) {
-  if (!p.links?.length) {
-    if (p.available === false) p.active = false;
-    else if (p.available === true && p.active === false && !p.manualHide) delete p.active;
-    continue;
-  }
+  if (!p.links?.length) { setVisible(p, hasPrice(p)); continue; }
   for (const l of p.links) { delete l.id; delete l.image; }
-  const ok = p.links.filter((l) => l.available !== false);
-  const priced = ok.filter((l) => l.price);
-  const best = priced.sort((a, b) => a.price - b.price)[0] || ok[0];
-  if (!best) { p.active = false; continue; }      // indisponível em todas as lojas
-  if (p.active === false && !p.manualHide) delete p.active;
-  Object.assign(p, { store: best.store, url: best.url, price: best.price ?? null, oldPrice: best.oldPrice ?? null });
+  const priced = p.links.filter(hasPrice).sort((a, b) => a.price - b.price);
+  const best = priced[0];
+  const photo = best?.photo || p.links.find((l) => l.photo)?.photo;
+  if (photo) p.photo = photo;
+  for (const l of p.links) delete l.photo;
+  if (!best) { setVisible(p, false); continue; } // sem preço em nenhuma loja
+  setVisible(p, true);
+  Object.assign(p, { store: best.store, url: best.url, price: best.price, oldPrice: best.oldPrice ?? null });
 }
 
 if (JSON.stringify(data.products) !== before) {
