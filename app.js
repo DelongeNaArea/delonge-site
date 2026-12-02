@@ -81,7 +81,7 @@ function setTab(tab, { keepSearch = false } = {}) {
     todos: "",
     recomendacoes: "Os produtos que eu uso no dia a dia e indico de olhos fechados.",
     testes: "Produtos que eu testei em vídeo. Toque em ▶ para ver o teste.",
-    videos: "Meus vídeos mais recentes. Toque em 🛍️ para ver o produto do vídeo.",
+    videos: "Toque em um vídeo para assistir. Os que têm 🛍️ levam direto para o produto.",
   }[tab];
   $("intro").textContent = intro;
   if (location.hash.slice(1) !== tab) history.replaceState(null, "", tab === "todos" ? location.pathname + location.search : `#${tab}`);
@@ -196,34 +196,152 @@ function img(src, alt, emoji, fallback) {
 }
 
 // ------------------------------------------------------------------ vídeos
-function videoCard(v) {
+// Grade estilo perfil do Instagram: toque abre o feed vertical (Reels).
+function videoCard(v, list, index) {
   const plat = PLATFORMS[v.platform] || { label: v.platform, icon: "▶" };
-  const card = el("article", "vcard");
-
-  const link = el("a", "vthumb");
-  link.href = v.url; link.target = "_blank"; link.rel = "noopener";
-  link.appendChild(img(v.thumb, v.caption, plat.icon));
-  link.appendChild(el("span", `pbadge ${v.platform}`, `${plat.icon} ${plat.label}`));
-  link.appendChild(el("span", "play", "▶"));
-  link.appendChild(el("span", "vdate", timeAgo(v.date)));
-  card.appendChild(link);
-
-  const cap = el("p", "vcap", v.caption.replace(/#\S+/g, "").trim() || plat.label);
-  card.appendChild(cap);
-
-  const codes = (v.codes || []).filter((c) => state.products.some((p) => p.active !== false && p.price > 0 && codesOf(p).includes(c)));
-  if (codes.length) {
-    const b = el("button", "vprod", codes.length > 1 ? `🛍️ Ver produtos (${codes.length})` : "🛍️ Ver produto");
-    b.type = "button";
-    b.addEventListener("click", () => {
-      state.search = codes.join(" ");
-      $("search").value = state.search;
-      setTab("todos", { keepSearch: true });
-      window.scrollTo({ top: $("tabs").offsetTop - 8, behavior: "smooth" });
-    });
-    card.appendChild(b);
-  }
+  const card = el("button", "vtile");
+  card.type = "button";
+  card.setAttribute("aria-label", `Assistir: ${v.caption || plat.label}`);
+  card.appendChild(img(v.thumb, v.caption, plat.icon));
+  card.appendChild(el("span", `pbadge ${v.platform}`, plat.icon));
+  if (productsForVideo(v).length) card.appendChild(el("span", "vshop", "🛍️"));
+  card.appendChild(el("span", "vdate", timeAgo(v.date)));
+  card.addEventListener("click", () => openReels(list, index));
   return card;
+}
+
+function productsForVideo(v) {
+  const codes = (v.codes || []).map(String);
+  if (!codes.length) return [];
+  return state.products.filter((p) => p.active !== false && p.price > 0 && codesOf(p).some((c) => codes.includes(c)));
+}
+
+function embedUrl(v) {
+  const u = v.url || "";
+  if (v.platform === "youtube") {
+    const id = (u.match(/(?:shorts\/|v=|youtu\.be\/|embed\/)([\w-]{11})/) || [])[1] || String(v.id).replace(/^yt-/, "");
+    return `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&mute=1&playsinline=1&loop=1&playlist=${id}&rel=0&modestbranding=1`;
+  }
+  if (v.platform === "tiktok") {
+    const id = (u.match(/video\/(\d+)/) || [])[1];
+    return id ? `https://www.tiktok.com/player/v1/${id}?autoplay=1&loop=1&music_info=0&description=0&rel=0` : null;
+  }
+  if (v.platform === "instagram") {
+    const code = (u.match(/\/(?:reel|reels|p)\/([\w-]+)/) || [])[1];
+    return code ? `https://www.instagram.com/reel/${code}/embed/` : null;
+  }
+  return null;
+}
+
+function reelSlide(v) {
+  const slide = el("section", "reel");
+  slide.dataset.id = v.id;
+  const frame = el("div", "reel-frame");
+  const poster = img(v.thumb, v.caption, "▶");
+  poster.classList?.add("reel-poster");
+  frame.appendChild(poster);
+  slide.appendChild(frame);
+
+  const plat = PLATFORMS[v.platform] || { label: v.platform, icon: "▶" };
+  const meta = el("div", "reel-meta");
+  meta.appendChild(el("span", `pbadge ${v.platform}`, `${plat.icon} ${plat.label}`));
+  const cap = (v.caption || "").replace(/#\S+/g, "").trim();
+  if (cap) meta.appendChild(el("p", "reel-cap", cap));
+  const open = el("a", "reel-open", `Abrir no ${plat.label} ↗`);
+  open.href = v.url; open.target = "_blank"; open.rel = "noopener";
+  meta.appendChild(open);
+  slide.appendChild(meta);
+
+  // "Jump" para o produto: vai direto para a loja com o menor preço.
+  const prods = productsForVideo(v);
+  if (prods.length) {
+    const p = prods[0];
+    const best = offersOf(p)[0] || { store: p.store, url: p.url, price: p.price };
+    const st = STORES[best.store] || { label: best.store, prep: "na" };
+    const bar = el("a", "reel-product");
+    bar.href = best.url; bar.target = "_blank"; bar.rel = "noopener sponsored";
+    bar.appendChild(img(p.photo || p.image, p.title, "🛍️", p.photo ? p.image : null));
+    const info = el("div", "rp-info");
+    info.appendChild(el("span", "rp-title", p.title));
+    info.appendChild(el("span", "rp-price", `${brl.format(best.price)} ${st.prep} ${st.label}`));
+    bar.appendChild(info);
+    bar.appendChild(el("span", "rp-cta", "Comprar"));
+    slide.appendChild(bar);
+    if (prods.length > 1) {
+      const more = el("button", "rp-more", `+${prods.length - 1} produto${prods.length > 2 ? "s" : ""} neste vídeo`);
+      more.type = "button";
+      more.addEventListener("click", () => {
+        closeReels();
+        state.search = (v.codes || []).join(" ");
+        $("search").value = state.search;
+        setTab("todos", { keepSearch: true });
+      });
+      slide.appendChild(more);
+    }
+  }
+  return slide;
+}
+
+let reelsObserver = null;
+function openReels(list, index = 0) {
+  closeReels(true);
+  const box = el("div", "reels");
+  box.id = "reels";
+  box.setAttribute("role", "dialog");
+  box.setAttribute("aria-label", "Vídeos");
+  const close = el("button", "reels-close", "✕");
+  close.type = "button"; close.ariaLabel = "Fechar";
+  close.addEventListener("click", () => closeReels());
+  const feed = el("div", "reels-feed");
+  list.forEach((v) => feed.appendChild(reelSlide(v)));
+  box.append(close, feed);
+  document.body.appendChild(box);
+  document.body.classList.add("no-scroll");
+
+  const activate = (slide) => {
+    feed.querySelectorAll(".reel iframe").forEach((f) => { if (f.closest(".reel") !== slide) f.remove(); });
+    const v = list.find((x) => String(x.id) === slide.dataset.id);
+    const frame = slide.querySelector(".reel-frame");
+    if (v && !frame.querySelector("iframe")) {
+      const src = embedUrl(v);
+      if (src) {
+        const f = el("iframe");
+        f.src = src;
+        f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+        f.allowFullscreen = true;
+        f.title = v.caption || "Vídeo";
+        frame.appendChild(f);
+      }
+    }
+    history.replaceState(null, "", `#videos/${slide.dataset.id}`);
+  };
+  reelsObserver = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) activate(e.target); });
+  }, { root: feed, threshold: 0.6 });
+  feed.querySelectorAll(".reel").forEach((s) => reelsObserver.observe(s));
+  const start = feed.children[index];
+  if (start) start.scrollIntoView({ block: "start" });
+  document.addEventListener("keydown", reelsKeys);
+}
+
+function reelsKeys(e) {
+  const feed = document.querySelector(".reels-feed");
+  if (!feed) return;
+  if (e.key === "Escape") closeReels();
+  if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+    e.preventDefault();
+    feed.scrollBy({ top: (e.key === "ArrowDown" ? 1 : -1) * feed.clientHeight, behavior: "smooth" });
+  }
+}
+
+function closeReels(silent) {
+  const box = $("reels");
+  if (!box) return;
+  reelsObserver?.disconnect();
+  box.remove();
+  document.body.classList.remove("no-scroll");
+  document.removeEventListener("keydown", reelsKeys);
+  if (!silent) history.replaceState(null, "", "#videos");
 }
 
 // ------------------------------------------------------------------ render
@@ -245,7 +363,7 @@ function render() {
     const list = state.videos.filter((v) =>
       (state.platform === "all" || v.platform === state.platform) &&
       (!q || normalize(v.caption).includes(q) || (v.codes || []).includes(q)));
-    list.forEach((v) => grid.appendChild(videoCard(v)));
+    list.forEach((v, i) => grid.appendChild(videoCard(v, list, i)));
     $("status").textContent = list.length ? "" : "Nenhum vídeo por aqui ainda 🎬";
     return;
   }
@@ -288,7 +406,7 @@ async function init() {
   if (data.updatedAt) $("updated").textContent = `Preços atualizados em ${new Date(data.updatedAt).toLocaleString("pt-BR")}`;
 
   document.querySelectorAll(".tab").forEach((t) => t.addEventListener("click", () => setTab(t.dataset.tab)));
-  window.addEventListener("hashchange", () => setTab(location.hash.slice(1)));
+  window.addEventListener("hashchange", () => { if (!location.hash.startsWith("#videos/")) { closeReels(true); setTab(location.hash.slice(1)); } });
 
   let timer;
   $("search").addEventListener("input", (e) => {
@@ -298,7 +416,13 @@ async function init() {
 
   const q = new URLSearchParams(location.search).get("q");
   if (q) { state.search = q; $("search").value = q; }
-  setTab(location.hash.slice(1) || "todos", { keepSearch: !!q });
+  // Link direto para um vídeo: …/#videos/ID abre o feed nele.
+  const deep = location.hash.match(/^#videos\/(.+)$/);
+  setTab(deep ? "videos" : location.hash.slice(1) || "todos", { keepSearch: !!q });
+  if (deep) {
+    const i = state.videos.findIndex((v) => String(v.id) === decodeURIComponent(deep[1]));
+    if (i >= 0) openReels(state.videos, i);
+  }
 }
 
 init();
