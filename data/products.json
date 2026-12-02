@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T15:44:44.667Z",
+  "updatedAt": "2026-12-02T21:37:30.614Z",
   "social": {
     "tiktok": "https://www.tiktok.com/@delongeshop",
     "instagram": "https://www.instagram.com/delonge.shop",
@@ -18,9 +18,9 @@
       "image": "https://http2.mlstatic.com/D_NQ_NP_985597-MLA121380176723_112026-O.webp",
       "photo": "https://http2.mlstatic.com/D_NQ_NP_985597-MLA121380176723_112026-O.webp",
       "photoManual": true,
-      "store": "amazon",
-      "url": "https://www.amazon.com.br/dp/B0HM5JW3ZC?tag=brunomotamont-20",
-      "price": 409.11,
+      "store": "mercadolivre",
+      "url": "https://meli.la/1YCS7yK",
+      "price": 417.9,
       "oldPrice": null,
       "category": "Games & Consoles",
       "video": "24",
@@ -31,11 +31,12 @@
         {
           "store": "amazon",
           "url": "https://www.amazon.com.br/dp/B0HM5JW3ZC?tag=brunomotamont-20",
-          "price": 409.11,
+          "price": 439.9,
           "source": {
             "asin": "B0HM5JW3ZC"
           },
-          "available": true
+          "available": true,
+          "oldPrice": null
         },
         {
           "store": "mercadolivre",
@@ -45,12 +46,13 @@
         {
           "store": "shopee",
           "url": "https://s.shopee.com.br/7VIQlswYtF",
-          "price": 465.48,
+          "price": 489.97,
           "source": {
             "shopId": "1609735381",
             "itemId": "58222558896"
           },
-          "available": true
+          "available": true,
+          "oldPrice": null
         }
       ]
     },
@@ -231,7 +233,7 @@
         {
           "store": "amazon",
           "url": "https://www.amazon.com.br/dp/B0HJFXG4X7?tag=brunomotamont-20&linkCode=osi&th=1&psc=1",
-          "price": 4599,
+          "price": 4749,
           "source": {
             "asin": "B0HJFXG4X7"
           },
@@ -267,7 +269,7 @@
         {
           "store": "amazon",
           "url": "https://www.amazon.com.br/dp/B0FPGF9J2J?tag=brunomotamont-20&linkCode=osi&th=1&psc=1",
-          "price": 4449,
+          "price": 4399,
           "source": {
             "asin": "B0FPGF9J2J"
           },
@@ -364,13 +366,13 @@
       "image": "https://i.pinimg.com/736x/63/60/5d/63605d374b3cd42099bcf3ffe14284f2.jpg",
       "store": "amazon",
       "url": "https://www.amazon.com.br/ZWMBYN-Presentes-Namorados-artificial-anivers%C3%A1rio/dp/B0BR5GJQ6Y?mcid=66275aee1dbd3764b85f585910c37f5e&hvadid=710048990078&hvpos=&hvnetw=g&hvrand=9541597099077954343&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1001773&hvtargid=pla-2228903971604&psc=1&hvocijid=9541597099077954343-B0BR5GJQ6Y-&hvexpln=0&linkCode=sl2&tag=brunomotamont-20&linkId=83a59d65c350768a46513ec1ba61d679&ref_=as_li_ss_tl&ascsubtag=srctok-47c6d2117ffaef4b&btn_type=ss&btn_ref=srctok-47c6d2117ffaef4b",
-      "price": 23.9,
+      "price": 22.9,
       "oldPrice": null,
       "links": [
         {
           "store": "amazon",
           "url": "https://www.amazon.com.br/ZWMBYN-Presentes-Namorados-artificial-anivers%C3%A1rio/dp/B0BR5GJQ6Y?mcid=66275aee1dbd3764b85f585910c37f5e&hvadid=710048990078&hvpos=&hvnetw=g&hvrand=9541597099077954343&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1001773&hvtargid=pla-2228903971604&psc=1&hvocijid=9541597099077954343-B0BR5GJQ6Y-&hvexpln=0&linkCode=sl2&tag=brunomotamont-20&linkId=83a59d65c350768a46513ec1ba61d679&ref_=as_li_ss_tl&ascsubtag=srctok-47c6d2117ffaef4b&btn_type=ss&btn_ref=srctok-47c6d2117ffaef4b",
-          "price": 23.9,
+          "price": 22.9,
           "source": {
             "asin": "B0BR5GJQ6Y"
           },
