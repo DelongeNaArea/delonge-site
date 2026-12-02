@@ -263,7 +263,7 @@ for (const p of data.products) {
   const priced = p.links.filter(hasPrice).sort((a, b) => a.price - b.price);
   const best = priced[0];
   const photo = best?.photo || p.links.find((l) => l.photo)?.photo;
-  if (photo) p.photo = photo;
+  if (photo && !p.photoManual) p.photo = photo; // photoManual: true fixa a foto escolhida à mão
   for (const l of p.links) delete l.photo;
   if (!best) { setVisible(p, false); continue; } // sem preço em nenhuma loja
   setVisible(p, true);
