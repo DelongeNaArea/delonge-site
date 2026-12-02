@@ -121,76 +121,65 @@ async function updateMercadoLivre(products) {
   }
 }
 
-// ---------------------------------------------------------------- Amazon PA-API 5.0
+// ---------------------------------------------------------------- Amazon Creators API
+// A PA-API 5.0 foi substituída pela Creators API (Associates Central -> API de criadores).
+// Secrets (mesmos nomes de antes, para não mexer no workflow):
+//   AMAZON_ACCESS_KEY  = Credential ID (client_id) da Creators API
+//   AMAZON_SECRET_KEY  = Credential Secret (client_secret)
+//   AMAZON_PARTNER_TAG = seu ID de rastreamento (ex.: brunomotamont-20)
+// Exige 10 vendas qualificadas nos últimos 30 dias; sem isso a API responde AssociateNotEligible.
 async function updateAmazon(products) {
-  const { AMAZON_ACCESS_KEY: ak, AMAZON_SECRET_KEY: sk, AMAZON_PARTNER_TAG: tag } = env;
+  const { AMAZON_ACCESS_KEY: id, AMAZON_SECRET_KEY: secret, AMAZON_PARTNER_TAG: tag } = env;
   const list = products.filter((p) => p.store === "amazon" && p.source?.asin);
   if (!list.length) return;
-  if (!ak || !sk || !tag) return log("Amazon: sem credenciais, pulando", list.length, "produto(s)");
+  if (!id || !secret || !tag) return log("Amazon: sem credenciais, pulando", list.length, "produto(s)");
 
-  const host = env.AMAZON_HOST || "webservices.amazon.com.br";
-  const region = env.AMAZON_REGION || "us-east-1";
   const marketplace = env.AMAZON_MARKETPLACE || "www.amazon.com.br";
-  const service = "ProductAdvertisingAPI";
-  const target = "com.amazon.paapi5.v1.ProductAdvertisingAPIv1.GetItems";
-  const uri = "/paapi5/getitems";
+  let token;
+  try {
+    const res = await fetch(env.AMAZON_TOKEN_URL || "https://api.amazon.com/auth/o2/token", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ grant_type: "client_credentials", client_id: id, client_secret: secret, scope: "creatorsapi::default" }),
+    });
+    const json = await res.json();
+    if (!json.access_token) throw new Error(JSON.stringify(json));
+    token = json.access_token;
+  } catch (e) {
+    return log("Amazon: token ->", e.message);
+  }
 
   for (const group of chunk(list, 10)) {
-    const body = JSON.stringify({
-      ItemIds: group.map((p) => p.source.asin),
-      PartnerTag: tag,
-      PartnerType: "Associates",
-      Marketplace: marketplace,
-      Resources: ["ItemInfo.Title", "Images.Primary.Large", "Offers.Listings.Price", "Offers.Listings.Availability.Type"],
-    });
-
-    const amzDate = new Date().toISOString().replace(/[:-]|\.\d{3}/g, "");
-    const date = amzDate.slice(0, 8);
-    const headers = {
-      "content-encoding": "amz-1.0",
-      "content-type": "application/json; charset=utf-8",
-      host,
-      "x-amz-date": amzDate,
-      "x-amz-target": target,
-    };
-    const signedHeaders = Object.keys(headers).sort().join(";");
-    const canonical = [
-      "POST", uri, "",
-      ...Object.keys(headers).sort().map((k) => `${k}:${headers[k]}`), "",
-      signedHeaders, sha256(body),
-    ].join("\n");
-    const scope = `${date}/${region}/${service}/aws4_request`;
-    const toSign = ["AWS4-HMAC-SHA256", amzDate, scope, sha256(canonical)].join("\n");
-    const kSigning = hmac(hmac(hmac(hmac(`AWS4${sk}`, date), region), service), "aws4_request");
-    const signature = createHmac("sha256", kSigning).update(toSign, "utf8").digest("hex");
-
     try {
-      const res = await fetch(`https://${host}${uri}`, {
+      const res = await fetch("https://creatorsapi.amazon/catalog/v1/getItems", {
         method: "POST",
-        headers: {
-          ...headers,
-          Authorization: `AWS4-HMAC-SHA256 Credential=${ak}/${scope}, SignedHeaders=${signedHeaders}, Signature=${signature}`,
-        },
-        body,
+        headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json", "x-marketplace": marketplace },
+        body: JSON.stringify({
+          itemIds: [...new Set(group.map((p) => p.source.asin))],
+          itemIdType: "ASIN",
+          marketplace,
+          partnerTag: tag,
+          resources: ["images.primary.large", "offersV2.listings.price", "offersV2.listings.availability"],
+        }),
       });
       const json = await res.json();
-      for (const err of json.Errors || []) log("Amazon:", err.Code, err.Message);
-      for (const item of json.ItemsResult?.Items || []) {
-        const p = group.find((x) => x.source.asin === item.ASIN);
-        if (!p) continue;
-        const listing = item.Offers?.Listings?.[0];
-        const price = listing?.Price?.Amount;
-        p.available = !!price;
-        p.price = price ?? null;
-        const savings = listing?.Price?.Savings?.Amount;
-        p.oldPrice = price && savings ? round2(price + savings) : null;
-        if (item.Images?.Primary?.Large?.URL) p.photo = item.Images.Primary.Large.URL;
-        log(`Amazon ${p.id}: ${price ? "R$ " + price : "sem oferta"}`);
+      if (!res.ok || json.errors) log("Amazon:", res.status, JSON.stringify(json.errors || json).slice(0, 300));
+      for (const item of json.itemsResult?.items || []) {
+        for (const p of group.filter((x) => x.source.asin === item.asin)) {
+          const listing = item.offersV2?.listings?.[0];
+          const price = listing?.price?.money?.amount;
+          const basis = listing?.price?.savingBasis?.money?.amount;
+          p.available = !!price;
+          p.price = price ?? null;
+          p.oldPrice = price && basis > price ? round2(basis) : null;
+          if (item.images?.primary?.large?.url) p.photo = item.images.primary.large.url;
+          log(`Amazon ${p.id}: ${price ? "R$ " + price : "sem oferta"}`);
+        }
       }
     } catch (e) {
       log("Amazon: erro ->", e.message);
     }
-    await new Promise((r) => setTimeout(r, 1100)); // limite de 1 req/s
+    await new Promise((r) => setTimeout(r, 1100));
   }
 }
 
