@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T15:30:19.940Z",
+  "updatedAt": "2026-12-02T15:44:44.667Z",
   "social": {
     "tiktok": "https://www.tiktok.com/@delongeshop",
     "instagram": "https://www.instagram.com/delonge.shop",
@@ -193,7 +193,8 @@
           "source": {
             "asin": "B0HJFXG4X7"
           },
-          "available": true
+          "available": true,
+          "oldPrice": null
         }
       ],
       "category": "Games & Consoles",
@@ -228,7 +229,8 @@
           "source": {
             "asin": "B0FPGF9J2J"
           },
-          "available": true
+          "available": true,
+          "oldPrice": null
         }
       ],
       "category": "Games & Consoles",
@@ -238,7 +240,7 @@
         "recomendacoes"
       ],
       "featured": true,
-      "photo": "https://http2.mlstatic.com/D_NQ_NP_780995-MLA92558015066_092025-O.webp"
+      "photo": "https://m.media-amazon.com/images/I/31xxl0YlVHL._SL500_.jpg"
     },
     {
       "id": "mini-compressor-de-ar-digital-portatil-recarregavel-usb-c-lumi",
@@ -406,10 +408,10 @@
       "id": "mini-luz-led-rgb-recarregavel-ulanzi-vl49",
       "title": "Mini Luz LED RGB Recarregável Ulanzi VL49",
       "image": "https://i.pinimg.com/736x/fa/87/06/fa8706b05ecb596c3180e4c8dfafdfbd.jpg",
-      "store": "mercadolivre",
-      "url": "https://www.mercadolivre.com.br/lampada-recarregavel-ulanzi-vl49-rgb-para-camera-ou-smartphone-com-estrutura-branca/p/MLB36127837?matt_event_ts=1786456618267&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=784df4b2-a5eb-4db3-a11e-d0f578d713b3#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=0db806d7-60f8-45c4-be79-b49406573081&tracking_id=d8369021-056e-4bd1-b043-cc392fd023b0&wid=MLB4757592105&sid=recos&c_id=/home/card-featured/element&c_uid=84d3b803-3ee1-4278-8f8a-cb3178f83bbe",
-      "price": 129,
-      "oldPrice": null,
+      "store": "amazon",
+      "url": "https://www.amazon.com.br/dp/B0B17SR2L8?tag=brunomotamont-20&linkCode=osi&th=1&psc=1",
+      "price": 111,
+      "oldPrice": 159,
       "links": [
         {
           "store": "amazon",
@@ -438,7 +440,8 @@
           "source": {
             "asin": "B0B17SR2L8"
           },
-          "available": true
+          "available": true,
+          "oldPrice": 159
         }
       ],
       "category": "Foto, Vídeo & Conteúdo",
@@ -449,15 +452,15 @@
       ],
       "featured": false,
       "testVideo": "https://www.tiktok.com/@delongeshop/video/7635181274679758101?is_from_webapp=1&sender_device=pc",
-      "photo": "https://m.media-amazon.com/images/I/41li5uy2-mL._SL500_.jpg"
+      "photo": "https://m.media-amazon.com/images/I/417GL7jnd3L._SL500_.jpg"
     },
     {
       "id": "smartband-xiaomi-mi-band-10-amoled-1-72-preto",
       "title": "Smartband Xiaomi Mi Band 10 AMOLED 1.72 Preto",
       "image": "https://i.pinimg.com/736x/03/fe/10/03fe1053a2dbe387ddde40749e862e3e.jpg",
-      "store": "mercadolivre",
-      "url": "https://www.mercadolivre.com.br/smartband-mi-band-10-amoled-172-preto-c-deteccao-natacao-bateria-21-dias/p/MLB62444357?pdp_filters=item_id%3AMLB6478799156&matt_event_ts=1786407382901&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=3f2e9431-a226-4b8c-bc3d-32fd2edd1848#polycard_client=recommendations_home_affiliate-profile&wid=MLB6478799156&sid=recos&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=8f4940be-a1f1-454b-ba0c-2760cf18e5fb&tracking_id=7c383044-db4f-4569-ac9f-993a0109d176&c_id=/home/card-featured/element&c_uid=44ccb95e-dca3-4495-8d71-4185a9e50d55",
-      "price": null,
+      "store": "amazon",
+      "url": "https://www.amazon.com.br/dp/B0FCSGCL62?tag=brunomotamont-20&linkCode=osi&th=1&psc=1",
+      "price": 297,
       "oldPrice": null,
       "links": [
         {
@@ -482,7 +485,8 @@
           "source": {
             "asin": "B0FCSGCL62"
           },
-          "available": true
+          "available": true,
+          "oldPrice": null
         }
       ],
       "category": "Tecnologia",
@@ -493,8 +497,7 @@
       ],
       "featured": false,
       "testVideo": "https://www.tiktok.com/@delongeshop/video/7638327139850390802?is_from_webapp=1&sender_device=pc",
-      "active": false,
-      "autoHidden": true
+      "photo": "https://m.media-amazon.com/images/I/31bvs9gTf9L._SL500_.jpg"
     },
     {
       "id": "suporte-de-celular-com-grip-bluetooth-magnetico-ulanzi-ma35",
@@ -523,7 +526,8 @@
             "shopId": "536727467",
             "itemId": "18198245433"
           },
-          "available": true
+          "available": true,
+          "oldPrice": 249.83
         }
       ],
       "category": "Foto, Vídeo & Conteúdo",
@@ -535,7 +539,7 @@
       ],
       "featured": false,
       "testVideo": "https://www.tiktok.com/@delongeshop/video/7635178683904609556?is_from_webapp=1&sender_device=pc",
-      "photo": "https://ae-pic-a1.aliexpress-media.com/kf/S62dfae91e0764f1cb3791881be4eab7f3.png"
+      "photo": "https://cf.shopee.com.br/file/sg-11134201-8258l-mtfix6ur1ngn91"
     },
     {
       "id": "capacete-couro-coquinho-pro-tork-custom-bike-moto-preto",
@@ -806,14 +810,16 @@
             "shopId": "704483849",
             "itemId": "23798903280"
           },
-          "available": true
+          "available": true,
+          "oldPrice": null
         }
       ],
       "category": "Tecnologia",
       "score": 7.5,
       "video": "20",
       "lists": [],
-      "featured": false
+      "featured": false,
+      "photo": "https://cf.shopee.com.br/file/br-11134207-81z1k-mermdnx7m680e6"
     },
     {
       "id": "aspirador-vertical-lite",
