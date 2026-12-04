@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T01:08:32.131Z",
+  "updatedAt": "2026-12-04T14:54:27.410Z",
   "social": {
     "tiktok": "https://www.tiktok.com/@delongeshop",
     "instagram": "https://www.instagram.com/delonge.shop",
@@ -174,10 +174,10 @@
       "id": "nintendo-switchtm-2-mario-kart-world-bundle",
       "title": "Nintendo Switch™ 2 + Mario Kart World Bundle",
       "image": "https://i.pinimg.com/736x/ee/33/be/ee33be8347d0743b2eb29b48f3d55039.jpg",
-      "store": "magalu",
-      "url": "https://magazineluiza.onelink.me/589508454/f8o3n9vz",
-      "price": 4100.32,
-      "oldPrice": null,
+      "store": "shopee",
+      "url": "https://shopee.com.br/Console-Nintendo-Switch-2-256GB-LCD-Gray-Novo-Lacrado-Lan%C3%A7amento-NAO-ENVIAMOS-PRA-CIDADE-PB-E-PE-i.1622703158.58255010690?extraParams=%7B%22display_model_id%22%3A119872444425%2C%22model_selection_logic%22%3A3%7D&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMaaRlZwa4TmRr35EbRKe45opqqWzquDpxLoPl6a_nP90XlrFndAmj-Eti4LViLnnfxaArnW_92wfHWioVqmNpcGhlcnRleHTE7QAAAAxur1IXaROSyq2LX2RCRYcO2wIerDisvZ3qgZuu8yGpB00vdmYGiZhMR0jJj8_2N7jjhQN70WiSnVFsNFigvNHuLyezp9OtvPuq3ycWAir-yF3qg0mvgT42bD5d9T9M5rUey4KZwrtnuZZAnlDrS38KB1IS0ct7TGjPJuY0al6H4mYSEoC5rNouHPKL_ISaWbGlyki4cKaNIhGT_LaaO8igFRWZL9qBenWqO9emfuiJb-sB0TWpKoZ6TyvGPbnotAoqEtCksB3I2Az3sMQFtondoRcx2y8LmZ0Ew-0CbQOPo9ladk_Tu-9m6g&mmp_pid=an_18304480059&uls_trackid=56g7q6m3011k&utm_campaign=id_1GZtKGQV8ft&utm_content=----&utm_medium=affiliates&utm_source=an_18304480059&utm_term=ffsyf8iqoo5h",
+      "price": 4099,
+      "oldPrice": 6719.67,
       "links": [
         {
           "store": "amazon",
@@ -197,12 +197,12 @@
         {
           "store": "shopee",
           "url": "https://shopee.com.br/Console-Nintendo-Switch-2-256GB-LCD-Gray-Novo-Lacrado-Lan%C3%A7amento-NAO-ENVIAMOS-PRA-CIDADE-PB-E-PE-i.1622703158.58255010690?extraParams=%7B%22display_model_id%22%3A119872444425%2C%22model_selection_logic%22%3A3%7D&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QACpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMaaRlZwa4TmRr35EbRKe45opqqWzquDpxLoPl6a_nP90XlrFndAmj-Eti4LViLnnfxaArnW_92wfHWioVqmNpcGhlcnRleHTE7QAAAAxur1IXaROSyq2LX2RCRYcO2wIerDisvZ3qgZuu8yGpB00vdmYGiZhMR0jJj8_2N7jjhQN70WiSnVFsNFigvNHuLyezp9OtvPuq3ycWAir-yF3qg0mvgT42bD5d9T9M5rUey4KZwrtnuZZAnlDrS38KB1IS0ct7TGjPJuY0al6H4mYSEoC5rNouHPKL_ISaWbGlyki4cKaNIhGT_LaaO8igFRWZL9qBenWqO9emfuiJb-sB0TWpKoZ6TyvGPbnotAoqEtCksB3I2Az3sMQFtondoRcx2y8LmZ0Ew-0CbQOPo9ladk_Tu-9m6g&mmp_pid=an_18304480059&uls_trackid=56g7q6m3011k&utm_campaign=id_1GZtKGQV8ft&utm_content=----&utm_medium=affiliates&utm_source=an_18304480059&utm_term=ffsyf8iqoo5h",
-          "price": 4699,
+          "price": 4099,
           "source": {
             "shopId": "1622703158",
             "itemId": "58255010690"
           },
-          "oldPrice": 4794.9,
+          "oldPrice": 6719.67,
           "available": true
         },
         {
@@ -233,7 +233,7 @@
         {
           "store": "amazon",
           "url": "https://www.amazon.com.br/dp/B0HJFXG4X7?tag=brunomotamont-20&linkCode=osi&th=1&psc=1",
-          "price": 4735,
+          "price": 4727,
           "source": {
             "asin": "B0HJFXG4X7"
           },
@@ -672,12 +672,12 @@
         {
           "store": "shopee",
           "url": "https://shopee.com.br/opaanlp/1705718040/58204620458?__mobile__=1&exp_group=rollout&gad_campaignid=23671189825&gad_source=1&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QABpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMHJtu46N4YL1ETOwWAbpdPCpoOnQDXHQJ5OvtcN0M_eDbRA41r_846ydnLzTRf_samdRHEh2GSlumtjiKqmNpcGhlcnRleHTEmQAAAAw9ifhMFwgHxjlXHkICEafUh-b3lFlX05oWAz31zfNBKjXiEc6Gz1RuNO44nGOfQxDxCLOaQBO5iKPFSSITje8ceGponjinYaOTeGYspcVHpdGEhaCmmTitsznPq8XjFYK59HVbff4c6gRG4EfV0GdIZmatThx_QY4RGRxzv8UfOVd493f-MSJb_hIcuJl9V7Q9BQlgqQ&gbraid=0AAAAACoEtRngTshugjAoohBi1Hf-jKp_y&gclid=Cj0KCQjwkOvTBhDgARIsAKUNyRt3JBEJbGP0zRz7XrwgYwbioNdrPmJLDCgSlZYzmU_-C9QkG6mx4ikaAiRVEALw_wcB&mmp_pid=an_18304480059&model=129839955037&uls_trackid=56c1sp9m00ht&utm_campaign=id_AYi7A64d8MT&utm_content=----&utm_medium=affiliates&utm_source=an_18304480059&utm_term=fcxy9sdkjks2",
-          "price": 78,
+          "price": 76,
           "source": {
             "shopId": "1705718040",
             "itemId": "58204620458"
           },
-          "oldPrice": 195,
+          "oldPrice": 194.87,
           "available": true
         }
       ],
