@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T15:41:16.889Z",
+  "updatedAt": "2026-12-06T00:08:41.380Z",
   "social": {
     "tiktok": "https://www.tiktok.com/@delongeshop",
     "instagram": "https://www.instagram.com/delonge.shop",
@@ -233,7 +233,7 @@
         {
           "store": "amazon",
           "url": "https://www.amazon.com.br/dp/B0HJFXG4X7?tag=brunomotamont-20&linkCode=osi&th=1&psc=1",
-          "price": 4727,
+          "price": 4799.98,
           "source": {
             "asin": "B0HJFXG4X7"
           },
@@ -504,7 +504,7 @@
       "image": "https://i.pinimg.com/736x/03/fe/10/03fe1053a2dbe387ddde40749e862e3e.jpg",
       "store": "amazon",
       "url": "https://www.amazon.com.br/dp/B0FCSGCL62?tag=brunomotamont-20&linkCode=osi&th=1&psc=1",
-      "price": 297,
+      "price": 359.74,
       "oldPrice": null,
       "links": [
         {
@@ -525,7 +525,7 @@
         {
           "store": "amazon",
           "url": "https://www.amazon.com.br/dp/B0FCSGCL62?tag=brunomotamont-20&linkCode=osi&th=1&psc=1",
-          "price": 297,
+          "price": 359.74,
           "source": {
             "asin": "B0FCSGCL62"
           },
