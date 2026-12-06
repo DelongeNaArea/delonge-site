@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T00:08:41.380Z",
+  "updatedAt": "2026-12-06T07:39:00.438Z",
   "social": {
     "tiktok": "https://www.tiktok.com/@delongeshop",
     "instagram": "https://www.instagram.com/delonge.shop",
@@ -269,7 +269,7 @@
         {
           "store": "amazon",
           "url": "https://www.amazon.com.br/dp/B0FPGF9J2J?tag=brunomotamont-20&linkCode=osi&th=1&psc=1",
-          "price": 4599,
+          "price": 4499,
           "source": {
             "asin": "B0FPGF9J2J"
           },
@@ -366,18 +366,18 @@
       "image": "https://i.pinimg.com/736x/63/60/5d/63605d374b3cd42099bcf3ffe14284f2.jpg",
       "store": "amazon",
       "url": "https://www.amazon.com.br/ZWMBYN-Presentes-Namorados-artificial-anivers%C3%A1rio/dp/B0BR5GJQ6Y?mcid=66275aee1dbd3764b85f585910c37f5e&hvadid=710048990078&hvpos=&hvnetw=g&hvrand=9541597099077954343&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1001773&hvtargid=pla-2228903971604&psc=1&hvocijid=9541597099077954343-B0BR5GJQ6Y-&hvexpln=0&linkCode=sl2&tag=brunomotamont-20&linkId=83a59d65c350768a46513ec1ba61d679&ref_=as_li_ss_tl&ascsubtag=srctok-47c6d2117ffaef4b&btn_type=ss&btn_ref=srctok-47c6d2117ffaef4b",
-      "price": 22.9,
-      "oldPrice": null,
+      "price": 19.99,
+      "oldPrice": 23.9,
       "links": [
         {
           "store": "amazon",
           "url": "https://www.amazon.com.br/ZWMBYN-Presentes-Namorados-artificial-anivers%C3%A1rio/dp/B0BR5GJQ6Y?mcid=66275aee1dbd3764b85f585910c37f5e&hvadid=710048990078&hvpos=&hvnetw=g&hvrand=9541597099077954343&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1001773&hvtargid=pla-2228903971604&psc=1&hvocijid=9541597099077954343-B0BR5GJQ6Y-&hvexpln=0&linkCode=sl2&tag=brunomotamont-20&linkId=83a59d65c350768a46513ec1ba61d679&ref_=as_li_ss_tl&ascsubtag=srctok-47c6d2117ffaef4b&btn_type=ss&btn_ref=srctok-47c6d2117ffaef4b",
-          "price": 22.9,
+          "price": 19.99,
           "source": {
             "asin": "B0BR5GJQ6Y"
           },
           "available": true,
-          "oldPrice": null
+          "oldPrice": 23.9
         },
         {
           "store": "shopee",
@@ -460,11 +460,11 @@
         {
           "store": "amazon",
           "url": "https://www.amazon.com.br/Recarreg%C3%A1vel-Temperatura-2500K-9000K-Bateria-Ilumina%C3%A7%C3%A3o/dp/B0DX2BQLMV?mcid=beb9fb78c7993354a83ace73ef6bc7b4&hvadid=709964503121&hvpos=&hvnetw=g&hvrand=4122221297959590147&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1001773&hvtargid=pla-2403671372818&psc=1&hvocijid=4122221297959590147-B0DX2BQLMV-&hvexpln=0&linkCode=sl2&tag=brunomotamont-20&linkId=93196f556437a41fb7d4ee3af00b3a04&ref_=as_li_ss_tl&ascsubtag=srctok-14cb5b560ed2b8e6&btn_type=ss&btn_ref=srctok-14cb5b560ed2b8e6",
-          "price": 179.9,
+          "price": null,
           "source": {
             "asin": "B0DX2BQLMV"
           },
-          "available": true,
+          "available": false,
           "oldPrice": null
         },
         {
@@ -504,7 +504,7 @@
       "image": "https://i.pinimg.com/736x/03/fe/10/03fe1053a2dbe387ddde40749e862e3e.jpg",
       "store": "amazon",
       "url": "https://www.amazon.com.br/dp/B0FCSGCL62?tag=brunomotamont-20&linkCode=osi&th=1&psc=1",
-      "price": 359.74,
+      "price": 297,
       "oldPrice": null,
       "links": [
         {
@@ -525,7 +525,7 @@
         {
           "store": "amazon",
           "url": "https://www.amazon.com.br/dp/B0FCSGCL62?tag=brunomotamont-20&linkCode=osi&th=1&psc=1",
-          "price": 359.74,
+          "price": 297,
           "source": {
             "asin": "B0FCSGCL62"
           },
