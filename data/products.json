@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:08:46.915Z",
+  "updatedAt": "2026-12-18T05:28:13.395Z",
   "social": {
     "tiktok": "https://www.tiktok.com/@delongeshop",
     "instagram": "https://www.instagram.com/delonge.shop",
@@ -18,10 +18,10 @@
       "image": "https://http2.mlstatic.com/D_NQ_NP_985597-MLA121380176723_112026-O.webp",
       "photo": "https://http2.mlstatic.com/D_NQ_NP_985597-MLA121380176723_112026-O.webp",
       "photoManual": true,
-      "store": "shopee",
-      "url": "https://s.shopee.com.br/7VIQlswYtF",
-      "price": 409.96,
-      "oldPrice": 488.05,
+      "store": "mercadolivre",
+      "url": "https://meli.la/1YCS7yK",
+      "price": 417.9,
+      "oldPrice": null,
       "category": "Games & Consoles",
       "video": "24",
       "videoMatch": [
@@ -46,13 +46,13 @@
         {
           "store": "shopee",
           "url": "https://s.shopee.com.br/7VIQlswYtF",
-          "price": 409.96,
+          "price": 489.97,
           "source": {
             "shopId": "1609735381",
             "itemId": "58222558896"
           },
           "available": true,
-          "oldPrice": 488.05
+          "oldPrice": null
         }
       ]
     },
@@ -689,7 +689,7 @@
       ],
       "featured": false,
       "testVideo": "https://www.tiktok.com/@delongeshop/video/7647184429705661703?is_from_webapp=1&sender_device=pc",
-      "photo": "https://cf.shopee.com.br/file/br-11134207-820ln-mvle5dwhrrb72a"
+      "photo": "https://cf.shopee.com.br/file/br-11134207-820lk-mwut9mxpbz7kd4"
     },
     {
       "id": "garrafa-termica-grande-capacidade-1700ml-branco",
