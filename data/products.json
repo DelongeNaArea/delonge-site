@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:39:27.695Z",
+  "updatedAt": "2026-12-21T05:44:35.809Z",
   "social": {
     "tiktok": "https://www.tiktok.com/@delongeshop",
     "instagram": "https://www.instagram.com/delonge.shop",
@@ -31,7 +31,7 @@
         {
           "store": "amazon",
           "url": "https://www.amazon.com.br/dp/B0HM5JW3ZC?tag=brunomotamont-20",
-          "price": 436.9,
+          "price": 429.9,
           "source": {
             "asin": "B0HM5JW3ZC"
           },
@@ -233,7 +233,7 @@
         {
           "store": "amazon",
           "url": "https://www.amazon.com.br/dp/B0HJFXG4X7?tag=brunomotamont-20&linkCode=osi&th=1&psc=1",
-          "price": 4699,
+          "price": 5199.9,
           "source": {
             "asin": "B0HJFXG4X7"
           },
@@ -452,10 +452,10 @@
       "id": "mini-luz-led-rgb-recarregavel-ulanzi-vl49",
       "title": "Mini Luz LED RGB Recarregável Ulanzi VL49",
       "image": "https://i.pinimg.com/736x/fa/87/06/fa8706b05ecb596c3180e4c8dfafdfbd.jpg",
-      "store": "amazon",
-      "url": "https://www.amazon.com.br/dp/B0B17SR2L8?tag=brunomotamont-20&linkCode=osi&th=1&psc=1",
-      "price": 110,
-      "oldPrice": 159,
+      "store": "mercadolivre",
+      "url": "https://www.mercadolivre.com.br/lampada-recarregavel-ulanzi-vl49-rgb-para-camera-ou-smartphone-com-estrutura-branca/p/MLB36127837?matt_event_ts=1786456618267&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=784df4b2-a5eb-4db3-a11e-d0f578d713b3#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=0db806d7-60f8-45c4-be79-b49406573081&tracking_id=d8369021-056e-4bd1-b043-cc392fd023b0&wid=MLB4757592105&sid=recos&c_id=/home/card-featured/element&c_uid=84d3b803-3ee1-4278-8f8a-cb3178f83bbe",
+      "price": 129,
+      "oldPrice": null,
       "links": [
         {
           "store": "amazon",
@@ -480,12 +480,12 @@
         {
           "store": "amazon",
           "url": "https://www.amazon.com.br/dp/B0B17SR2L8?tag=brunomotamont-20&linkCode=osi&th=1&psc=1",
-          "price": 110,
+          "price": null,
           "source": {
             "asin": "B0B17SR2L8"
           },
-          "available": true,
-          "oldPrice": 159
+          "available": false,
+          "oldPrice": null
         }
       ],
       "category": "Foto, Vídeo & Conteúdo",
@@ -496,7 +496,7 @@
       ],
       "featured": false,
       "testVideo": "https://www.tiktok.com/@delongeshop/video/7635181274679758101?is_from_webapp=1&sender_device=pc",
-      "photo": "https://m.media-amazon.com/images/I/417GL7jnd3L._SL500_.jpg"
+      "photo": "https://m.media-amazon.com/images/I/41li5uy2-mL._SL500_.jpg"
     },
     {
       "id": "smartband-xiaomi-mi-band-10-amoled-1-72-preto",
@@ -672,12 +672,12 @@
         {
           "store": "shopee",
           "url": "https://shopee.com.br/opaanlp/1705718040/58204620458?__mobile__=1&exp_group=rollout&gad_campaignid=23671189825&gad_source=1&gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QABpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMHJtu46N4YL1ETOwWAbpdPCpoOnQDXHQJ5OvtcN0M_eDbRA41r_846ydnLzTRf_samdRHEh2GSlumtjiKqmNpcGhlcnRleHTEmQAAAAw9ifhMFwgHxjlXHkICEafUh-b3lFlX05oWAz31zfNBKjXiEc6Gz1RuNO44nGOfQxDxCLOaQBO5iKPFSSITje8ceGponjinYaOTeGYspcVHpdGEhaCmmTitsznPq8XjFYK59HVbff4c6gRG4EfV0GdIZmatThx_QY4RGRxzv8UfOVd493f-MSJb_hIcuJl9V7Q9BQlgqQ&gbraid=0AAAAACoEtRngTshugjAoohBi1Hf-jKp_y&gclid=Cj0KCQjwkOvTBhDgARIsAKUNyRt3JBEJbGP0zRz7XrwgYwbioNdrPmJLDCgSlZYzmU_-C9QkG6mx4ikaAiRVEALw_wcB&mmp_pid=an_18304480059&model=129839955037&uls_trackid=56c1sp9m00ht&utm_campaign=id_AYi7A64d8MT&utm_content=----&utm_medium=affiliates&utm_source=an_18304480059&utm_term=fcxy9sdkjks2",
-          "price": 76,
+          "price": 95.99,
           "source": {
             "shopId": "1705718040",
             "itemId": "58204620458"
           },
-          "oldPrice": 194.87,
+          "oldPrice": 195.9,
           "available": true
         }
       ],
@@ -695,10 +695,10 @@
       "id": "garrafa-termica-grande-capacidade-1700ml-branco",
       "title": "Garrafa Térmica Grande Capacidade 1700mL Branco",
       "image": "https://i.pinimg.com/736x/b9/5b/b4/b95bb43fd2d073de4331c1a23e38cb71.jpg",
-      "store": "shopee",
-      "url": "https://shopee.com.br/MODUS-Garrafa-T%C3%A9rmica-Isolada-a-V%C3%A1cuo-De-Inox-1700ml-Grande-Capacidade-i.534109767.23792061097?gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QABpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMHJtu46N4YL1ETOwWAbpdPCpoOnQDXHQJ5OvtcN0M_eDbRA41r_846ydnLzTRf_samdRHEh2GSlumtjiKqmNpcGhlcnRleHTE0QAAAAwhzmSYH2qfCs5RYRFiAqa1G5uTHoxPxai_a-Aty4NeqMOAzSRueh43kNi-B2xianFh6P1Nov8JUhPs8ulYrZOnf0WbEkncRG3jmffCJMSUD8bzJFrN4e5PmNYkJr479WWASp1Tf196cm4DRMMfllysZzh4mI86cS892Yjr1l6qgQmr8fzB2nd2XsR3_MGJ4758tbMMmRbmqSG5kWSqy0kCcfc2JDXbNflCd2xnNcYA3uJ3vYgRDu7KnvVG3-zF6BeJcTMwTxY2mqU3TG4p&mmp_pid=an_18304480059&uls_trackid=56c1tf1501ht&utm_campaign=id_A2YCjEXWXrl&utm_content=----&utm_medium=affiliates&utm_source=an_18304480059&utm_term=fcxysjrdxxpw",
-      "price": 79.99,
-      "oldPrice": 285.68,
+      "store": "mercadolivre",
+      "url": "https://www.mercadolivre.com.br/modus-garrafa-termica-gigante-1700ml-isolamento-a-vacuo-azul-aco/p/MLB67778747?matt_event_ts=1786458016470&matt_d2id=89ce2b21-8ecd-4f1b-aa31-5b9714320af7&matt_tracing_id=cac4817f-7c7a-4856-a30e-130b693a9e8d#polycard_client=recommendations_home_affiliate-profile&reco_backend=item_decorator&reco_client=home_affiliate-profile&matt_tool_id=89226321&reco_item_pos=0&source=affiliate-profile&reco_backend_type=function&reco_id=4a50ddb6-41cd-431b-83ee-c1f68a9b042d&tracking_id=ddfd7626-1a75-4746-80a5-7e0c8422ead4&wid=MLB7122459426&sid=recos&c_id=/home/card-featured/element&c_uid=2667b63d-ae0b-47a9-b53a-18759c195e75",
+      "price": 99.27,
+      "oldPrice": null,
       "links": [
         {
           "store": "amazon",
@@ -718,12 +718,12 @@
         {
           "store": "shopee",
           "url": "https://shopee.com.br/MODUS-Garrafa-T%C3%A9rmica-Isolada-a-V%C3%A1cuo-De-Inox-1700ml-Grande-Capacidade-i.534109767.23792061097?gads_t_sig=gqRjZGVrxHCFomtpsTE0MjUxOnRzc19zZGtfa2V5omt20QABpGFsZ2_SAAAAZKNkZWvAomN0xEAAAAAMHJtu46N4YL1ETOwWAbpdPCpoOnQDXHQJ5OvtcN0M_eDbRA41r_846ydnLzTRf_samdRHEh2GSlumtjiKqmNpcGhlcnRleHTE0QAAAAwhzmSYH2qfCs5RYRFiAqa1G5uTHoxPxai_a-Aty4NeqMOAzSRueh43kNi-B2xianFh6P1Nov8JUhPs8ulYrZOnf0WbEkncRG3jmffCJMSUD8bzJFrN4e5PmNYkJr479WWASp1Tf196cm4DRMMfllysZzh4mI86cS892Yjr1l6qgQmr8fzB2nd2XsR3_MGJ4758tbMMmRbmqSG5kWSqy0kCcfc2JDXbNflCd2xnNcYA3uJ3vYgRDu7KnvVG3-zF6BeJcTMwTxY2mqU3TG4p&mmp_pid=an_18304480059&uls_trackid=56c1tf1501ht&utm_campaign=id_A2YCjEXWXrl&utm_content=----&utm_medium=affiliates&utm_source=an_18304480059&utm_term=fcxysjrdxxpw",
-          "price": 79.99,
+          "price": 99.99,
           "source": {
             "shopId": "534109767",
             "itemId": "23792061097"
           },
-          "oldPrice": 285.68,
+          "oldPrice": 285.69,
           "available": true
         }
       ],
@@ -736,7 +736,7 @@
       ],
       "featured": true,
       "testVideo": "https://www.tiktok.com/@delongeshop/video/7648075337196129554",
-      "photo": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkapa90psf0geb"
+      "photo": "https://m.media-amazon.com/images/I/41EcZv+uQjL._SL500_.jpg"
     },
     {
       "id": "kit-2-calca-poliamida-jogger-com-elastano-active-verao-dry-fitb",
