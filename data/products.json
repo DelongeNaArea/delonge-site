@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:53:41.800Z",
+  "updatedAt": "2026-12-23T23:00:08.131Z",
   "social": {
     "tiktok": "https://www.tiktok.com/@delongeshop",
     "instagram": "https://www.instagram.com/delonge.shop",
@@ -202,7 +202,7 @@
             "shopId": "1622703158",
             "itemId": "58255010690"
           },
-          "oldPrice": 7165,
+          "oldPrice": 6054.93,
           "available": true
         },
         {
@@ -269,12 +269,12 @@
         {
           "store": "amazon",
           "url": "https://www.amazon.com.br/dp/B0FPGF9J2J?tag=brunomotamont-20&linkCode=osi&th=1&psc=1",
-          "price": 4299.9,
+          "price": 4599,
           "source": {
             "asin": "B0FPGF9J2J"
           },
           "available": true,
-          "oldPrice": 4599.9
+          "oldPrice": null
         }
       ],
       "category": "Games & Consoles",
