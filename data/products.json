@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:58:23.827Z",
+  "updatedAt": "2026-12-26T00:25:58.072Z",
   "social": {
     "tiktok": "https://www.tiktok.com/@delongeshop",
     "instagram": "https://www.instagram.com/delonge.shop",
@@ -1002,7 +1002,7 @@
       "image": "",
       "store": "shopee",
       "url": "https://s.shopee.com.br/2BHVeK6d93",
-      "price": null,
+      "price": 480,
       "oldPrice": null,
       "category": "Computadores & Periféricos",
       "lists": [
@@ -1015,13 +1015,16 @@
         {
           "store": "shopee",
           "url": "https://s.shopee.com.br/2BHVeK6d93",
-          "price": null,
+          "price": 480,
           "source": {
             "shopId": "1760532111",
             "itemId": "58265967746"
-          }
+          },
+          "oldPrice": null,
+          "available": true
         }
-      ]
+      ],
+      "photo": "https://cf.shopee.com.br/file/br-11134207-820lq-mrrm915yqtxhb3"
     },
     {
       "id": "kit-teclado-mouse-ultramax-ult-908w",
@@ -1029,8 +1032,8 @@
       "image": "",
       "store": "shopee",
       "url": "https://s.shopee.com.br/115YG9FnY5",
-      "price": null,
-      "oldPrice": null,
+      "price": 158.88,
+      "oldPrice": 201.11,
       "category": "Computadores & Periféricos",
       "lists": [
         "indicacoes"
@@ -1042,13 +1045,16 @@
         {
           "store": "shopee",
           "url": "https://s.shopee.com.br/115YG9FnY5",
-          "price": null,
+          "price": 158.88,
           "source": {
             "shopId": "1351679961",
             "itemId": "58256597327"
-          }
+          },
+          "oldPrice": 201.11,
+          "available": true
         }
-      ]
+      ],
+      "photo": "https://cf.shopee.com.br/file/br-11134207-820mg-mlmeyz5uh7us24"
     }
   ]
 }
