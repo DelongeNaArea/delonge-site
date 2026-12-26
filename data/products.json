@@ -1205,6 +1205,29 @@
         }
       ],
       "photo": "https://cf.shopee.com.br/file/cn-11134207-820l4-mr9x79fxhb7p6f"
+    },
+    {
+      "id": "ventilador-teto-retratil-led",
+      "title": "Ventilador de Teto Branco Retrátil LED 3 Cores com Controle Remoto",
+      "image": "",
+      "store": "shopee",
+      "url": "https://s.shopee.com.br/AKdDTpt07x",
+      "price": null,
+      "oldPrice": null,
+      "category": "Casa & Cozinha",
+      "video": "25",
+      "lists": [],
+      "links": [
+        {
+          "store": "shopee",
+          "url": "https://s.shopee.com.br/AKdDTpt07x",
+          "price": null,
+          "source": {
+            "shopId": "1517426975",
+            "itemId": "52754978900"
+          }
+        }
+      ]
     }
   ]
 }
