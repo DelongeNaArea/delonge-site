@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T00:35:08.005Z",
+  "updatedAt": "2026-12-26T02:05:36.644Z",
   "social": {
     "tiktok": "https://www.tiktok.com/@delongeshop",
     "instagram": "https://www.instagram.com/delonge.shop",
@@ -1212,8 +1212,8 @@
       "image": "",
       "store": "shopee",
       "url": "https://s.shopee.com.br/AKdDTpt07x",
-      "price": null,
-      "oldPrice": null,
+      "price": 369.99,
+      "oldPrice": 552.22,
       "category": "Casa & Cozinha",
       "video": "25",
       "lists": [],
@@ -1221,13 +1221,16 @@
         {
           "store": "shopee",
           "url": "https://s.shopee.com.br/AKdDTpt07x",
-          "price": null,
+          "price": 369.99,
           "source": {
             "shopId": "1517426975",
             "itemId": "52754978900"
-          }
+          },
+          "oldPrice": 552.22,
+          "available": true
         }
-      ]
+      ],
+      "photo": "https://cf.shopee.com.br/file/br-11134207-820lj-mwsmjsb9gl4wcd"
     }
   ]
 }
