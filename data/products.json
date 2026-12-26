@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T00:30:29.270Z",
+  "updatedAt": "2026-12-26T00:35:08.005Z",
   "social": {
     "tiktok": "https://www.tiktok.com/@delongeshop",
     "instagram": "https://www.instagram.com/delonge.shop",
@@ -1092,7 +1092,7 @@
       "image": "",
       "store": "shopee",
       "url": "https://s.shopee.com.br/3qPje8lYvD",
-      "price": null,
+      "price": 99.99,
       "oldPrice": null,
       "category": "Foto, Vídeo & Conteúdo",
       "lists": [
@@ -1105,13 +1105,16 @@
         {
           "store": "shopee",
           "url": "https://s.shopee.com.br/3qPje8lYvD",
-          "price": null,
+          "price": 99.99,
           "source": {
             "shopId": "1380618601",
             "itemId": "18199649664"
-          }
+          },
+          "oldPrice": null,
+          "available": true
         }
-      ]
+      ],
+      "photo": "https://cf.shopee.com.br/file/br-11134207-7r98o-m54ewgu2kfqqd4"
     },
     {
       "id": "iluminacao-setup-delonge-2",
@@ -1119,8 +1122,8 @@
       "image": "",
       "store": "shopee",
       "url": "https://s.shopee.com.br/3g6JRvEdC5",
-      "price": null,
-      "oldPrice": null,
+      "price": 105.2,
+      "oldPrice": 198.49,
       "category": "Foto, Vídeo & Conteúdo",
       "lists": [
         "indicacoes"
@@ -1132,13 +1135,16 @@
         {
           "store": "shopee",
           "url": "https://s.shopee.com.br/3g6JRvEdC5",
-          "price": null,
+          "price": 105.2,
           "source": {
             "shopId": "991308101",
             "itemId": "22593097095"
-          }
+          },
+          "oldPrice": 198.49,
+          "available": true
         }
-      ]
+      ],
+      "photo": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwk64o015h33f1"
     },
     {
       "id": "bastao-de-luz-rgb-ulanzi-vl119",
@@ -1146,7 +1152,7 @@
       "image": "",
       "store": "shopee",
       "url": "https://s.shopee.com.br/907pnpvtre",
-      "price": null,
+      "price": 169,
       "oldPrice": null,
       "category": "Foto, Vídeo & Conteúdo",
       "lists": [
@@ -1159,13 +1165,16 @@
         {
           "store": "shopee",
           "url": "https://s.shopee.com.br/907pnpvtre",
-          "price": null,
+          "price": 169,
           "source": {
             "shopId": "1825879902",
             "itemId": "58263008369"
-          }
+          },
+          "oldPrice": null,
+          "available": true
         }
-      ]
+      ],
+      "photo": "https://cf.shopee.com.br/file/sg-11134201-824h3-mpsv5ukyou1a01"
     },
     {
       "id": "luz-led-rgb-recarregavel-2700k-6500k",
@@ -1173,7 +1182,7 @@
       "image": "",
       "store": "shopee",
       "url": "https://s.shopee.com.br/7fcSDSCu3x",
-      "price": null,
+      "price": 33.99,
       "oldPrice": null,
       "category": "Foto, Vídeo & Conteúdo",
       "lists": [
@@ -1186,13 +1195,16 @@
         {
           "store": "shopee",
           "url": "https://s.shopee.com.br/7fcSDSCu3x",
-          "price": null,
+          "price": 33.99,
           "source": {
             "shopId": "1835535918",
             "itemId": "52815125629"
-          }
+          },
+          "oldPrice": null,
+          "available": true
         }
-      ]
+      ],
+      "photo": "https://cf.shopee.com.br/file/cn-11134207-820l4-mr9x79fxhb7p6f"
     }
   ]
 }
