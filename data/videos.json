@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-02T13:54:35.779Z",
+  "updatedAt": "2026-12-26T08:53:38.812Z",
   "videos": [
+    {
+      "id": "yt-kEIaYtiDTJc",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/shorts/kEIaYtiDTJc",
+      "thumb": "https://i.ytimg.com/vi/kEIaYtiDTJc/hqdefault.jpg",
+      "caption": "Ventilador de Teto Retrátil com LED 3 Cores e Controle Remoto #shorts",
+      "date": "2026-12-26T02:23:25.000Z",
+      "codes": [
+        "25"
+      ]
+    },
     {
       "id": "tt-7723431306649980168",
       "platform": "tiktok",
@@ -149,15 +160,6 @@
       "thumb": "https://i.ytimg.com/vi/xPZxAzlLPbo/hqdefault.jpg",
       "caption": "Mi Band 10: da caixa ao pulso, veja a demonstração",
       "date": "2026-09-24T22:00:17.000Z",
-      "codes": []
-    },
-    {
-      "id": "yt-AkvhWSg02Q4",
-      "platform": "youtube",
-      "url": "https://www.youtube.com/shorts/AkvhWSg02Q4",
-      "thumb": "https://i.ytimg.com/vi/AkvhWSg02Q4/hqdefault.jpg",
-      "caption": "Bike Elétrica EB5 MAX ⚡🚴 Vale a pena para fugir do trânsito?",
-      "date": "2026-09-24T22:00:03.000Z",
       "codes": []
     },
     {
