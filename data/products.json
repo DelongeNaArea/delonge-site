@@ -13,6 +13,33 @@
   },
   "products": [
     {
+      "id": "camiseta-oversized-link-japones",
+      "title": "Camiseta Oversized Link Japonês Unissex 100% Algodão",
+      "image": "",
+      "store": "shopee",
+      "url": "https://s.shopee.com.br/9KkgBkPbUE",
+      "price": null,
+      "oldPrice": null,
+      "category": "Roupas",
+      "lists": [
+        "indicacoes"
+      ],
+      "indicacao": {
+        "date": "2026-12-25"
+      },
+      "links": [
+        {
+          "store": "shopee",
+          "url": "https://s.shopee.com.br/9KkgBkPbUE",
+          "price": null,
+          "source": {
+            "shopId": "1687742875",
+            "itemId": "58210656102"
+          }
+        }
+      ]
+    },
+    {
       "id": "zelda-ocarina-of-time-switch-2",
       "title": "The Legend of Zelda: Ocarina of Time – Nintendo Switch 2 (Mídia Física)",
       "image": "https://http2.mlstatic.com/D_NQ_NP_985597-MLA121380176723_112026-O.webp",
