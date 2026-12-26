@@ -27,6 +27,12 @@
       "videoMatch": [
         "zelda ocarina"
       ],
+      "lists": [
+        "indicacoes"
+      ],
+      "indicacao": {
+        "date": "2026-12-25"
+      },
       "links": [
         {
           "store": "amazon",
