@@ -125,6 +125,19 @@ Cada aba tem um link próprio para usar nos stories ou na descrição:
 "note": "Uso todo dia, bateria dura muito"   // (opcional) sua opinião no card
 ```
 
+**Indicações do Delonge na Área** (`#indicacoes`): os produtos indicados nos vídeos do canal. O mais recente aparece primeiro.
+
+```json
+"lists": ["indicacoes"],
+"indicacao": {
+  "date": "2026-12-25",                      // dia da indicação (define a ordem)
+  "note": "por que eu indico",               // opcional
+  "para": "pra quem serve",                  // opcional
+  "naoServe": "pra quem não serve",          // opcional
+  "video": "https://youtu.be/..."            // opcional: vídeo do canal (botão ▶)
+}
+```
+
 Na aba Testes o produto ganha um botão ▶ que abre o vídeo do teste. O vídeo é achado sozinho pelo número
 (veja abaixo), ou você pode fixar um com `"testVideo": "https://www.tiktok.com/@.../video/..."`.
 

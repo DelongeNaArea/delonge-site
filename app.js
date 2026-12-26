@@ -11,7 +11,7 @@ const PLATFORMS = {
   instagram: { label: "Instagram", icon: "◎" },
   youtube: { label: "YouTube", icon: "▶" },
 };
-const TABS = ["todos", "recomendacoes", "testes", "videos"];
+const TABS = ["todos", "indicacoes", "recomendacoes", "testes", "videos"];
 
 const state = {
   products: [], videos: [],
@@ -76,9 +76,13 @@ function setTab(tab, { keepSearch = false } = {}) {
   state.store = state.category = state.platform = "all";
   if (!keepSearch) { state.search = ""; $("search").value = ""; }
   document.querySelectorAll(".tab").forEach((t) => t.setAttribute("aria-selected", String(t.dataset.tab === tab)));
+  // No celular as abas rolam de lado: deixa a aba atual visível.
+  const tabs = $("tabs"), cur = tabs.querySelector(`[data-tab="${tab}"]`);
+  tabs.scrollLeft = cur.offsetLeft - tabs.offsetLeft - (tabs.clientWidth - cur.offsetWidth) / 2;
   $("search").placeholder = tab === "videos" ? "Buscar vídeo…" : "Buscar produto ou nº do vídeo…";
   const intro = {
     todos: "",
+    indicacoes: "Publicidade: o que eu indico nos vídeos do canal Delonge na Área. Os links são de afiliado: se você comprar por eles, eu ganho uma comissão.",
     recomendacoes: "Os produtos que eu uso no dia a dia e indico de olhos fechados.",
     testes: "Produtos que eu testei em vídeo. Toque em ▶ para ver o teste.",
     videos: "Toque em um vídeo para assistir. Os que têm 🛍️ levam direto para o produto.",
@@ -93,6 +97,9 @@ function productsForTab() {
   // Sem preço = fora do site; volta sozinho quando o robô encontrar preço.
   const active = state.products.filter((p) => p.active !== false && typeof p.price === "number" && p.price > 0);
   if (state.tab === "recomendacoes") return active.filter((p) => inList(p, "recomendacoes"));
+  // Mais recente primeiro, pela data da indicação.
+  if (state.tab === "indicacoes") return active.filter((p) => inList(p, "indicacoes"))
+    .sort((a, b) => (b.indicacao?.date || "").localeCompare(a.indicacao?.date || ""));
   if (state.tab === "testes") return active.filter((p) => inList(p, "testes"));
   return active;
 }
@@ -106,7 +113,8 @@ function videoFor(p) {
     (v.codes || []).some((c) => codes.includes(c)) || keys.some((k) => normalize(v.caption).includes(k))) || null;
 }
 
-function productCard(p) {
+function productCard(p, destaque = false) {
+  const ind = state.tab === "indicacoes" ? p.indicacao || {} : null;
   // Lojas com preço, da mais barata para a mais cara (uma por loja).
   const offers = offersOf(p);
   const best = offers[0] || { store: p.store, url: p.url, price: p.price, oldPrice: p.oldPrice };
@@ -130,10 +138,15 @@ function productCard(p) {
   if (p.score) thumb.appendChild(el("span", "score", `★ ${String(p.score).replace(".", ",")}`));
 
   const info = el("div", "info");
-  if (inList(p, "testes")) info.appendChild(el("span", "pill testado", "✔ Testado em vídeo"));
+  if (destaque) info.appendChild(el("span", "pill recomendado", "★ Indicação mais recente"));
+  else if (inList(p, "testes")) info.appendChild(el("span", "pill testado", "✔ Testado em vídeo"));
   else if (inList(p, "recomendacoes")) info.appendChild(el("span", "pill recomendado", "★ Recomendo"));
   info.appendChild(el("h2", "title", p.title));
-  if (p.note) info.appendChild(el("p", "note", `“${p.note}”`));
+  if (ind) {
+    if (ind.note) info.appendChild(el("p", "note full", `“${ind.note}”`));
+    if (ind.para) info.appendChild(el("p", "note full", `Pra quem serve: ${ind.para}`));
+    if (ind.naoServe) info.appendChild(el("p", "note full", `Não serve pra: ${ind.naoServe}`));
+  } else if (p.note) info.appendChild(el("p", "note", `“${p.note}”`));
 
   const prices = el("div", "prices");
   if (typeof best.price === "number" && best.price > 0) {
@@ -150,7 +163,7 @@ function productCard(p) {
   const cta = el("a", "cta", `Comprar ${STORES[best.store]?.prep || "na"} ${bestLabel}`);
   cta.href = best.url; cta.target = "_blank"; cta.rel = "noopener sponsored";
   actions.appendChild(cta);
-  const v = videoFor(p);
+  const v = ind?.video ? { url: ind.video } : videoFor(p);
   if (v) {
     const w = el("a", "watch", "▶");
     w.href = v.url; w.target = "_blank"; w.rel = "noopener";
@@ -378,8 +391,9 @@ function render() {
       (state.store === "all" || p.store === state.store) &&
       (state.category === "all" || p.category === state.category) &&
       matchProduct(p, q))
-    .sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
-  list.forEach((p) => grid.appendChild(productCard(p)));
+    .sort((a, b) => (state.tab === "indicacoes" ? 0 : (b.featured ? 1 : 0) - (a.featured ? 1 : 0)));
+  const recente = state.tab === "indicacoes" ? productsForTab()[0] : null;
+  list.forEach((p) => grid.appendChild(productCard(p, p === recente)));
   $("status").textContent = list.length ? "" : "Nenhum produto encontrado 😕";
 }
 
