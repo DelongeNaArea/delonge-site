@@ -970,6 +970,85 @@
       ],
       "featured": false,
       "testVideo": "https://www.tiktok.com/@delongeshop/video/7678324229384752405"
+    },
+    {
+      "id": "microfone-dinamico-fifine-k688",
+      "title": "Microfone Dinâmico Fifine K688 USB e XLR",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_807475-MLA110516508939_042026-O.webp",
+      "photo": "https://http2.mlstatic.com/D_NQ_NP_807475-MLA110516508939_042026-O.webp",
+      "photoManual": true,
+      "store": "mercadolivre",
+      "url": "https://meli.la/1RWYeTr",
+      "price": 415.1,
+      "oldPrice": null,
+      "category": "Áudio",
+      "lists": [
+        "indicacoes"
+      ],
+      "indicacao": {
+        "date": "2026-12-25"
+      },
+      "links": [
+        {
+          "store": "mercadolivre",
+          "url": "https://meli.la/1RWYeTr",
+          "price": 415.1
+        }
+      ]
+    },
+    {
+      "id": "webcam-setup-delonge",
+      "title": "Webcam",
+      "image": "",
+      "store": "shopee",
+      "url": "https://s.shopee.com.br/2BHVeK6d93",
+      "price": null,
+      "oldPrice": null,
+      "category": "Computadores & Periféricos",
+      "lists": [
+        "indicacoes"
+      ],
+      "indicacao": {
+        "date": "2026-12-25"
+      },
+      "links": [
+        {
+          "store": "shopee",
+          "url": "https://s.shopee.com.br/2BHVeK6d93",
+          "price": null,
+          "source": {
+            "shopId": "1760532111",
+            "itemId": "58265967746"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kit-teclado-mouse-ultramax-ult-908w",
+      "title": "Kit Teclado e Mouse Sem Fio Gamer UltraMax ULT-908W",
+      "image": "",
+      "store": "shopee",
+      "url": "https://s.shopee.com.br/115YG9FnY5",
+      "price": null,
+      "oldPrice": null,
+      "category": "Computadores & Periféricos",
+      "lists": [
+        "indicacoes"
+      ],
+      "indicacao": {
+        "date": "2026-12-25"
+      },
+      "links": [
+        {
+          "store": "shopee",
+          "url": "https://s.shopee.com.br/115YG9FnY5",
+          "price": null,
+          "source": {
+            "shopId": "1351679961",
+            "itemId": "58256597327"
+          }
+        }
+      ]
     }
   ]
 }
