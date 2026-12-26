@@ -1085,6 +1085,114 @@
         }
       ],
       "photo": "https://cf.shopee.com.br/file/br-11134207-820mg-mlmeyz5uh7us24"
+    },
+    {
+      "id": "iluminador-rgb-portatil-luz-de-preenchimento",
+      "title": "Iluminador RGB Portátil Luz de Preenchimento",
+      "image": "",
+      "store": "shopee",
+      "url": "https://s.shopee.com.br/3qPje8lYvD",
+      "price": null,
+      "oldPrice": null,
+      "category": "Foto, Vídeo & Conteúdo",
+      "lists": [
+        "indicacoes"
+      ],
+      "indicacao": {
+        "date": "2026-12-25"
+      },
+      "links": [
+        {
+          "store": "shopee",
+          "url": "https://s.shopee.com.br/3qPje8lYvD",
+          "price": null,
+          "source": {
+            "shopId": "1380618601",
+            "itemId": "18199649664"
+          }
+        }
+      ]
+    },
+    {
+      "id": "iluminacao-setup-delonge-2",
+      "title": "Iluminação para Vídeo",
+      "image": "",
+      "store": "shopee",
+      "url": "https://s.shopee.com.br/3g6JRvEdC5",
+      "price": null,
+      "oldPrice": null,
+      "category": "Foto, Vídeo & Conteúdo",
+      "lists": [
+        "indicacoes"
+      ],
+      "indicacao": {
+        "date": "2026-12-25"
+      },
+      "links": [
+        {
+          "store": "shopee",
+          "url": "https://s.shopee.com.br/3g6JRvEdC5",
+          "price": null,
+          "source": {
+            "shopId": "991308101",
+            "itemId": "22593097095"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bastao-de-luz-rgb-ulanzi-vl119",
+      "title": "Bastão de Luz RGB Ulanzi VL119",
+      "image": "",
+      "store": "shopee",
+      "url": "https://s.shopee.com.br/907pnpvtre",
+      "price": null,
+      "oldPrice": null,
+      "category": "Foto, Vídeo & Conteúdo",
+      "lists": [
+        "indicacoes"
+      ],
+      "indicacao": {
+        "date": "2026-12-25"
+      },
+      "links": [
+        {
+          "store": "shopee",
+          "url": "https://s.shopee.com.br/907pnpvtre",
+          "price": null,
+          "source": {
+            "shopId": "1825879902",
+            "itemId": "58263008369"
+          }
+        }
+      ]
+    },
+    {
+      "id": "luz-led-rgb-recarregavel-2700k-6500k",
+      "title": "Luz LED RGB Recarregável 2700K a 6500K para Foto e Vídeo",
+      "image": "",
+      "store": "shopee",
+      "url": "https://s.shopee.com.br/7fcSDSCu3x",
+      "price": null,
+      "oldPrice": null,
+      "category": "Foto, Vídeo & Conteúdo",
+      "lists": [
+        "indicacoes"
+      ],
+      "indicacao": {
+        "date": "2026-12-25"
+      },
+      "links": [
+        {
+          "store": "shopee",
+          "url": "https://s.shopee.com.br/7fcSDSCu3x",
+          "price": null,
+          "source": {
+            "shopId": "1835535918",
+            "itemId": "52815125629"
+          }
+        }
+      ]
     }
   ]
 }
