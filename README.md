@@ -125,7 +125,7 @@ Cada aba tem um link próprio para usar nos stories ou na descrição:
 "note": "Uso todo dia, bateria dura muito"   // (opcional) sua opinião no card
 ```
 
-**Indicações do Delonge na Área** (`#indicacoes`): os produtos indicados nos vídeos do canal. O mais recente aparece primeiro.
+**Indicações do Delonge** (`#indicacoes`): os produtos indicados nos vídeos do canal. O mais recente aparece primeiro.
 
 ```json
 "lists": ["indicacoes"],
