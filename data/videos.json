@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T04:47:28.545Z",
+  "updatedAt": "2026-12-30T10:35:53.207Z",
   "videos": [
     {
       "id": "yt-kEIaYtiDTJc",
@@ -8,7 +8,9 @@
       "thumb": "https://i.ytimg.com/vi/kEIaYtiDTJc/hqdefault.jpg",
       "caption": "Ventilador de Teto Retrátil com LED 3 Cores e Controle Remoto #shorts",
       "date": "2026-12-26T02:23:25.000Z",
-      "codes": []
+      "codes": [
+        "25"
+      ]
     },
     {
       "id": "tt-7723431306649980168",
