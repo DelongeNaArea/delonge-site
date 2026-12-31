@@ -1231,6 +1231,30 @@
         }
       ],
       "photo": "https://cf.shopee.com.br/file/br-11134207-820lj-mwsmjsb9gl4wcd"
+    },
+    {
+      "id": "projetor-portatil-aoc-t6plus",
+      "title": "Projetor Portátil AOC T6PLUS LED 450 ANSI com Android 12, Wi-Fi e Bluetooth",
+      "image": "",
+      "store": "shopee",
+      "url": "https://s.shopee.com.br/7AgJn1A6Sn",
+      "price": 629.0,
+      "oldPrice": null,
+      "category": "Tecnologia",
+      "video": "26",
+      "lists": [],
+      "links": [
+        {
+          "store": "shopee",
+          "url": "https://s.shopee.com.br/7AgJn1A6Sn",
+          "price": 629.0,
+          "source": {
+            "shopId": "1683805339",
+            "itemId": "22599350791"
+          }
+        }
+      ],
+      "photo": "https://down-br.img.susercontent.com/file/br-11134207-81ztc-mkadot4k4av40c"
     }
   ]
 }
