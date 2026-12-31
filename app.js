@@ -37,6 +37,11 @@ function timeAgo(iso) {
   return new Date(iso).toLocaleDateString("pt-BR");
 }
 
+// Dados que o contagem.js usa para saber qual produto e qual loja foram clicados.
+function marcarLink(a, p, offer, area = state.tab) {
+  Object.assign(a.dataset, { produto: p.id || "", nome: p.title || "", loja: offer.store || "", preco: offer.price || "", area });
+}
+
 // ------------------------------------------------------------------ chips
 function renderChips(container, options, key) {
   container.innerHTML = "";
@@ -126,6 +131,7 @@ function productCard(p, destaque = false) {
   link.href = best.url;
   link.target = "_blank";
   link.rel = "noopener sponsored";
+  marcarLink(link, p, best);
 
   const thumb = el("div", "thumb");
   // Foto original da loja (p.photo, preenchida pelo robô); se falhar, usa a imagem cadastrada.
@@ -162,6 +168,7 @@ function productCard(p, destaque = false) {
   const actions = el("div", "actions");
   const cta = el("a", "cta", `Comprar ${STORES[best.store]?.prep || "na"} ${bestLabel}`);
   cta.href = best.url; cta.target = "_blank"; cta.rel = "noopener sponsored";
+  marcarLink(cta, p, best);
   actions.appendChild(cta);
   const v = ind?.video ? { url: ind.video } : videoFor(p);
   if (v) {
@@ -180,6 +187,7 @@ function productCard(p, destaque = false) {
     others.forEach((l) => {
       const o = el("a", "other", `${STORES[l.store]?.label || l.store} ${brl.format(l.price)}`);
       o.href = l.url; o.target = "_blank"; o.rel = "noopener sponsored";
+      marcarLink(o, p, l);
       row.appendChild(o);
     });
     card.appendChild(row);
@@ -277,6 +285,7 @@ function reelSlide(v) {
     const st = STORES[best.store] || { label: best.store, prep: "na" };
     const bar = el("a", "reel-product");
     bar.href = best.url; bar.target = "_blank"; bar.rel = "noopener sponsored";
+    marcarLink(bar, p, best, "videos");
     bar.appendChild(img(p.photo || p.image, p.title, "🛍️", p.photo ? p.image : null));
     const info = el("div", "rp-info");
     info.appendChild(el("span", "rp-title", p.title));
@@ -413,6 +422,7 @@ async function init() {
   ]);
   if (!data) { $("status").textContent = "Não foi possível carregar os produtos."; return; }
 
+  window.Contagem?.iniciar(data.analytics?.ga4_id);
   const social = data.social || {};
   for (const net of ["tiktok", "instagram", "youtube", "whatsapp"]) {
     const a = $(`link-${net}`);
@@ -423,7 +433,7 @@ async function init() {
 
   if (data.updatedAt) $("updated").textContent = `Preços atualizados em ${new Date(data.updatedAt).toLocaleString("pt-BR")}`;
 
-  document.querySelectorAll(".tab").forEach((t) => t.addEventListener("click", () => setTab(t.dataset.tab)));
+  document.querySelectorAll(".tab").forEach((t) => t.addEventListener("click", () => { setTab(t.dataset.tab); window.Contagem?.evento("abrir_aba", { aba: t.dataset.tab }); }));
   window.addEventListener("hashchange", () => { if (!location.hash.startsWith("#videos/")) { closeReels(true); setTab(location.hash.slice(1)); } });
 
   let timer;

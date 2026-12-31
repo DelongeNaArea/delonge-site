@@ -282,3 +282,19 @@ body.no-scroll { overflow: hidden; }
   border: 0; border-radius: 999px; padding: 7px 12px; font-size: 12px; font-weight: 700; cursor: pointer;
   background: rgba(0,0,0,.6); color: #fff;
 }
+
+/* ---------------- Aviso de cookies ---------------- */
+.cookies {
+  position: fixed; z-index: 50; left: 50%; bottom: max(12px, env(safe-area-inset-bottom)); transform: translateX(-50%);
+  width: min(calc(100vw - 24px), 560px); padding: 12px 14px;
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+  background: var(--surface-2); border: 1px solid var(--border); border-radius: 14px; box-shadow: 0 8px 30px rgba(0,0,0,.6);
+}
+.cookies p { margin: 0; flex: 1 1 260px; font-size: 13px; }
+.cookies-botoes { display: flex; gap: 8px; flex: 1 0 auto; }
+.cookies-botoes button {
+  flex: 1; padding: 10px 16px; border-radius: 10px; border: 1px solid var(--muted); cursor: pointer;
+  background: var(--surface); color: var(--text); font: inherit; font-size: 13px; font-weight: 700;
+}
+.cookies-botoes button:hover { border-color: var(--text); }
+.cookies-link { background: none; border: 0; padding: 6px; color: var(--muted); font: inherit; text-decoration: underline; cursor: pointer; }
