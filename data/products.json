@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:31:07.389Z",
+  "updatedAt": "2026-12-31T18:27:56.611Z",
   "social": {
     "tiktok": "https://www.tiktok.com/@delongeshop",
     "instagram": "https://www.instagram.com/delonge.shop",
@@ -212,10 +212,10 @@
       "id": "nintendo-switchtm-2-mario-kart-world-bundle",
       "title": "Nintendo Switch™ 2 + Mario Kart World Bundle",
       "image": "https://i.pinimg.com/736x/ee/33/be/ee33be8347d0743b2eb29b48f3d55039.jpg",
-      "store": "amazon",
-      "url": "https://www.amazon.com.br/dp/B0F3HFQ5SY?linkCode=sl2&tag=brunomotamont-20&linkId=921c368cc1c5d44c8f93c11971aaa093&ref_=as_li_ss_tl&ascsubtag=srctok-18b954bf1e23cc1e&btn_type=ss&btn_ref=srctok-18b954bf1e23cc1e",
-      "price": 4899.9,
-      "oldPrice": null,
+      "store": "shopee",
+      "url": "https://s.shopee.com.br/8poYl0ZcMX",
+      "price": 4599,
+      "oldPrice": 6477.46,
       "links": [
         {
           "store": "amazon",
@@ -235,11 +235,13 @@
         {
           "store": "shopee",
           "url": "https://s.shopee.com.br/8poYl0ZcMX",
-          "price": null,
+          "price": 4599,
           "source": {
             "shopId": "1343318906",
             "itemId": "47268883565"
-          }
+          },
+          "oldPrice": 6477.46,
+          "available": true
         },
         {
           "store": "magalu",
@@ -1224,8 +1226,8 @@
       "image": "",
       "store": "shopee",
       "url": "https://s.shopee.com.br/AKdDTpt07x",
-      "price": 369.99,
-      "oldPrice": 552.22,
+      "price": 533.49,
+      "oldPrice": 549.99,
       "category": "Casa & Cozinha",
       "video": "25",
       "lists": [],
@@ -1233,12 +1235,12 @@
         {
           "store": "shopee",
           "url": "https://s.shopee.com.br/AKdDTpt07x",
-          "price": 369.99,
+          "price": 533.49,
           "source": {
             "shopId": "1517426975",
             "itemId": "52754978900"
           },
-          "oldPrice": 552.22,
+          "oldPrice": 549.99,
           "available": true
         }
       ],
