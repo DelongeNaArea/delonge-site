@@ -15,8 +15,9 @@ window.Contagem = (() => {
     if (ligado) return;
     ligado = true;
     window.dataLayer = window.dataLayer || [];
+    // Só estatística: tudo que é de anúncio fica negado.
+    gtag("consent", "default", { analytics_storage: "granted", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
     gtag("js", new Date());
-    // Só estatística: sem anúncios personalizados.
     gtag("config", id, { allow_google_signals: false, allow_ad_personalization_signals: false });
     const s = document.createElement("script");
     s.async = true;
@@ -29,7 +30,7 @@ window.Contagem = (() => {
     // Apaga os cookies do Analytics de quem tinha aceitado e mudou de ideia.
     for (const c of document.cookie.split(";")) {
       const nome = c.split("=")[0].trim();
-      if (!/^_ga(_|$)/.test(nome)) continue;
+      if (!/^_(ga|gcl_au)(_|$)/.test(nome)) continue;
       for (const dominio of ["", `; domain=${location.hostname}`, `; domain=.${location.hostname}`]) {
         document.cookie = `${nome}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/${dominio}`;
       }
