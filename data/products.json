@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:27:56.611Z",
+  "updatedAt": "2027-01-01T06:59:02.483Z",
   "social": {
     "tiktok": "https://www.tiktok.com/@delongeshop",
     "instagram": "https://www.instagram.com/delonge.shop",
@@ -1136,8 +1136,8 @@
       "image": "",
       "store": "shopee",
       "url": "https://s.shopee.com.br/3g6JRvEdC5",
-      "price": 105.2,
-      "oldPrice": 198.49,
+      "price": 114,
+      "oldPrice": 200,
       "category": "Foto, Vídeo & Conteúdo",
       "lists": [
         "indicacoes"
@@ -1149,12 +1149,12 @@
         {
           "store": "shopee",
           "url": "https://s.shopee.com.br/3g6JRvEdC5",
-          "price": 105.2,
+          "price": 114,
           "source": {
             "shopId": "991308101",
             "itemId": "22593097095"
           },
-          "oldPrice": 198.49,
+          "oldPrice": 200,
           "available": true
         }
       ],
