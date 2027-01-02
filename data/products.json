@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T06:59:02.483Z",
+  "updatedAt": "2027-01-02T06:26:10.610Z",
   "social": {
     "tiktok": "https://www.tiktok.com/@delongeshop",
     "instagram": "https://www.instagram.com/delonge.shop",
@@ -48,10 +48,10 @@
       "image": "https://http2.mlstatic.com/D_NQ_NP_985597-MLA121380176723_112026-O.webp",
       "photo": "https://http2.mlstatic.com/D_NQ_NP_985597-MLA121380176723_112026-O.webp",
       "photoManual": true,
-      "store": "mercadolivre",
-      "url": "https://meli.la/1YCS7yK",
-      "price": 420,
-      "oldPrice": null,
+      "store": "amazon",
+      "url": "https://www.amazon.com.br/dp/B0HM5JW3ZC?tag=brunomotamont-20",
+      "price": 396.93,
+      "oldPrice": 439.9,
       "category": "Games & Consoles",
       "video": "24",
       "videoMatch": [
@@ -67,12 +67,12 @@
         {
           "store": "amazon",
           "url": "https://www.amazon.com.br/dp/B0HM5JW3ZC?tag=brunomotamont-20",
-          "price": 429.9,
+          "price": 396.93,
           "source": {
             "asin": "B0HM5JW3ZC"
           },
           "available": true,
-          "oldPrice": null
+          "oldPrice": 439.9
         },
         {
           "store": "mercadolivre",
@@ -1226,8 +1226,8 @@
       "image": "",
       "store": "shopee",
       "url": "https://s.shopee.com.br/AKdDTpt07x",
-      "price": 533.49,
-      "oldPrice": 549.99,
+      "price": 549.99,
+      "oldPrice": null,
       "category": "Casa & Cozinha",
       "video": "25",
       "lists": [],
@@ -1235,12 +1235,12 @@
         {
           "store": "shopee",
           "url": "https://s.shopee.com.br/AKdDTpt07x",
-          "price": 533.49,
+          "price": 549.99,
           "source": {
             "shopId": "1517426975",
             "itemId": "52754978900"
           },
-          "oldPrice": 549.99,
+          "oldPrice": null,
           "available": true
         }
       ],
